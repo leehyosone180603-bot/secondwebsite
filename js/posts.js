@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "gwamegi-calories-benefits-gout-storage",
+    title: "과메기 칼로리 100g당 얼마? 효능과 통풍 주의점, 남은 과메기 보관법",
+    summary: "과메기 칼로리는 꽁치·청어에 따라 100g당 수백 kcal로 생각보다 높습니다. 오메가3 효능, 통풍 환자 주의점, 냉장·냉동 보관법과 덜 부담스럽게 먹는 법을 정리했습니다.",
+    category: "food",
+    date: "2026-11-28",
+    url: "/posts/gwamegi-calories-benefits-gout-storage.html",
+    image: "/img/gwamegi-calories-benefits-gout-storage-1.jpg",
+  },
+  {
     id: "icy-road-fall-prevention-hip-fracture-signs",
     title: "빙판길 낙상 예방법, 넘어진 뒤 걸을 수 있어도 고관절 골절 의심해야 할 신호",
     summary: "겨울 빙판길 낙상 예방을 위한 신발·걷는 법·외출 시간 체크리스트와 넘어진 뒤 고관절 골절·머리 부상 의심 신호, 겨울철 생활 습관을 정리했습니다.",

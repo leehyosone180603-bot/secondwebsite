@@ -1,6 +1,7 @@
 /* 일본어 건강 미러 글 레지스트리 (factory-publish-ja.js 가 자동 갱신) */
 (function (root) {
   var JA_POSTS = [
+    { id: "gwamegi-calories-benefits-gout-storage", title: "クァメギのカロリーは100gあたり？ 効能と痛風の注意点、残ったときの保存法", summary: "クァメギ（サンマ・ニシンの冬の干物）のカロリーは100gあたり数百kcalと意外に高めです。オメガ3、痛風の方の注意点、冷蔵・冷凍の保存法までまとめました。", category: "food", date: "2026-11-28", url: "/ja/posts/gwamegi-calories-benefits-gout-storage.html", image: "/img/gwamegi-calories-benefits-gout-storage-1.jpg" },
     { id: "icy-road-fall-prevention-hip-fracture-signs", title: "凍結路での転倒予防法｜転んだ後に歩けても大腿骨骨折を疑うべきサイン", summary: "冬の凍結路（ブラックアイスバーン）での転倒予防チェックリストと、転んだ後に疑うべき大腿骨骨折・頭部外傷のサイン、冬の生活習慣をまとめました。", category: "info", date: "2026-11-28", url: "/ja/posts/icy-road-fall-prevention-hip-fracture-signs.html", image: "/img/icy-road-fall-prevention-hip-fracture-signs-1.jpg" },
     { id: "kbeauty-beauty-sleep", title: "肌のための睡眠｜韓国で言う「美容睡眠」と夜の習慣", summary: "肌の土台となる睡眠の整え方を、健康づくりのための睡眠ガイド2023をもとに整理。眠りの質を保つ夜の習慣、肌タイプ別の夜ケア、受診の目安まで紹介します。", category: "kbeauty", date: "2026-11-28", url: "/ja/posts/kbeauty-beauty-sleep.html", image: "/img/kbeauty-beauty-sleep-1.jpg" },
     { id: "kbeauty-fermented-food-skin", title: "発酵食品と肌の関係｜キムチ・味噌・ヨーグルトをどう取り入れる？", summary: "発酵食品と肌・腸活の関係を、含む成分と取り入れ方、塩分の注意点（食事摂取基準2025年版）とともに整理しました。肌タイプ別のポイントも紹介します。", category: "kbeauty", date: "2026-11-28", url: "/ja/posts/kbeauty-fermented-food-skin.html", image: "/img/kbeauty-fermented-food-skin-1.jpg" },
