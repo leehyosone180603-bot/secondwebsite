@@ -1,6 +1,7 @@
 /* 일본어 건강 미러 글 레지스트리 (factory-publish-ja.js 가 자동 갱신) */
 (function (root) {
   var JA_POSTS = [
+    { id: "icy-road-fall-prevention-hip-fracture-signs", title: "凍結路での転倒予防法｜転んだ後に歩けても大腿骨骨折を疑うべきサイン", summary: "冬の凍結路（ブラックアイスバーン）での転倒予防チェックリストと、転んだ後に疑うべき大腿骨骨折・頭部外傷のサイン、冬の生活習慣をまとめました。", category: "info", date: "2026-11-28", url: "/ja/posts/icy-road-fall-prevention-hip-fracture-signs.html", image: "/img/icy-road-fall-prevention-hip-fracture-signs-1.jpg" },
     { id: "kbeauty-beauty-sleep", title: "肌のための睡眠｜韓国で言う「美容睡眠」と夜の習慣", summary: "肌の土台となる睡眠の整え方を、健康づくりのための睡眠ガイド2023をもとに整理。眠りの質を保つ夜の習慣、肌タイプ別の夜ケア、受診の目安まで紹介します。", category: "kbeauty", date: "2026-11-28", url: "/ja/posts/kbeauty-beauty-sleep.html", image: "/img/kbeauty-beauty-sleep-1.jpg" },
     { id: "kbeauty-fermented-food-skin", title: "発酵食品と肌の関係｜キムチ・味噌・ヨーグルトをどう取り入れる？", summary: "発酵食品と肌・腸活の関係を、含む成分と取り入れ方、塩分の注意点（食事摂取基準2025年版）とともに整理しました。肌タイプ別のポイントも紹介します。", category: "kbeauty", date: "2026-11-28", url: "/ja/posts/kbeauty-fermented-food-skin.html", image: "/img/kbeauty-fermented-food-skin-1.jpg" },
     { id: "winter-depression-seasonal-affective-disorder-symptoms", title: "冬うつの症状、眠りが増えて甘いものが欲しくなったら？ 季節性うつの自己チェックと日光の浴び方", summary: "冬になると眠りが増え炭水化物が欲しくなるなら、季節性うつかもしれません。一般的なうつとの違い、自己チェックのポイント、朝の日光・光療法と受診すべきサインをまとめました。", category: "info", date: "2026-11-28", url: "/ja/posts/winter-depression-seasonal-affective-disorder-symptoms.html", image: "/img/winter-depression-seasonal-affective-disorder-symptoms-1.jpg" },

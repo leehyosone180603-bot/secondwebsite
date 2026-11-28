@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "icy-road-fall-prevention-hip-fracture-signs",
+    title: "빙판길 낙상 예방법, 넘어진 뒤 걸을 수 있어도 고관절 골절 의심해야 할 신호",
+    summary: "겨울 빙판길 낙상 예방을 위한 신발·걷는 법·외출 시간 체크리스트와 넘어진 뒤 고관절 골절·머리 부상 의심 신호, 겨울철 생활 습관을 정리했습니다.",
+    category: "info",
+    date: "2026-11-28",
+    url: "/posts/icy-road-fall-prevention-hip-fracture-signs.html",
+    image: "/img/icy-road-fall-prevention-hip-fracture-signs-1.jpg",
+  },
+  {
     id: "retirement-age-60-extension-65-by-birth-year-2026",
     title: "정년 나이 몇 살? 2026년 만 60세 기준과 65세 정년연장 몇 년생부터 논의되나",
     summary: "법정 정년 나이는 만 60세 이상. 출생연도별 정년 도달 시기, 실제 퇴직일 정하는 법, 국민연금 공백, 2026년 11월 기준 65세 정년연장 논의 일정을 정리했습니다.",
