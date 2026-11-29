@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "unemployment-benefits-after-age-65-eligibility-2026",
+    title: "65세 이후 실업급여 받을 수 있나? 입사 시점이 가르는 기준과 2026년 금액·조건",
+    summary: "65세 넘어 퇴사하면 실업급여를 못 받을까요? 고용보험법 제10조 기준으로 65세 전 가입·계속 고용 예외, 1961년생 예시, 2026년 상한액 68,100원과 수급 조건·신청 체크리스트를 정리했습니다.",
+    category: "calc",
+    date: "2026-11-29",
+    url: "/posts/unemployment-benefits-after-age-65-eligibility-2026.html",
+    image: "/img/unemployment-benefits-after-age-65-eligibility-2026-1.jpg",
+  },
+  {
     id: "cold-urticaria-symptoms-causes-prevention",
     title: "한랭 두드러기 증상, 찬바람 맞고 가렵고 부어오른다면? 원인·얼음 검사·예방법",
     summary: "찬바람이나 찬물에 닿은 뒤 피부가 붉게 부풀고 가렵다면 한랭 두드러기일 수 있습니다. 건조 가려움과 구분법, 얼음 검사, 항히스타민 치료, 응급실 가야 할 신호까지 정리했습니다.",
