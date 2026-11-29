@@ -1,6 +1,7 @@
 /* 일본어 건강 미러 글 레지스트리 (factory-publish-ja.js 가 자동 갱신) */
 (function (root) {
   var JA_POSTS = [
+    { id: "winter-frequent-nosebleeds-causes-first-aid", title: "冬に鼻血が出やすい理由と止め方｜小鼻10分圧迫と病院に行くべきサイン", summary: "暖房で冬に鼻血が出やすいのは鼻の粘膜の乾燥が主な原因。顔を前に傾け小鼻を10〜15分押さえる止め方、湿度40〜60%の保ち方、受診の目安を整理しました。", category: "info", date: "2026-11-29", url: "/ja/posts/winter-frequent-nosebleeds-causes-first-aid.html", image: "/img/winter-frequent-nosebleeds-causes-first-aid-1.jpg" },
     { id: "kbeauty-korea-dermatology-tips", title: "韓国の皮膚科に行く前に知っておきたい5つのこと｜トラブルを避けるために", summary: "韓国旅行で皮膚科にかかる前に確認したい5点(登録機関・通訳・費用・説明・帰国後ケア)を整理。公的情報での確認方法と、現地在住者の視点も紹介します。", category: "kbeauty", date: "2026-11-29", url: "/ja/posts/kbeauty-korea-dermatology-tips.html", image: "/img/kbeauty-korea-dermatology-tips-1.jpg" },
     { id: "kbeauty-winter-dry-skin", title: "冬の乾燥肌対策｜韓国の冬(マイナス10℃)を乗り切る保湿習慣", summary: "冬の乾燥肌をうるおいで保つための基本習慣を解説。入浴後3分以内の保湿、水分と油分の順番、肌タイプ別の選び方、皮膚科を受診する目安まで。", category: "kbeauty", date: "2026-11-29", url: "/ja/posts/kbeauty-winter-dry-skin.html", image: "/img/kbeauty-winter-dry-skin-1.jpg" },
     { id: "gwamegi-calories-benefits-gout-storage", title: "クァメギのカロリーは100gあたり？ 効能と痛風の注意点、残ったときの保存法", summary: "クァメギ（サンマ・ニシンの冬の干物）のカロリーは100gあたり数百kcalと意外に高めです。オメガ3、痛風の方の注意点、冷蔵・冷凍の保存法までまとめました。", category: "food", date: "2026-11-28", url: "/ja/posts/gwamegi-calories-benefits-gout-storage.html", image: "/img/gwamegi-calories-benefits-gout-storage-1.jpg" },

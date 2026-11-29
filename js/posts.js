@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "winter-frequent-nosebleeds-causes-first-aid",
+    title: "겨울 코피 자주 나는 이유, 난방 건조가 원인? 콧볼 10분 지혈법과 병원 가야 할 신호",
+    summary: "난방 후 겨울 코피가 자주 난다면 코 점막 건조가 주원인일 수 있습니다. 고개를 앞으로 숙이고 콧볼을 10~15분 누르는 지혈법, 습도 40~60% 유지 등 예방법, 병원 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-11-29",
+    url: "/posts/winter-frequent-nosebleeds-causes-first-aid.html",
+    image: "/img/winter-frequent-nosebleeds-causes-first-aid-1.jpg",
+  },
+  {
     id: "70th-80th-birthday-age-2027-by-birth-year",
     title: "2027 칠순 팔순 나이, 몇 년생일까? 1958년생·1948년생 기준과 만 나이 차이",
     summary: "2027년 칠순은 1958년생, 팔순은 1948년생(세는 나이 기준)입니다. 만 나이로 하면 달라지는 출생연도와 희수·미수·구순 조견표, 날짜 정할 때 체크할 점을 정리했습니다.",
