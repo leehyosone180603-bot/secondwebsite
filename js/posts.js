@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "cold-urticaria-symptoms-causes-prevention",
+    title: "한랭 두드러기 증상, 찬바람 맞고 가렵고 부어오른다면? 원인·얼음 검사·예방법",
+    summary: "찬바람이나 찬물에 닿은 뒤 피부가 붉게 부풀고 가렵다면 한랭 두드러기일 수 있습니다. 건조 가려움과 구분법, 얼음 검사, 항히스타민 치료, 응급실 가야 할 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-11-29",
+    url: "/posts/cold-urticaria-symptoms-causes-prevention.html",
+    image: "/img/cold-urticaria-symptoms-causes-prevention-1.jpg",
+  },
+  {
     id: "senior-age-criteria-60-65-70-by-program-2026",
     title: "노인 기준 나이 몇 살부터? 제도별 60·65·70세 차이와 2027년 1962년생 기준",
     summary: "노인 기준 나이는 법에 하나로 정해져 있지 않습니다. 기초연금·장기요양·지하철 무임은 만 65세, 정년·노인복지관은 60세. 2027년 만 65세 출생연도와 70세 상향 논의 현황을 정리했습니다.",
