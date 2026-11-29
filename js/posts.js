@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "senior-age-criteria-60-65-70-by-program-2026",
+    title: "노인 기준 나이 몇 살부터? 제도별 60·65·70세 차이와 2027년 1962년생 기준",
+    summary: "노인 기준 나이는 법에 하나로 정해져 있지 않습니다. 기초연금·장기요양·지하철 무임은 만 65세, 정년·노인복지관은 60세. 2027년 만 65세 출생연도와 70세 상향 논의 현황을 정리했습니다.",
+    category: "calc",
+    date: "2026-11-29",
+    url: "/posts/senior-age-criteria-60-65-70-by-program-2026.html",
+    image: "/img/senior-age-criteria-60-65-70-by-program-2026-1.jpg",
+  },
+  {
     id: "winter-frequent-nosebleeds-causes-first-aid",
     title: "겨울 코피 자주 나는 이유, 난방 건조가 원인? 콧볼 10분 지혈법과 병원 가야 할 신호",
     summary: "난방 후 겨울 코피가 자주 난다면 코 점막 건조가 주원인일 수 있습니다. 고개를 앞으로 숙이고 콧볼을 10~15분 누르는 지혈법, 습도 40~60% 유지 등 예방법, 병원 가야 할 신호를 정리했습니다.",
