@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "70th-80th-birthday-age-2027-by-birth-year",
+    title: "2027 칠순 팔순 나이, 몇 년생일까? 1958년생·1948년생 기준과 만 나이 차이",
+    summary: "2027년 칠순은 1958년생, 팔순은 1948년생(세는 나이 기준)입니다. 만 나이로 하면 달라지는 출생연도와 희수·미수·구순 조견표, 날짜 정할 때 체크할 점을 정리했습니다.",
+    category: "calc",
+    date: "2026-11-29",
+    url: "/posts/70th-80th-birthday-age-2027-by-birth-year.html",
+    image: "/img/70th-80th-birthday-age-2027-by-birth-year-1.jpg",
+  },
+  {
     id: "gwamegi-calories-benefits-gout-storage",
     title: "과메기 칼로리 100g당 얼마? 효능과 통풍 주의점, 남은 과메기 보관법",
     summary: "과메기 칼로리는 꽁치·청어에 따라 100g당 수백 kcal로 생각보다 높습니다. 오메가3 효능, 통풍 환자 주의점, 냉장·냉동 보관법과 덜 부담스럽게 먹는 법을 정리했습니다.",
