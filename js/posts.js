@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "military-service-exam-2027-born-2008-schedule",
+    title: "2027 병역판정검사 대상 몇 년생? 2008년생 기준과 본인선택·연기 방법 정리",
+    summary: "2027 병역판정검사 대상은 19세가 되는 2008년생입니다. 출생연도별 검사 시기 계산법, 검사 날짜·장소 본인선택 방법, 20세 검사 후 입영과의 차이, 연기 사유를 정리했습니다.",
+    category: "calc",
+    date: "2026-11-30",
+    url: "/posts/military-service-exam-2027-born-2008-schedule.html",
+    image: "/img/military-service-exam-2027-born-2008-schedule-1.jpg",
+  },
+  {
     id: "winter-window-condensation-mold-removal",
     title: "겨울 창문 결로 곰팡이 제거법, 창틀 실리콘 검은 곰팡이 지우고 재발 막는 습관",
     summary: "겨울 창문 결로 곰팡이가 생기는 이유와 창틀·실리콘 곰팡이 제거 순서, 락스 사용 시 섞으면 안 되는 세제, 습도 40~60%·환기 등 재발 막는 습관을 정리했습니다.",
