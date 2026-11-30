@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "camping-carbon-monoxide-poisoning-symptoms-prevention",
+    title: "캠핑 일산화탄소 중독 증상, 텐트 속 두통이 감기가 아니라면? 응급처치와 예방 체크리스트",
+    summary: "겨울 캠핑 텐트에서 두통·메스꺼움이 생겼다면? 일산화탄소 중독 증상과 감기 구별법, 즉시 대피·119·응급실로 이어지는 응급처치, 지연성 후유증 신호, 경보기 위치 등 예방 체크리스트를 정리했습니다.",
+    category: "info",
+    date: "2026-11-30",
+    url: "/posts/camping-carbon-monoxide-poisoning-symptoms-prevention.html",
+    image: "/img/camping-carbon-monoxide-poisoning-symptoms-prevention-1.jpg",
+  },
+  {
     id: "unemployment-benefits-after-age-65-eligibility-2026",
     title: "65세 이후 실업급여 받을 수 있나? 입사 시점이 가르는 기준과 2026년 금액·조건",
     summary: "65세 넘어 퇴사하면 실업급여를 못 받을까요? 고용보험법 제10조 기준으로 65세 전 가입·계속 고용 예외, 1961년생 예시, 2026년 상한액 68,100원과 수급 조건·신청 체크리스트를 정리했습니다.",
