@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "high-school-entrance-age-2027-by-birth-year",
+    title: "2027 고등학교 입학 나이, 몇 년생일까? 중학교·초등학교·대학 입학 출생연도까지 정리",
+    summary: "2027년 고1은 2011년생, 중1은 2014년생, 초1은 2020년생입니다. 초·중등교육법 기준 출생연도 계산법과 입학연기·조기입학 예외, 2027학년도 배정 일정 흐름을 정리했습니다.",
+    category: "calc",
+    date: "2026-11-30",
+    url: "/posts/high-school-entrance-age-2027-by-birth-year.html",
+    image: "/img/high-school-entrance-age-2027-by-birth-year-1.jpg",
+  },
+  {
     id: "camping-carbon-monoxide-poisoning-symptoms-prevention",
     title: "캠핑 일산화탄소 중독 증상, 텐트 속 두통이 감기가 아니라면? 응급처치와 예방 체크리스트",
     summary: "겨울 캠핑 텐트에서 두통·메스꺼움이 생겼다면? 일산화탄소 중독 증상과 감기 구별법, 즉시 대피·119·응급실로 이어지는 응급처치, 지연성 후유증 신호, 경보기 위치 등 예방 체크리스트를 정리했습니다.",
