@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "winter-window-condensation-mold-removal",
+    title: "겨울 창문 결로 곰팡이 제거법, 창틀 실리콘 검은 곰팡이 지우고 재발 막는 습관",
+    summary: "겨울 창문 결로 곰팡이가 생기는 이유와 창틀·실리콘 곰팡이 제거 순서, 락스 사용 시 섞으면 안 되는 세제, 습도 40~60%·환기 등 재발 막는 습관을 정리했습니다.",
+    category: "info",
+    date: "2026-11-30",
+    url: "/posts/winter-window-condensation-mold-removal.html",
+    image: "/img/winter-window-condensation-mold-removal-1.jpg",
+  },
+  {
     id: "high-school-entrance-age-2027-by-birth-year",
     title: "2027 고등학교 입학 나이, 몇 년생일까? 중학교·초등학교·대학 입학 출생연도까지 정리",
     summary: "2027년 고1은 2011년생, 중1은 2014년생, 초1은 2020년생입니다. 초·중등교육법 기준 출생연도 계산법과 입학연기·조기입학 예외, 2027학년도 배정 일정 흐름을 정리했습니다.",

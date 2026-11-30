@@ -1,6 +1,7 @@
 /* 일본어 건강 미러 글 레지스트리 (factory-publish-ja.js 가 자동 갱신) */
 (function (root) {
   var JA_POSTS = [
+    { id: "winter-window-condensation-mold-removal", title: "冬の窓の結露カビの落とし方｜窓枠・シリコン掃除の手順と再発予防", summary: "冬の窓の結露でカビが生える理由と、窓枠・シリコンのカビ取り手順、塩素系で混ぜてはいけない洗剤、湿度40〜60%・換気など再発を防ぐ習慣をまとめました。", category: "info", date: "2026-11-30", url: "/ja/posts/winter-window-condensation-mold-removal.html", image: "/img/winter-window-condensation-mold-removal-1.jpg" },
     { id: "camping-carbon-monoxide-poisoning-symptoms-prevention", title: "キャンプの一酸化炭素中毒の症状と応急手当｜冬のテント暖房の予防法", summary: "冬キャンプのテントで頭痛・吐き気が出たら？一酸化炭素中毒の症状とかぜとの見分け方、すぐ離れる・救急・受診の応急手当、遅れて出るサイン、警報器など予防チェックをまとめました。", category: "info", date: "2026-11-30", url: "/ja/posts/camping-carbon-monoxide-poisoning-symptoms-prevention.html", image: "/img/camping-carbon-monoxide-poisoning-symptoms-prevention-1.jpg" },
     { id: "korea-jujube-tea", title: "なつめ茶とは？韓国で冬に飲まれる理由と簡単な作り方", summary: "韓国の冬の定番なつめ茶(テチュチャ)の作り方を紹介。乾燥なつめの煮出し方、生姜やはちみつのアレンジ、飲むタイミングと糖質の注意点まで、嗜好品として楽しむコツをまとめました。", category: "korea", date: "2026-11-30", url: "/ja/posts/korea-jujube-tea.html", image: "/img/korea-jujube-tea-1.jpg" },
     { id: "korea-yuzu-tea", title: "ゆず茶(柚子茶)の効能と飲むタイミング｜韓国式の作り方", summary: "韓国の冬の定番ゆず茶(ユジャチャ)の作り方と飲み方を紹介。ゆず砂糖漬けの仕込み方、飲むタイミング、糖分の注意点まで、嗜好品として楽しむコツをまとめました。", category: "korea", date: "2026-11-30", url: "/ja/posts/korea-yuzu-tea.html", image: "/img/korea-yuzu-tea-1.jpg" },
