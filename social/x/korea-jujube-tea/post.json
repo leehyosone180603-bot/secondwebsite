@@ -1,0 +1,103 @@
+{
+  "slug": "korea-jujube-tea",
+  "series": "korea",
+  "title": "なつめ茶とは？韓国で冬に飲まれる理由と簡単な作り方",
+  "url": "/ja/posts/korea-jujube-tea.html",
+  "keyword": "なつめ茶",
+  "hooks": [
+    "今すぐできるなつめ茶5つのチェック",
+    "なつめ茶とは？韓国で冬に飲まれる理由と簡単な作り方"
+  ],
+  "hookTypes": [
+    "number",
+    "myth"
+  ],
+  "hashtags": [
+    "#韓国",
+    "#健康習慣"
+  ],
+  "image": "social/x/korea-jujube-tea/card.png",
+  "posts": {
+    "a": {
+      "body": "今すぐできるなつめ茶5つのチェック\n\n✅ カフェインを含まない、温かい飲み物を探している\n✅ 砂糖を足さなくても、ほんのり甘い飲み物が好き\n✅ 就寝前にほっとする一杯がほしい\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "text": "今すぐできるなつめ茶5つのチェック\n\n✅ カフェインを含まない、温かい飲み物を探している\n✅ 砂糖を足さなくても、ほんのり甘い飲み物が好き\n✅ 就寝前にほっとする一杯がほしい\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/korea-jujube-tea.html?utm_source=x&utm_medium=social&utm_campaign=korea-jujube-tea&utm_content=reply_a",
+      "hookType": "number",
+      "link": "https://healthfortune.co.kr/ja/posts/korea-jujube-tea.html?utm_source=x&utm_medium=social&utm_campaign=korea-jujube-tea&utm_content=reply_a",
+      "weighted": 275,
+      "charCount": 147,
+      "ok": true
+    },
+    "b": {
+      "body": "なつめ茶とは？韓国で冬に飲まれる理由と簡単な作り方\n\n✅ カフェインを含まない\n✅ 砂糖を足さなくても\n✅ 就寝前にほっとする一杯…\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "text": "なつめ茶とは？韓国で冬に飲まれる理由と簡単な作り方\n\n✅ カフェインを含まない\n✅ 砂糖を足さなくても\n✅ 就寝前にほっとする一杯…\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/korea-jujube-tea.html?utm_source=x&utm_medium=social&utm_campaign=korea-jujube-tea&utm_content=reply_b",
+      "hookType": "myth",
+      "link": "https://healthfortune.co.kr/ja/posts/korea-jujube-tea.html?utm_source=x&utm_medium=social&utm_campaign=korea-jujube-tea&utm_content=reply_b",
+      "weighted": 263,
+      "charCount": 142,
+      "ok": true
+    }
+  },
+  "variants": [
+    {
+      "variant": "a",
+      "hookType": "number",
+      "body": "今すぐできるなつめ茶5つのチェック\n\n✅ カフェインを含まない、温かい飲み物を探している\n✅ 砂糖を足さなくても、ほんのり甘い飲み物が好き\n✅ 就寝前にほっとする一杯がほしい\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/korea-jujube-tea.html?utm_source=x&utm_medium=social&utm_campaign=korea-jujube-tea&utm_content=reply_a",
+      "charCount": 147,
+      "image": "social/x/korea-jujube-tea/card.png"
+    },
+    {
+      "variant": "b",
+      "hookType": "myth",
+      "body": "なつめ茶とは？韓国で冬に飲まれる理由と簡単な作り方\n\n✅ カフェインを含まない\n✅ 砂糖を足さなくても\n✅ 就寝前にほっとする一杯…\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/korea-jujube-tea.html?utm_source=x&utm_medium=social&utm_campaign=korea-jujube-tea&utm_content=reply_b",
+      "charCount": 142,
+      "image": "social/x/korea-jujube-tea/card.png"
+    }
+  ],
+  "checklist": [
+    "カフェインを含まない",
+    "砂糖を足さなくても、ほんのり甘い飲み物…",
+    "就寝前にほっとする一杯がほしい",
+    "乾燥なつめを買ったが使い切れていない",
+    "生姜やはちみつと組み合わせた温かい飲み…"
+  ],
+  "points": [
+    "カフェインを含まない、温かい飲み物を探している",
+    "砂糖を足さなくても、ほんのり甘い飲み物が好き",
+    "就寝前にほっとする一杯がほしい"
+  ],
+  "card": {
+    "vertical": "card.png",
+    "og": "card_og.png",
+    "alt": "セルフチェック：カフェインを含まない、砂糖を足さなくても、ほんのり甘い飲み物…、就寝前にほっとする一杯がほしい、乾燥なつめを買ったが使い切れていない、生姜やはちみつと組み合わせた温かい飲み…。当てはまる数を確認。健康フロー。"
+  },
+  "cardResults": [
+    {
+      "file": "card.png",
+      "path": "/home/user/secondwebsite/social/x/korea-jujube-tea/card.png",
+      "w": 1080,
+      "h": 1350,
+      "overflow": false,
+      "bytes": 436582,
+      "over1mb": false
+    },
+    {
+      "file": "card_og.png",
+      "path": "/home/user/secondwebsite/social/x/korea-jujube-tea/card_og.png",
+      "w": 1200,
+      "h": 675,
+      "overflow": false,
+      "bytes": 250963,
+      "over1mb": false
+    }
+  ],
+  "forbidden": {
+    "a": [],
+    "b": [],
+    "hooks": []
+  },
+  "generatedAt": "2026-11-30T01:30:07.178Z"
+}

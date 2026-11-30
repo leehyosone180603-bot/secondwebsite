@@ -1,0 +1,103 @@
+{
+  "slug": "korea-yuzu-tea",
+  "series": "korea",
+  "title": "ゆず茶(柚子茶)の効能と飲むタイミング｜韓国式の作り方",
+  "url": "/ja/posts/korea-yuzu-tea.html",
+  "keyword": "ゆず茶",
+  "hooks": [
+    "今すぐできるゆず茶5つのチェック",
+    "実は逆効果かも？ゆず茶"
+  ],
+  "hookTypes": [
+    "number",
+    "myth"
+  ],
+  "hashtags": [
+    "#韓国",
+    "#健康習慣"
+  ],
+  "image": "social/x/korea-yuzu-tea/card.png",
+  "posts": {
+    "a": {
+      "body": "今すぐできるゆず茶5つのチェック\n\n✅ 夜に温かい飲み物がほしいが\n✅ コーヒーや紅茶の味に飽きて\n✅ 柑橘の香りでリラックスした気分にな…\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "text": "今すぐできるゆず茶5つのチェック\n\n✅ 夜に温かい飲み物がほしいが\n✅ コーヒーや紅茶の味に飽きて\n✅ 柑橘の香りでリラックスした気分にな…\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/korea-yuzu-tea.html?utm_source=x&utm_medium=social&utm_campaign=korea-yuzu-tea&utm_content=reply_a",
+      "hookType": "number",
+      "link": "https://healthfortune.co.kr/ja/posts/korea-yuzu-tea.html?utm_source=x&utm_medium=social&utm_campaign=korea-yuzu-tea&utm_content=reply_a",
+      "weighted": 240,
+      "charCount": 130,
+      "ok": true
+    },
+    "b": {
+      "body": "実は逆効果かも？ゆず茶\n\n✅ 夜に温かい飲み物がほしいが\n✅ コーヒーや紅茶の味に飽きて\n✅ 柑橘の香りでリラックスした気分にな…\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "text": "実は逆効果かも？ゆず茶\n\n✅ 夜に温かい飲み物がほしいが\n✅ コーヒーや紅茶の味に飽きて\n✅ 柑橘の香りでリラックスした気分にな…\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/korea-yuzu-tea.html?utm_source=x&utm_medium=social&utm_campaign=korea-yuzu-tea&utm_content=reply_b",
+      "hookType": "myth",
+      "link": "https://healthfortune.co.kr/ja/posts/korea-yuzu-tea.html?utm_source=x&utm_medium=social&utm_campaign=korea-yuzu-tea&utm_content=reply_b",
+      "weighted": 261,
+      "charCount": 141,
+      "ok": true
+    }
+  },
+  "variants": [
+    {
+      "variant": "a",
+      "hookType": "number",
+      "body": "今すぐできるゆず茶5つのチェック\n\n✅ 夜に温かい飲み物がほしいが\n✅ コーヒーや紅茶の味に飽きて\n✅ 柑橘の香りでリラックスした気分にな…\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/korea-yuzu-tea.html?utm_source=x&utm_medium=social&utm_campaign=korea-yuzu-tea&utm_content=reply_a",
+      "charCount": 130,
+      "image": "social/x/korea-yuzu-tea/card.png"
+    },
+    {
+      "variant": "b",
+      "hookType": "myth",
+      "body": "実は逆効果かも？ゆず茶\n\n✅ 夜に温かい飲み物がほしいが\n✅ コーヒーや紅茶の味に飽きて\n✅ 柑橘の香りでリラックスした気分にな…\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/korea-yuzu-tea.html?utm_source=x&utm_medium=social&utm_campaign=korea-yuzu-tea&utm_content=reply_b",
+      "charCount": 141,
+      "image": "social/x/korea-yuzu-tea/card.png"
+    }
+  ],
+  "checklist": [
+    "夜に温かい飲み物がほしいが",
+    "コーヒーや紅茶の味に飽きて",
+    "柑橘の香りでリラックスした気分になりたい",
+    "旬のゆずをもらったが、使い道に困っている",
+    "来客時に、手作りの温かい一杯を出したい"
+  ],
+  "points": [
+    "夜に温かい飲み物がほしいが、カフェインは控えたい",
+    "コーヒーや紅茶の味に飽きて、甘酸っぱいものが飲みたい",
+    "柑橘の香りでリラックスした気分になりたい"
+  ],
+  "card": {
+    "vertical": "card.png",
+    "og": "card_og.png",
+    "alt": "セルフチェック：夜に温かい飲み物がほしいが、コーヒーや紅茶の味に飽きて、柑橘の香りでリラックスした気分になりたい、旬のゆずをもらったが、使い道に困っている、来客時に、手作りの温かい一杯を出したい。当てはまる数を確認。健康フロー。"
+  },
+  "cardResults": [
+    {
+      "file": "card.png",
+      "path": "/home/user/secondwebsite/social/x/korea-yuzu-tea/card.png",
+      "w": 1080,
+      "h": 1350,
+      "overflow": false,
+      "bytes": 437671,
+      "over1mb": false
+    },
+    {
+      "file": "card_og.png",
+      "path": "/home/user/secondwebsite/social/x/korea-yuzu-tea/card_og.png",
+      "w": 1200,
+      "h": 675,
+      "overflow": false,
+      "bytes": 252094,
+      "over1mb": false
+    }
+  ],
+  "forbidden": {
+    "a": [],
+    "b": [],
+    "hooks": []
+  },
+  "generatedAt": "2026-11-30T01:30:06.409Z"
+}
