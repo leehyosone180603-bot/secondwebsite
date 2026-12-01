@@ -1,6 +1,7 @@
 /* 일본어 건강 미러 글 레지스트리 (factory-publish-ja.js 가 자동 갱신) */
 (function (root) {
   var JA_POSTS = [
+    { id: "fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids", title: "子どもの解熱剤、何時間あける？アセトアミノフェンとイブプロフェンを交互に使うときの注意", summary: "アセトアミノフェン4〜6時間、イブプロフェン6〜8時間など韓国・食薬処基準の解熱剤の間隔と、交互使用時は最低2時間あける原則、同じ系統の注意、受診の目安を整理しました。", category: "info", date: "2026-12-02", url: "/ja/posts/fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids.html", image: "/img/fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids-1.jpg" },
     { id: "winter-static-electricity-prevention-tips", title: "冬の静電気を防ぐ4つの方法｜ドアノブ・ニットのバチッを減らす湿度・保湿・素材のコツ", summary: "冬に静電気が強い理由と防ぐ方法を整理。室内の湿度40〜60%、保湿、綿素材の重ね着、ドアノブのつかみ方、セルフ給油の注意点まで紹介します。", category: "info", date: "2026-12-01", url: "/ja/posts/winter-static-electricity-prevention-tips.html", image: "/img/winter-static-electricity-prevention-tips-1.jpg" },
     { id: "korea-samgyetang", title: "サムゲタンの栄養と家で作る方法｜韓国人が夏と冬に食べる理由", summary: "韓国の定番サムゲタン(参鶏湯)の家での作り方と栄養を紹介。鶏にもち米や高麗人参を詰めて煮込む手順、夏に食べる理由、塩分や高麗人参の注意点までまとめました。", category: "korea", date: "2026-12-01", url: "/ja/posts/korea-samgyetang.html", image: "/img/korea-samgyetang-1.jpg" },
     { id: "korea-corn-silk-tea", title: "とうもろこしのひげ茶(オクスス茶)はむくみに？韓国の定番健康茶", summary: "韓国の定番、とうもろこしのひげ茶(オクススチャ)の作り方と飲み方を紹介。香ばしい煮出し方、冷茶や水代わりの楽しみ方、カリウムや水分制限がある場合の注意点までまとめました。", category: "korea", date: "2026-12-01", url: "/ja/posts/korea-corn-silk-tea.html", image: "/img/korea-corn-silk-tea-1.jpg" },

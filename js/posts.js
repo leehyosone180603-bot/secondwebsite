@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids",
+    title: "해열제 교차복용 간격 몇 시간? 아세트아미노펜·이부프로펜 번갈아 먹일 때 지킬 것",
+    summary: "아세트아미노펜 4~6시간, 이부프로펜 6~8시간 등 식약처 기준 해열제 간격과 교차복용 시 최소 2시간 원칙, 같은 계열 주의, 병원 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-02",
+    url: "/posts/fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids.html",
+    image: "/img/fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids-1.jpg",
+  },
+  {
     id: "airline-ticket-infant-child-age-criteria-fare",
     title: "항공권 유아 소아 나이 기준, 만 2세·만 12세 언제부터? 탑승일 기준 요금 차이 정리",
     summary: "항공권 유아·소아 나이 기준을 정리했습니다. 생후 7일~만 2세 미만 유아, 만 2~12세 미만 소아 구분과 국내선·국제선 요금, 여행 중 두 돌이 되는 경우 대처법까지 확인하세요.",

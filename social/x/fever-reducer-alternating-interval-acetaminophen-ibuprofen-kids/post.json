@@ -1,0 +1,101 @@
+{
+  "slug": "fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids",
+  "series": "info",
+  "title": "子どもの解熱剤、何時間あける？アセトアミノフェンとイブプロフェンを交互に使うときの注意",
+  "url": "/ja/posts/fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids.html",
+  "keyword": "解熱剤",
+  "hooks": [
+    "今すぐできる解熱剤3つのポイント",
+    "実は逆効果かも？解熱剤"
+  ],
+  "hookTypes": [
+    "number",
+    "myth"
+  ],
+  "hashtags": [
+    "#健康",
+    "#健康情報"
+  ],
+  "image": "social/x/fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids/card.png",
+  "posts": {
+    "a": {
+      "body": "今すぐできる解熱剤3つのポイント\n\n✅ アセトアミノフェン:1回10〜15mg\n✅ イブプロフェン:1回5〜10mg\n✅ デキシブプロフェン:1回5〜7mg\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "text": "今すぐできる解熱剤3つのポイント\n\n✅ アセトアミノフェン:1回10〜15mg\n✅ イブプロフェン:1回5〜10mg\n✅ デキシブプロフェン:1回5〜7mg\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids.html?utm_source=x&utm_medium=social&utm_campaign=fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids&utm_content=reply_a",
+      "hookType": "number",
+      "link": "https://healthfortune.co.kr/ja/posts/fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids.html?utm_source=x&utm_medium=social&utm_campaign=fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids&utm_content=reply_a",
+      "weighted": 216,
+      "charCount": 128,
+      "ok": true
+    },
+    "b": {
+      "body": "実は逆効果かも？解熱剤\n\n✅ アセトアミノフェン:1回10〜15mg\n✅ イブプロフェン:1回5〜10mg\n✅ デキシブプロフェン:1回5〜7mg\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "text": "実は逆効果かも？解熱剤\n\n✅ アセトアミノフェン:1回10〜15mg\n✅ イブプロフェン:1回5〜10mg\n✅ デキシブプロフェン:1回5〜7mg\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids.html?utm_source=x&utm_medium=social&utm_campaign=fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids&utm_content=reply_b",
+      "hookType": "myth",
+      "link": "https://healthfortune.co.kr/ja/posts/fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids.html?utm_source=x&utm_medium=social&utm_campaign=fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids&utm_content=reply_b",
+      "weighted": 237,
+      "charCount": 139,
+      "ok": true
+    }
+  },
+  "variants": [
+    {
+      "variant": "a",
+      "hookType": "number",
+      "body": "今すぐできる解熱剤3つのポイント\n\n✅ アセトアミノフェン:1回10〜15mg\n✅ イブプロフェン:1回5〜10mg\n✅ デキシブプロフェン:1回5〜7mg\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids.html?utm_source=x&utm_medium=social&utm_campaign=fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids&utm_content=reply_a",
+      "charCount": 128,
+      "image": "social/x/fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids/card.png"
+    },
+    {
+      "variant": "b",
+      "hookType": "myth",
+      "body": "実は逆効果かも？解熱剤\n\n✅ アセトアミノフェン:1回10〜15mg\n✅ イブプロフェン:1回5〜10mg\n✅ デキシブプロフェン:1回5〜7mg\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids.html?utm_source=x&utm_medium=social&utm_campaign=fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids&utm_content=reply_b",
+      "charCount": 139,
+      "image": "social/x/fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids/card.png"
+    }
+  ],
+  "checklist": [
+    "アセトアミノフェン:1回10〜15mg",
+    "イブプロフェン:1回5〜10mg",
+    "デキシブプロフェン:1回5〜7mg"
+  ],
+  "points": [
+    "アセトアミノフェン:1回10〜15mg",
+    "イブプロフェン:1回5〜10mg",
+    "デキシブプロフェン:1回5〜7mg"
+  ],
+  "card": {
+    "vertical": "card.png",
+    "og": "card_og.png",
+    "alt": "この記事のポイント：アセトアミノフェン:1回10〜15mg、イブプロフェン:1回5〜10mg、デキシブプロフェン:1回5〜7mg。健康フロー。"
+  },
+  "cardResults": [
+    {
+      "file": "card.png",
+      "path": "/home/user/secondwebsite/social/x/fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids/card.png",
+      "w": 1080,
+      "h": 1350,
+      "overflow": false,
+      "bytes": 363095,
+      "over1mb": false
+    },
+    {
+      "file": "card_og.png",
+      "path": "/home/user/secondwebsite/social/x/fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids/card_og.png",
+      "w": 1200,
+      "h": 675,
+      "overflow": false,
+      "bytes": 216937,
+      "over1mb": false
+    }
+  ],
+  "forbidden": {
+    "a": [],
+    "b": [],
+    "hooks": []
+  },
+  "generatedAt": "2026-12-01T22:03:16.685Z"
+}
