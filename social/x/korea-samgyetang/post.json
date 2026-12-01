@@ -1,0 +1,103 @@
+{
+  "slug": "korea-samgyetang",
+  "series": "korea",
+  "title": "サムゲタンの栄養と家で作る方法｜韓国人が夏と冬に食べる理由",
+  "url": "/ja/posts/korea-samgyetang.html",
+  "keyword": "サムゲタン",
+  "hooks": [
+    "今すぐできるサムゲタン5つのチェック",
+    "実は逆効果かも？サムゲタン"
+  ],
+  "hookTypes": [
+    "number",
+    "myth"
+  ],
+  "hashtags": [
+    "#韓国",
+    "#健康習慣"
+  ],
+  "image": "social/x/korea-samgyetang/card.png",
+  "posts": {
+    "a": {
+      "body": "今すぐできるサムゲタン5つのチェック\n\n✅ 温かくて食べごたえのある汁物を\n✅ 鶏肉と穀物を一緒に\n✅ 来客やお祝いの席に、見栄えのする料理を出…\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "text": "今すぐできるサムゲタン5つのチェック\n\n✅ 温かくて食べごたえのある汁物を\n✅ 鶏肉と穀物を一緒に\n✅ 来客やお祝いの席に、見栄えのする料理を出…\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/korea-samgyetang.html?utm_source=x&utm_medium=social&utm_campaign=korea-samgyetang&utm_content=reply_a",
+      "hookType": "number",
+      "link": "https://healthfortune.co.kr/ja/posts/korea-samgyetang.html?utm_source=x&utm_medium=social&utm_campaign=korea-samgyetang&utm_content=reply_a",
+      "weighted": 246,
+      "charCount": 133,
+      "ok": true
+    },
+    "b": {
+      "body": "実は逆効果かも？サムゲタン\n\n✅ 温かくて食べごたえのある汁物を\n✅ 鶏肉と穀物を一緒に\n✅ 来客やお祝いの席に、見栄えのする料理を出…\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "text": "実は逆効果かも？サムゲタン\n\n✅ 温かくて食べごたえのある汁物を\n✅ 鶏肉と穀物を一緒に\n✅ 来客やお祝いの席に、見栄えのする料理を出…\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/korea-samgyetang.html?utm_source=x&utm_medium=social&utm_campaign=korea-samgyetang&utm_content=reply_b",
+      "hookType": "myth",
+      "link": "https://healthfortune.co.kr/ja/posts/korea-samgyetang.html?utm_source=x&utm_medium=social&utm_campaign=korea-samgyetang&utm_content=reply_b",
+      "weighted": 267,
+      "charCount": 144,
+      "ok": true
+    }
+  },
+  "variants": [
+    {
+      "variant": "a",
+      "hookType": "number",
+      "body": "今すぐできるサムゲタン5つのチェック\n\n✅ 温かくて食べごたえのある汁物を\n✅ 鶏肉と穀物を一緒に\n✅ 来客やお祝いの席に、見栄えのする料理を出…\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/korea-samgyetang.html?utm_source=x&utm_medium=social&utm_campaign=korea-samgyetang&utm_content=reply_a",
+      "charCount": 133,
+      "image": "social/x/korea-samgyetang/card.png"
+    },
+    {
+      "variant": "b",
+      "hookType": "myth",
+      "body": "実は逆効果かも？サムゲタン\n\n✅ 温かくて食べごたえのある汁物を\n✅ 鶏肉と穀物を一緒に\n✅ 来客やお祝いの席に、見栄えのする料理を出…\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/korea-samgyetang.html?utm_source=x&utm_medium=social&utm_campaign=korea-samgyetang&utm_content=reply_b",
+      "charCount": 144,
+      "image": "social/x/korea-samgyetang/card.png"
+    }
+  ],
+  "checklist": [
+    "温かくて食べごたえのある汁物を",
+    "鶏肉と穀物を一緒に、やさしい味で食べたい",
+    "来客やお祝いの席に、見栄えのする料理を…",
+    "辛くない、くせのない韓国料理を試してみ…",
+    "夏バテ気味で、さっぱりした温かい料理が…"
+  ],
+  "points": [
+    "温かくて食べごたえのある汁物を、ひと鉢で用意したい",
+    "鶏肉と穀物を一緒に、やさしい味で食べたい",
+    "来客やお祝いの席に、見栄えのする料理を出したい"
+  ],
+  "card": {
+    "vertical": "card.png",
+    "og": "card_og.png",
+    "alt": "セルフチェック：温かくて食べごたえのある汁物を、鶏肉と穀物を一緒に、やさしい味で食べたい、来客やお祝いの席に、見栄えのする料理を…、辛くない、くせのない韓国料理を試してみ…、夏バテ気味で、さっぱりした温かい料理が…。当てはまる数を確認。健康フロー。"
+  },
+  "cardResults": [
+    {
+      "file": "card.png",
+      "path": "/home/user/secondwebsite/social/x/korea-samgyetang/card.png",
+      "w": 1080,
+      "h": 1350,
+      "overflow": false,
+      "bytes": 446525,
+      "over1mb": false
+    },
+    {
+      "file": "card_og.png",
+      "path": "/home/user/secondwebsite/social/x/korea-samgyetang/card_og.png",
+      "w": 1200,
+      "h": 675,
+      "overflow": false,
+      "bytes": 258938,
+      "over1mb": false
+    }
+  ],
+  "forbidden": {
+    "a": [],
+    "b": [],
+    "hooks": []
+  },
+  "generatedAt": "2026-12-01T01:30:26.703Z"
+}
