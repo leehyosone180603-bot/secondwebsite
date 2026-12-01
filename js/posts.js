@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "age-chart-2027-by-birth-year-international-age",
+    title: "2027 나이표, 몇 년생이 몇 살? 만 나이·연 나이·세는 나이 한눈에 정리",
+    summary: "2027 나이표를 출생연도별 만 나이·연 나이·세는 나이로 정리했습니다. 정미년 양띠 기준, 설 전 출생아 띠, 2027년에 달라지는 환갑·술담배·건강검진 나이까지 확인하세요.",
+    category: "calc",
+    date: "2026-12-01",
+    url: "/posts/age-chart-2027-by-birth-year-international-age.html",
+    image: "/img/age-chart-2027-by-birth-year-international-age-1.jpg",
+  },
+  {
     id: "how-to-wash-strawberries-vinegar-baking-soda-storage",
     title: "딸기 씻는 법, 식초·베이킹소다 필요할까? 꼭지째 5분 담그고 30초 헹구기",
     summary: "딸기 씻는 법을 단계별로 정리했습니다. 꼭지째 찬물에 짧게 담갔다가 흐르는 물에 헹구는 순서, 식초·베이킹소다 효과, 무르지 않게 보관하는 법까지 확인하세요.",
