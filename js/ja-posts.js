@@ -1,6 +1,7 @@
 /* 일본어 건강 미러 글 레지스트리 (factory-publish-ja.js 가 자동 갱신) */
 (function (root) {
   var JA_POSTS = [
+    { id: "winter-static-electricity-prevention-tips", title: "冬の静電気を防ぐ4つの方法｜ドアノブ・ニットのバチッを減らす湿度・保湿・素材のコツ", summary: "冬に静電気が強い理由と防ぐ方法を整理。室内の湿度40〜60%、保湿、綿素材の重ね着、ドアノブのつかみ方、セルフ給油の注意点まで紹介します。", category: "info", date: "2026-12-01", url: "/ja/posts/winter-static-electricity-prevention-tips.html", image: "/img/winter-static-electricity-prevention-tips-1.jpg" },
     { id: "korea-samgyetang", title: "サムゲタンの栄養と家で作る方法｜韓国人が夏と冬に食べる理由", summary: "韓国の定番サムゲタン(参鶏湯)の家での作り方と栄養を紹介。鶏にもち米や高麗人参を詰めて煮込む手順、夏に食べる理由、塩分や高麗人参の注意点までまとめました。", category: "korea", date: "2026-12-01", url: "/ja/posts/korea-samgyetang.html", image: "/img/korea-samgyetang-1.jpg" },
     { id: "korea-corn-silk-tea", title: "とうもろこしのひげ茶(オクスス茶)はむくみに？韓国の定番健康茶", summary: "韓国の定番、とうもろこしのひげ茶(オクススチャ)の作り方と飲み方を紹介。香ばしい煮出し方、冷茶や水代わりの楽しみ方、カリウムや水分制限がある場合の注意点までまとめました。", category: "korea", date: "2026-12-01", url: "/ja/posts/korea-corn-silk-tea.html", image: "/img/korea-corn-silk-tea-1.jpg" },
     { id: "how-to-wash-strawberries-vinegar-baking-soda-storage", title: "いちごの洗い方｜お酢・重曹は必要？ヘタごと短く浸けて流水ですすぐ", summary: "いちごの洗い方を手順ごとに整理。ヘタごと冷水に短く浸けて流水ですすぐ順番、お酢・重曹の効果、やわらかくせず保存するコツまで紹介します。", category: "food", date: "2026-12-01", url: "/ja/posts/how-to-wash-strawberries-vinegar-baking-soda-storage.html", image: "/img/how-to-wash-strawberries-vinegar-baking-soda-storage-1.jpg" },

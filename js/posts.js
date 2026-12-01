@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "winter-static-electricity-prevention-tips",
+    title: "겨울 정전기 없애는 법, 문고리·니트 따끔함 줄이는 습도·보습·옷 소재 요령",
+    summary: "겨울 정전기가 심한 이유와 없애는 법을 정리했습니다. 실내 습도 40~60% 유지, 보습, 면 소재 겹쳐 입기, 문고리 잡는 요령, 셀프주유소 주의점까지 확인하세요.",
+    category: "info",
+    date: "2026-12-01",
+    url: "/posts/winter-static-electricity-prevention-tips.html",
+    image: "/img/winter-static-electricity-prevention-tips-1.jpg",
+  },
+  {
     id: "age-chart-2027-by-birth-year-international-age",
     title: "2027 나이표, 몇 년생이 몇 살? 만 나이·연 나이·세는 나이 한눈에 정리",
     summary: "2027 나이표를 출생연도별 만 나이·연 나이·세는 나이로 정리했습니다. 정미년 양띠 기준, 설 전 출생아 띠, 2027년에 달라지는 환갑·술담배·건강검진 나이까지 확인하세요.",
