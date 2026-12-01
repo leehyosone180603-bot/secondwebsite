@@ -1,17 +1,17 @@
-# X 게시 예정 — 2026-11-30
+# X 게시 예정 — 2026-12-01
 
-_대기 138건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初回リプ)** 을 직접 달아 링크를 넣으세요._
+_대기 140건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初回リプ)** 을 직접 달아 링크를 넣으세요._
 
-## 07:30 JST · ipdeot-timing-symptoms (A)
+## 07:30 JST · naengbangbyeong-early-4symptoms (A)
 
 **본문:**
 
 ```
-今すぐできるつわり6つのポイント
+今すぐできる冷房病3つのポイント
 
-✅ 胃がむかむかする
-✅ 食べ物のにおいに敏感になる
-✅ 特定の食べ物が嫌になる／好きだった食べ…
+✅ エアコンの風が体に直接当たらないよう
+✅ 最低2時間ごとに5分ずつ換気して酸素を…
+✅ 冷たい飲み物の代わりにぬるま湯や温かい…
 
 今日からできるものを一つ選んでみてください。
 あなたはどれから試しますか？
@@ -23,23 +23,23 @@ _대기 138건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初�
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/ipdeot-timing-symptoms.html?utm_source=x&utm_medium=social&utm_campaign=ipdeot-timing-symptoms&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/naengbangbyeong-early-4symptoms.html?utm_source=x&utm_medium=social&utm_campaign=naengbangbyeong-early-4symptoms&utm_content=reply_a
 ```
 
-이미지: `social/x/ipdeot-timing-symptoms/card.png` · 대체텍스트: この記事のポイント：胃がむかむかする、食べ物のにおいに敏感になる、特定の食べ物が嫌になる／好きだった食べ…、吐き気・嘔吐、食の好みの変化、空腹時の吐き気。健康フロー。
+이미지: `social/x/naengbangbyeong-early-4symptoms/card.png` · 대체텍스트: この記事のポイント：エアコンの風が体に直接当たらないよう、最低2時間ごとに5分ずつ換気して酸素を…、冷たい飲み物の代わりにぬるま湯や温かい…。健康フロー。
 
 ---
 
-## 12:10 JST · jangyeom-good-5foods (A)
+## 12:10 JST · national-health-checkup-year-end-missed (A)
 
 **본문:**
 
 ```
-今すぐできる腸炎によい食べ物6つのポイント
+国の健康診断を年末までに受け損ねたら？
 
-✅ 初期から回復期まで、段階ごとに取り入れ…
-✅ ① 最初の一、二日は白がゆから始めまし…
-✅ ② お腹が少し落ち着いたらバナナを添え…
+✅ 12月に予約が集中する理由と
+✅ 国の健康診断を年末までに受けられないと…
+✅ 受け損ねたら、翌年1月の「未受診者追加…
 
 今日からできるものを一つ選んでみてください。
 あなたはどれから試しますか？
@@ -51,23 +51,23 @@ https://healthfortune.co.kr/ja/posts/ipdeot-timing-symptoms.html?utm_source=x&ut
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/jangyeom-good-5foods.html?utm_source=x&utm_medium=social&utm_campaign=jangyeom-good-5foods&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/national-health-checkup-year-end-missed.html?utm_source=x&utm_medium=social&utm_campaign=national-health-checkup-year-end-missed&utm_content=reply_a
 ```
 
-이미지: `social/x/jangyeom-good-5foods/card.png` · 대체텍스트: この記事のポイント：初期から回復期まで、段階ごとに取り入れ…、① 最初の一、二日は白がゆから始めまし…、② お腹が少し落ち着いたらバナナを添え…、③ お腹がねじれるときは梅茶を薄めに、④ 回復期にはゆでじゃがいもでしっかりと、⑤ 何よりも、温かい麦茶で水分を補いま…。健康フロー。
+이미지: `social/x/national-health-checkup-year-end-missed/card.png` · 대체텍스트: この記事のポイント：12月に予約が集中する理由と、国の健康診断を年末までに受けられないと…、受け損ねたら、翌年1月の「未受診者追加…、がん検診も繰り越せる?、検診前日の準備物と注意点。健康フロー。
 
 ---
 
-## 15:30 JST · jeonripseon-good-5foods (A)
+## 15:30 JST · pasangpung-symptoms-vaccine (A)
 
 **본문:**
 
 ```
-今すぐできる前立腺によい食べ物3つのポイント
+今すぐできる破傷風6つのポイント
 
-✅ 朝の食卓に加熱したトマト
-✅ 肉中心の食事から魚と野菜の比重を少しず…
-✅ 長く座ったままの習慣を減らし
+✅ あごと首の筋肉のこわばり
+✅ 飲み込みにくさ
+✅ 首と肩の痛み
 
 今日からできるものを一つ選んでみてください。
 あなたはどれから試しますか？
@@ -79,23 +79,23 @@ https://healthfortune.co.kr/ja/posts/jangyeom-good-5foods.html?utm_source=x&utm_
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/jeonripseon-good-5foods.html?utm_source=x&utm_medium=social&utm_campaign=jeonripseon-good-5foods&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/pasangpung-symptoms-vaccine.html?utm_source=x&utm_medium=social&utm_campaign=pasangpung-symptoms-vaccine&utm_content=reply_a
 ```
 
-이미지: `social/x/jeonripseon-good-5foods/card.png` · 대체텍스트: この記事のポイント：朝の食卓に加熱したトマト、肉中心の食事から魚と野菜の比重を少しず…、長く座ったままの習慣を減らし。健康フロー。
+이미지: `social/x/pasangpung-symptoms-vaccine/card.png` · 대체텍스트: この記事のポイント：あごと首の筋肉のこわばり、飲み込みにくさ、首と肩の痛み、全身の筋けいれん、腹部が硬くこわばる感じ、ひどい場合は呼吸困難。健康フロー。
 
 ---
 
-## 18:30 JST · jwijeot-causes-removal (A)
+## 18:30 JST · sonjeorim-numbness-causes (A)
 
 **본문:**
 
 ```
-今すぐできる首いぼ6つのポイント
+今すぐできる手のしびれ6つのポイント
 
-✅ 皮膚の摩擦
-✅ 加齢
-✅ 遺伝的な影響
+✅ 手根管症候群
+✅ 頸椎椎間板ヘルニア
+✅ 血行障害
 
 今日からできるものを一つ選んでみてください。
 あなたはどれから試しますか？
@@ -107,23 +107,23 @@ https://healthfortune.co.kr/ja/posts/jeonripseon-good-5foods.html?utm_source=x&u
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/jwijeot-causes-removal.html?utm_source=x&utm_medium=social&utm_campaign=jwijeot-causes-removal&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/sonjeorim-numbness-causes.html?utm_source=x&utm_medium=social&utm_campaign=sonjeorim-numbness-causes&utm_content=reply_a
 ```
 
-이미지: `social/x/jwijeot-causes-removal/card.png` · 대체텍스트: この記事のポイント：皮膚の摩擦、加齢、遺伝的な影響、肥満、ホルモンの変化／妊娠、糖尿病。健康フロー。
+이미지: `social/x/sonjeorim-numbness-causes/card.png` · 대체텍스트: この記事のポイント：手根管症候群、頸椎椎間板ヘルニア、血行障害、関節炎、糖尿病による末梢神経の損傷、ビタミンB群の不足。健康フロー。
 
 ---
 
-## 21:00 JST · meong-bruise-causes-remedy (A)
+## 21:00 JST · sontop-hangnail-care (A)
 
 **본문:**
 
 ```
-今すぐできるあざ3つのポイント
+今すぐできる爪4つのポイント
 
-✅ 運動中の強い圧迫や、重い物を持ったとき…
-✅ 年齢を重ねて皮膚と血管が弱くなったとき
-✅ ビタミンC・ビタミンKが不足していたり
+✅ 手で引っ張らず 爪切りで皮膚の近くから…
+✅ 手を洗ったあとは ハンドクリーム で必…
+✅ 爪が長いと周りの皮膚を刺激するので 短…
 
 今日からできるものを一つ選んでみてください。
 あなたはどれから試しますか？
@@ -135,10 +135,10 @@ https://healthfortune.co.kr/ja/posts/jwijeot-causes-removal.html?utm_source=x&ut
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/meong-bruise-causes-remedy.html?utm_source=x&utm_medium=social&utm_campaign=meong-bruise-causes-remedy&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/sontop-hangnail-care.html?utm_source=x&utm_medium=social&utm_campaign=sontop-hangnail-care&utm_content=reply_a
 ```
 
-이미지: `social/x/meong-bruise-causes-remedy/card.png` · 대체텍스트: この記事のポイント：運動中の強い圧迫や、重い物を持ったとき…、年齢を重ねて皮膚と血管が弱くなったとき、ビタミンC・ビタミンKが不足していたり。健康フロー。
+이미지: `social/x/sontop-hangnail-care/card.png` · 대체텍스트: この記事のポイント：手で引っ張らず 爪切りで皮膚の近くから…、手を洗ったあとは ハンドクリーム で必…、爪が長いと周りの皮膚を刺激するので 短…、寝る前に キューティクルオイル を時々…。健康フロー。
 
 ---
 

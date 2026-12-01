@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "how-to-wash-strawberries-vinegar-baking-soda-storage",
+    title: "딸기 씻는 법, 식초·베이킹소다 필요할까? 꼭지째 5분 담그고 30초 헹구기",
+    summary: "딸기 씻는 법을 단계별로 정리했습니다. 꼭지째 찬물에 짧게 담갔다가 흐르는 물에 헹구는 순서, 식초·베이킹소다 효과, 무르지 않게 보관하는 법까지 확인하세요.",
+    category: "food",
+    date: "2026-12-01",
+    url: "/posts/how-to-wash-strawberries-vinegar-baking-soda-storage.html",
+    image: "/img/how-to-wash-strawberries-vinegar-baking-soda-storage-1.jpg",
+  },
+  {
     id: "military-service-exam-2027-born-2008-schedule",
     title: "2027 병역판정검사 대상 몇 년생? 2008년생 기준과 본인선택·연기 방법 정리",
     summary: "2027 병역판정검사 대상은 19세가 되는 2008년생입니다. 출생연도별 검사 시기 계산법, 검사 날짜·장소 본인선택 방법, 20세 검사 후 입영과의 차이, 연기 사유를 정리했습니다.",
