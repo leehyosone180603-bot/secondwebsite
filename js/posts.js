@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "airline-ticket-infant-child-age-criteria-fare",
+    title: "항공권 유아 소아 나이 기준, 만 2세·만 12세 언제부터? 탑승일 기준 요금 차이 정리",
+    summary: "항공권 유아·소아 나이 기준을 정리했습니다. 생후 7일~만 2세 미만 유아, 만 2~12세 미만 소아 구분과 국내선·국제선 요금, 여행 중 두 돌이 되는 경우 대처법까지 확인하세요.",
+    category: "calc",
+    date: "2026-12-01",
+    url: "/posts/airline-ticket-infant-child-age-criteria-fare.html",
+    image: "/img/airline-ticket-infant-child-age-criteria-fare-1.jpg",
+  },
+  {
     id: "winter-static-electricity-prevention-tips",
     title: "겨울 정전기 없애는 법, 문고리·니트 따끔함 줄이는 습도·보습·옷 소재 요령",
     summary: "겨울 정전기가 심한 이유와 없애는 법을 정리했습니다. 실내 습도 40~60% 유지, 보습, 면 소재 겹쳐 입기, 문고리 잡는 요령, 셀프주유소 주의점까지 확인하세요.",
