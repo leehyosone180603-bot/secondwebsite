@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "shingles-vaccine-age-free-eligibility-2026",
+    title: "대상포진 예방접종 나이 몇 살부터? 2026 지자체 무료 기준과 생백신·싱그릭스 차이",
+    summary: "대상포진 예방접종은 50세 이상 권장, 무료 지원은 지자체별로 65세·60세 이상 등 기준이 다릅니다. 생백신 1회와 싱그릭스 2회 차이, 앓은 뒤 접종 시기를 정리했습니다.",
+    category: "calc",
+    date: "2026-12-02",
+    url: "/posts/shingles-vaccine-age-free-eligibility-2026.html",
+    image: "/img/shingles-vaccine-age-free-eligibility-2026-1.jpg",
+  },
+  {
     id: "fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids",
     title: "해열제 교차복용 간격 몇 시간? 아세트아미노펜·이부프로펜 번갈아 먹일 때 지킬 것",
     summary: "아세트아미노펜 4~6시간, 이부프로펜 6~8시간 등 식약처 기준 해열제 간격과 교차복용 시 최소 2시간 원칙, 같은 계열 주의, 병원 가야 할 신호를 정리했습니다.",
