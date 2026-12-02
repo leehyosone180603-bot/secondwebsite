@@ -1,6 +1,7 @@
 /* 일본어 건강 미러 글 레지스트리 (factory-publish-ja.js 가 자동 갱신) */
 (function (root) {
   var JA_POSTS = [
+    { id: "flu-daycare-school-return-criteria-24-hours-fever-free", title: "【韓国】インフルエンザの登園はいつから？解熱剤なしで24時間の目安と書類", summary: "韓国のインフルエンザ登園・登校の目安(解熱剤なしで平熱24時間)と必要書類、出席の扱いを整理。日本の学校保健安全法の基準との違いもあわせて紹介します。", category: "info", date: "2026-12-02", url: "/ja/posts/flu-daycare-school-return-criteria-24-hours-fever-free.html", image: "/img/flu-daycare-school-return-criteria-24-hours-fever-free-1.jpg" },
     { id: "lingering-cough-after-flu-causes-when-to-see-doctor", title: "インフルエンザ後のせきが長引く理由｜3週間を超えたら確認したいことと受診の目安", summary: "インフルエンザ後にせきだけが長引く理由を整理。感染後せきの仕組み、3週間・8週間で分ける目安、紛らわしい原因、家での工夫と病院へ行くべきサインを紹介します。", category: "info", date: "2026-12-02", url: "/ja/posts/lingering-cough-after-flu-causes-when-to-see-doctor.html", image: "/img/lingering-cough-after-flu-causes-when-to-see-doctor-1.jpg" },
     { id: "korea-kimchi-daily", title: "キムチは1日何グラムが目安？塩分と腸活のバランス", summary: "キムチは1日どれくらいが目安かを、日本の食塩相当量の目標量(2025年版)をもとに整理。小皿1〜2枚分の目安、塩分との付き合い方、辛さを抑える種類まで紹介します。", category: "korea", date: "2026-12-02", url: "/ja/posts/korea-kimchi-daily.html", image: "/img/korea-kimchi-daily-1.jpg" },
     { id: "korea-seaweed-soup", title: "韓国では誕生日にわかめスープ？産後に飲む理由と栄養", summary: "韓国の定番わかめスープ(ミヨックッ)の作り方と、誕生日や産後に飲む文化的な背景を紹介。ヨウ素など海藻の含有成分と、とりすぎを避ける注意点までまとめました。", category: "korea", date: "2026-12-02", url: "/ja/posts/korea-seaweed-soup.html", image: "/img/korea-seaweed-soup-1.jpg" },

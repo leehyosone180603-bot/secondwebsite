@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "flu-daycare-school-return-criteria-24-hours-fever-free",
+    title: "독감 등원 기준, 열 내리고 언제 보내나? 해열제 없이 24시간·서류·출석인정 정리",
+    summary: "독감 걸린 아이 언제 등원·등교할 수 있을까? 해열제 없이 정상 체온 회복 후 24시간 기준, 해열제 복용 시 48시간 관찰, 어린이집 제출 서류와 학교 출석 인정까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-02",
+    url: "/posts/flu-daycare-school-return-criteria-24-hours-fever-free.html",
+    image: "/img/flu-daycare-school-return-criteria-24-hours-fever-free-1.jpg",
+  },
+  {
     id: "dental-implant-health-insurance-age-65-born-1962",
     title: "임플란트 건강보험 나이 만 65세, 1962년생은 언제부터? 평생 2개·본인부담 30%와 2027 무치악 확대",
     summary: "임플란트 건강보험은 몇 살부터? 만 65세 만 나이 기준, 1962년생 적용 시기, 등록 순서, 평생 2개·본인부담 30%, 2027년 완전 무치악 확대 예정까지 정리했습니다.",
