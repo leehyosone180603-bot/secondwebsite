@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "year-end-tax-dependent-age-criteria-2026-by-birth-year",
+    title: "연말정산 부양가족 나이 기준, 2026년 귀속 몇 년생까지? 부모 1966년·자녀 2006년 출생 정리",
+    summary: "2026년 귀속 연말정산 부양가족 나이 기준을 출생연도로 정리했습니다. 부모 만 60세 이상(1966년 이전), 자녀 만 20세 이하(2006년 이후), 하루라도 규칙, 소득 요건과 중복 공제 주의점까지 확인하세요.",
+    category: "calc",
+    date: "2026-12-03",
+    url: "/posts/year-end-tax-dependent-age-criteria-2026-by-birth-year.html",
+    image: "/img/year-end-tax-dependent-age-criteria-2026-by-birth-year-1.jpg",
+  },
+  {
     id: "flu-daycare-school-return-criteria-24-hours-fever-free",
     title: "독감 등원 기준, 열 내리고 언제 보내나? 해열제 없이 24시간·서류·출석인정 정리",
     summary: "독감 걸린 아이 언제 등원·등교할 수 있을까? 해열제 없이 정상 체온 회복 후 24시간 기준, 해열제 복용 시 48시간 관찰, 어린이집 제출 서류와 학교 출석 인정까지 정리했습니다.",
