@@ -1,17 +1,17 @@
-# X 게시 예정 — 2026-12-01
+# X 게시 예정 — 2026-12-02
 
-_대기 148건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初回リプ)** 을 직접 달아 링크를 넣으세요._
+_대기 152건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初回リプ)** 을 직접 달아 링크를 넣으세요._
 
-## 07:30 JST · naengbangbyeong-early-4symptoms (A)
+## 07:30 JST · tongpung-avoid-5foods (A)
 
 **본문:**
 
 ```
-今すぐできる冷房病3つのポイント
+今すぐできる痛風によくない食べ物3つのポイント
 
-✅ エアコンの風が体に直接当たらないよう
-✅ 最低2時間ごとに5分ずつ換気して酸素を…
-✅ 冷たい飲み物の代わりにぬるま湯や温かい…
+✅ お酒・ホルモン・青魚
+✅ 水をこまめに飲んで（1日2L前後）尿酸…
+✅ 野菜と低脂肪の乳製品を添えて食事のバラ…
 
 今日からできるものを一つ選んでみてください。
 あなたはどれから試しますか？
@@ -23,26 +23,26 @@ _대기 148건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初�
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/naengbangbyeong-early-4symptoms.html?utm_source=x&utm_medium=social&utm_campaign=naengbangbyeong-early-4symptoms&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/tongpung-avoid-5foods.html?utm_source=x&utm_medium=social&utm_campaign=tongpung-avoid-5foods&utm_content=reply_a
 ```
 
-이미지: `social/x/naengbangbyeong-early-4symptoms/card.png` · 대체텍스트: この記事のポイント：エアコンの風が体に直接当たらないよう、最低2時間ごとに5分ずつ換気して酸素を…、冷たい飲み物の代わりにぬるま湯や温かい…。健康フロー。
+이미지: `social/x/tongpung-avoid-5foods/card.png` · 대체텍스트: この記事のポイント：お酒・ホルモン・青魚、水をこまめに飲んで（1日2L前後）尿酸…、野菜と低脂肪の乳製品を添えて食事のバラ…。健康フロー。
 
 ---
 
-## 12:10 JST · national-health-checkup-year-end-missed (A)
+## 12:10 JST · weekend-catch-up-sleep (A)
 
 **본문:**
 
 ```
-国の健康診断を年末までに受け損ねたら？
+今すぐできる寝だめ6つのチェック
 
-✅ 12月に予約が集中する理由と
-✅ 国の健康診断を年末までに受けられないと…
-✅ 受け損ねたら、翌年1月の「未受診者追加…
+✅ 平日と休日で、起床時刻が2時間以上ずれている
+✅ 休日は昼近くまで寝てしまうことが多い
+✅ 日曜の夜は、なかなか寝つけない
 
-今日からできるものを一つ選んでみてください。
-あなたはどれから試しますか？
+気になるサインが続くときは、無理せず医師にご相談ください。
+あなたはいくつ当てはまりましたか？
 
 #健康 #健康情報
 ```
@@ -51,23 +51,23 @@ https://healthfortune.co.kr/ja/posts/naengbangbyeong-early-4symptoms.html?utm_so
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/national-health-checkup-year-end-missed.html?utm_source=x&utm_medium=social&utm_campaign=national-health-checkup-year-end-missed&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/weekend-catch-up-sleep.html?utm_source=x&utm_medium=social&utm_campaign=weekend-catch-up-sleep&utm_content=reply_a
 ```
 
-이미지: `social/x/national-health-checkup-year-end-missed/card.png` · 대체텍스트: この記事のポイント：12月に予約が集中する理由と、国の健康診断を年末までに受けられないと…、受け損ねたら、翌年1月の「未受診者追加…、がん検診も繰り越せる?、検診前日の準備物と注意点。健康フロー。
+이미지: `social/x/weekend-catch-up-sleep/card.png` · 대체텍스트: セルフチェック：平日と休日で、起床時刻が2時間以上ずれ…、休日は昼近くまで寝てしまうことが多い、日曜の夜は、なかなか寝つけない、一週間のなかで、月曜の朝が一番つらい、平日の日中に強い眠気を感じる、目覚ましがないと、自力ではなかなか起き…。当てはまる数を確認。健康フロー。
 
 ---
 
-## 15:30 JST · pasangpung-symptoms-vaccine (A)
+## 15:30 JST · winter-constipation-gut-habits (A)
 
 **본문:**
 
 ```
-今すぐできる破傷風6つのポイント
+実は逆効果かも？冬
 
-✅ あごと首の筋肉のこわばり
-✅ 飲み込みにくさ
-✅ 首と肩の痛み
+✅ 冬の便通の乱れは水分不足・活動量の低下・冷え
+✅ 腸を動かす習慣は水分・2種類の食物繊維・運動
+✅ 血便・体重減少・貧血・急な便通の変化があるときは自己処…
 
 今日からできるものを一つ選んでみてください。
 あなたはどれから試しますか？
@@ -79,23 +79,23 @@ https://healthfortune.co.kr/ja/posts/national-health-checkup-year-end-missed.htm
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/pasangpung-symptoms-vaccine.html?utm_source=x&utm_medium=social&utm_campaign=pasangpung-symptoms-vaccine&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/winter-constipation-gut-habits.html?utm_source=x&utm_medium=social&utm_campaign=winter-constipation-gut-habits&utm_content=reply_a
 ```
 
-이미지: `social/x/pasangpung-symptoms-vaccine/card.png` · 대체텍스트: この記事のポイント：あごと首の筋肉のこわばり、飲み込みにくさ、首と肩の痛み、全身の筋けいれん、腹部が硬くこわばる感じ、ひどい場合は呼吸困難。健康フロー。
+이미지: `social/x/winter-constipation-gut-habits/card.png` · 대체텍스트: この記事のポイント：冬の便通の乱れは水分不足・活動量の低下、腸を動かす習慣は水分・2種類の食物繊維、血便・体重減少・貧血。健康フロー。
 
 ---
 
-## 18:30 JST · sonjeorim-numbness-causes (A)
+## 18:30 JST · winter-itchy-dry-skin-causes (A)
 
 **본문:**
 
 ```
-今すぐできる手のしびれ6つのポイント
+実は逆効果かも？冬
 
-✅ 手根管症候群
-✅ 頸椎椎間板ヘルニア
-✅ 血行障害
+✅ シャワー直後や就寝時にかゆみが強くなる
+✅ 肌がつっぱり、白い粉のような角質が出る
+✅ かいた部分が赤くなったり
 
 今日からできるものを一つ選んでみてください。
 あなたはどれから試しますか？
@@ -107,23 +107,23 @@ https://healthfortune.co.kr/ja/posts/pasangpung-symptoms-vaccine.html?utm_source
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/sonjeorim-numbness-causes.html?utm_source=x&utm_medium=social&utm_campaign=sonjeorim-numbness-causes&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/winter-itchy-dry-skin-causes.html?utm_source=x&utm_medium=social&utm_campaign=winter-itchy-dry-skin-causes&utm_content=reply_a
 ```
 
-이미지: `social/x/sonjeorim-numbness-causes/card.png` · 대체텍스트: この記事のポイント：手根管症候群、頸椎椎間板ヘルニア、血行障害、関節炎、糖尿病による末梢神経の損傷、ビタミンB群の不足。健康フロー。
+이미지: `social/x/winter-itchy-dry-skin-causes/card.png` · 대체텍스트: この記事のポイント：シャワー直後や就寝時にかゆみが強くなる、肌がつっぱり、白い粉のような角質が出る、かいた部分が赤くなったり、服を脱ぐときに静電気とともにチクチクする。健康フロー。
 
 ---
 
-## 21:00 JST · sontop-hangnail-care (A)
+## 21:00 JST · winter-vitamin-d-deficiency-symptoms (A)
 
 **본문:**
 
 ```
-今すぐできる爪4つのポイント
+冬のビタミンD不足の症状？
 
-✅ 手で引っ張らず 爪切りで皮膚の近くから…
-✅ 手を洗ったあとは ハンドクリーム で必…
-✅ 爪が長いと周りの皮膚を刺激するので 短…
+✅ 眠っても取れない疲労感とだるさ
+✅ 筋力の低下・筋肉痛、階段を上るときに脚…
+✅ 骨や腰が重だるい感じ
 
 今日からできるものを一つ選んでみてください。
 あなたはどれから試しますか？
@@ -135,10 +135,10 @@ https://healthfortune.co.kr/ja/posts/sonjeorim-numbness-causes.html?utm_source=x
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/sontop-hangnail-care.html?utm_source=x&utm_medium=social&utm_campaign=sontop-hangnail-care&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/winter-vitamin-d-deficiency-symptoms.html?utm_source=x&utm_medium=social&utm_campaign=winter-vitamin-d-deficiency-symptoms&utm_content=reply_a
 ```
 
-이미지: `social/x/sontop-hangnail-care/card.png` · 대체텍스트: この記事のポイント：手で引っ張らず 爪切りで皮膚の近くから…、手を洗ったあとは ハンドクリーム で必…、爪が長いと周りの皮膚を刺激するので 短…、寝る前に キューティクルオイル を時々…。健康フロー。
+이미지: `social/x/winter-vitamin-d-deficiency-symptoms/card.png` · 대체텍스트: この記事のポイント：眠っても取れない疲労感とだるさ、筋力の低下・筋肉痛、階段を上るときに脚…、骨や腰が重だるい感じ、風邪をひきやすい感じ、冬の気分の落ち込み・憂うつ感。健康フロー。
 
 ---
 

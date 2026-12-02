@@ -1,0 +1,103 @@
+{
+  "slug": "korea-kimchi-daily",
+  "series": "korea",
+  "title": "キムチは1日何グラムが目安？塩分と腸活のバランス",
+  "url": "/ja/posts/korea-kimchi-daily.html",
+  "keyword": "キムチ",
+  "hooks": [
+    "キムチは1日何グラムが目安？塩分と腸活のバランス",
+    "今すぐできるキムチ5つのチェック"
+  ],
+  "hookTypes": [
+    "myth",
+    "number"
+  ],
+  "hashtags": [
+    "#韓国",
+    "#健康習慣"
+  ],
+  "image": "social/x/korea-kimchi-daily/card.png",
+  "posts": {
+    "a": {
+      "body": "キムチは1日何グラムが目安？塩分と腸活のバランス\n\n✅ ごはんのたびに、たっぷりのキムチを添え…\n✅ キムチチゲやキムチチャーハンなど\n✅ ほかのおかずにも\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "text": "キムチは1日何グラムが目安？塩分と腸活のバランス\n\n✅ ごはんのたびに、たっぷりのキムチを添え…\n✅ キムチチゲやキムチチャーハンなど\n✅ ほかのおかずにも\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/korea-kimchi-daily.html?utm_source=x&utm_medium=social&utm_campaign=korea-kimchi-daily&utm_content=reply_a",
+      "hookType": "myth",
+      "link": "https://healthfortune.co.kr/ja/posts/korea-kimchi-daily.html?utm_source=x&utm_medium=social&utm_campaign=korea-kimchi-daily&utm_content=reply_a",
+      "weighted": 256,
+      "charCount": 138,
+      "ok": true
+    },
+    "b": {
+      "body": "今すぐできるキムチ5つのチェック\n\n✅ ごはんのたびに、たっぷりのキムチを添え…\n✅ キムチチゲやキムチチャーハンなど\n✅ ほかのおかずにも\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "text": "今すぐできるキムチ5つのチェック\n\n✅ ごはんのたびに、たっぷりのキムチを添え…\n✅ キムチチゲやキムチチャーハンなど\n✅ ほかのおかずにも\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/korea-kimchi-daily.html?utm_source=x&utm_medium=social&utm_campaign=korea-kimchi-daily&utm_content=reply_b",
+      "hookType": "number",
+      "link": "https://healthfortune.co.kr/ja/posts/korea-kimchi-daily.html?utm_source=x&utm_medium=social&utm_campaign=korea-kimchi-daily&utm_content=reply_b",
+      "weighted": 270,
+      "charCount": 146,
+      "ok": true
+    }
+  },
+  "variants": [
+    {
+      "variant": "a",
+      "hookType": "myth",
+      "body": "キムチは1日何グラムが目安？塩分と腸活のバランス\n\n✅ ごはんのたびに、たっぷりのキムチを添え…\n✅ キムチチゲやキムチチャーハンなど\n✅ ほかのおかずにも\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/korea-kimchi-daily.html?utm_source=x&utm_medium=social&utm_campaign=korea-kimchi-daily&utm_content=reply_a",
+      "charCount": 138,
+      "image": "social/x/korea-kimchi-daily/card.png"
+    },
+    {
+      "variant": "b",
+      "hookType": "number",
+      "body": "今すぐできるキムチ5つのチェック\n\n✅ ごはんのたびに、たっぷりのキムチを添え…\n✅ キムチチゲやキムチチャーハンなど\n✅ ほかのおかずにも\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/korea-kimchi-daily.html?utm_source=x&utm_medium=social&utm_campaign=korea-kimchi-daily&utm_content=reply_b",
+      "charCount": 146,
+      "image": "social/x/korea-kimchi-daily/card.png"
+    }
+  ],
+  "checklist": [
+    "ごはんのたびに、たっぷりのキムチを添え…",
+    "キムチチゲやキムチチャーハンなど",
+    "ほかのおかずにも、しょうゆやみそなど塩…",
+    "健康診断で塩分のとりすぎを指摘されたこ…",
+    "むくみやすい、のどが渇きやすいと感じる…"
+  ],
+  "points": [
+    "ごはんのたびに、たっぷりのキムチを添えている",
+    "キムチチゲやキムチチャーハンなど、キムチ料理をよく作る",
+    "ほかのおかずにも"
+  ],
+  "card": {
+    "vertical": "card.png",
+    "og": "card_og.png",
+    "alt": "セルフチェック：ごはんのたびに、たっぷりのキムチを添え…、キムチチゲやキムチチャーハンなど、ほかのおかずにも、しょうゆやみそなど塩…、健康診断で塩分のとりすぎを指摘されたこ…、むくみやすい、のどが渇きやすいと感じる…。当てはまる数を確認。健康フロー。"
+  },
+  "cardResults": [
+    {
+      "file": "card.png",
+      "path": "/home/user/secondwebsite/social/x/korea-kimchi-daily/card.png",
+      "w": 1080,
+      "h": 1350,
+      "overflow": false,
+      "bytes": 440209,
+      "over1mb": false
+    },
+    {
+      "file": "card_og.png",
+      "path": "/home/user/secondwebsite/social/x/korea-kimchi-daily/card_og.png",
+      "w": 1200,
+      "h": 675,
+      "overflow": false,
+      "bytes": 254730,
+      "over1mb": false
+    }
+  ],
+  "forbidden": {
+    "a": [],
+    "b": [],
+    "hooks": []
+  },
+  "generatedAt": "2026-12-02T01:30:28.152Z"
+}
