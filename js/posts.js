@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "dental-implant-health-insurance-age-65-born-1962",
+    title: "임플란트 건강보험 나이 만 65세, 1962년생은 언제부터? 평생 2개·본인부담 30%와 2027 무치악 확대",
+    summary: "임플란트 건강보험은 몇 살부터? 만 65세 만 나이 기준, 1962년생 적용 시기, 등록 순서, 평생 2개·본인부담 30%, 2027년 완전 무치악 확대 예정까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-02",
+    url: "/posts/dental-implant-health-insurance-age-65-born-1962.html",
+    image: "/img/dental-implant-health-insurance-age-65-born-1962-1.jpg",
+  },
+  {
     id: "lingering-cough-after-flu-causes-when-to-see-doctor",
     title: "독감 후 기침 오래가는 이유, 3주 넘으면 확인할 것과 병원 가야 할 신호",
     summary: "독감 나은 뒤 기침만 몇 주째 남았다면? 감염 후 기침의 원인과 3주·8주 기준, 천식·역류·백일해와 구별하는 법, 집에서 줄이는 방법을 정리했습니다.",
