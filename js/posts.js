@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "car-seat-mandatory-age-under-6-fine-by-birth-year-2026",
+    title: "카시트 의무 나이 몇 살까지? 만 6세 미만 기준과 2020·2021년생 계산, 과태료 6만 원 정리",
+    summary: "카시트 의무 나이는 도로교통법상 만 6세 미만입니다. 2026년 12월 기준 2020·2021년생 계산법, 운전자 과태료 6만 원, 13세 미만 안전띠 기준, 부스터시트로 넘어가는 시점까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-03",
+    url: "/posts/car-seat-mandatory-age-under-6-fine-by-birth-year-2026.html",
+    image: "/img/car-seat-mandatory-age-under-6-fine-by-birth-year-2026-1.jpg",
+  },
+  {
     id: "year-end-tax-dependent-age-criteria-2026-by-birth-year",
     title: "연말정산 부양가족 나이 기준, 2026년 귀속 몇 년생까지? 부모 1966년·자녀 2006년 출생 정리",
     summary: "2026년 귀속 연말정산 부양가족 나이 기준을 출생연도로 정리했습니다. 부모 만 60세 이상(1966년 이전), 자녀 만 20세 이하(2006년 이후), 하루라도 규칙, 소득 요건과 중복 공제 주의점까지 확인하세요.",
