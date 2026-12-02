@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "lingering-cough-after-flu-causes-when-to-see-doctor",
+    title: "독감 후 기침 오래가는 이유, 3주 넘으면 확인할 것과 병원 가야 할 신호",
+    summary: "독감 나은 뒤 기침만 몇 주째 남았다면? 감염 후 기침의 원인과 3주·8주 기준, 천식·역류·백일해와 구별하는 법, 집에서 줄이는 방법을 정리했습니다.",
+    category: "info",
+    date: "2026-12-02",
+    url: "/posts/lingering-cough-after-flu-causes-when-to-see-doctor.html",
+    image: "/img/lingering-cough-after-flu-causes-when-to-see-doctor-1.jpg",
+  },
+  {
     id: "shingles-vaccine-age-free-eligibility-2026",
     title: "대상포진 예방접종 나이 몇 살부터? 2026 지자체 무료 기준과 생백신·싱그릭스 차이",
     summary: "대상포진 예방접종은 50세 이상 권장, 무료 지원은 지자체별로 65세·60세 이상 등 기준이 다릅니다. 생백신 1회와 싱그릭스 2회 차이, 앓은 뒤 접종 시기를 정리했습니다.",
