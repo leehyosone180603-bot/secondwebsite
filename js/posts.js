@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "dongji-red-bean-porridge-calories-2026",
+    title: "동지 팥죽 칼로리 한 그릇 얼마? 2026 동지 날짜와 새알심·혈당 주의점",
+    summary: "2026년 동지는 12월 22일(중동지). 팥죽 1인분 칼로리와 새알심·설탕에 따른 차이, 당뇨·신장 질환자가 덜 부담스럽게 먹는 법, 남은 팥죽 보관법까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-04",
+    url: "/posts/dongji-red-bean-porridge-calories-2026.html",
+    image: "/img/dongji-red-bean-porridge-calories-2026-1.jpg",
+  },
+  {
     id: "teen-transit-card-age-13-18-fare-2027-by-birth-year",
     title: "청소년 교통카드 나이 기준, 2027년 몇 년생까지? 만 13~18세 요금과 등록법",
     summary: "청소년 교통카드 나이는 만 13세 이상 만 19세 미만. 2027년 2009~2013년생 대상, 2008·2014년생 생일 기준 전환, 지하철 청소년 900원과 현금 1,650원 차이, 등록법까지 정리했습니다.",
