@@ -1,6 +1,8 @@
 /* 일본어 건강 미러 글 레지스트리 (factory-publish-ja.js 가 자동 갱신) */
 (function (root) {
   var JA_POSTS = [
+    { id: "travel-korea-sick", title: "韓国旅行で体調を崩したら｜病院・薬局・電話相談の使い方", summary: "韓国旅行で体調を崩したときの対応を整理。日本語対応の1330と救急119の使い分け、薬局・病院のかかり方、指さし韓国語、緊急連絡先までまとめました(2026年11月時点)。", category: "travel", date: "2026-12-03", url: "/ja/posts/travel-korea-sick.html", image: "/img/travel-korea-sick-1.jpg" },
+    { id: "korea-health-checkup", title: "韓国の国の健康診断はどう違う？日本の特定健診と比べてみた", summary: "韓国の国家健康診断と日本の特定健診の違いを2026年時点で比較。対象年齢、受診周期、がん検診がセットかどうか、検査項目や運営の違いを整理しました。", category: "korea", date: "2026-12-03", url: "/ja/posts/korea-health-checkup.html", image: "/img/korea-health-checkup-1.jpg" },
     { id: "flu-daycare-school-return-criteria-24-hours-fever-free", title: "【韓国】インフルエンザの登園はいつから？解熱剤なしで24時間の目安と書類", summary: "韓国のインフルエンザ登園・登校の目安(解熱剤なしで平熱24時間)と必要書類、出席の扱いを整理。日本の学校保健安全法の基準との違いもあわせて紹介します。", category: "info", date: "2026-12-02", url: "/ja/posts/flu-daycare-school-return-criteria-24-hours-fever-free.html", image: "/img/flu-daycare-school-return-criteria-24-hours-fever-free-1.jpg" },
     { id: "lingering-cough-after-flu-causes-when-to-see-doctor", title: "インフルエンザ後のせきが長引く理由｜3週間を超えたら確認したいことと受診の目安", summary: "インフルエンザ後にせきだけが長引く理由を整理。感染後せきの仕組み、3週間・8週間で分ける目安、紛らわしい原因、家での工夫と病院へ行くべきサインを紹介します。", category: "info", date: "2026-12-02", url: "/ja/posts/lingering-cough-after-flu-causes-when-to-see-doctor.html", image: "/img/lingering-cough-after-flu-causes-when-to-see-doctor-1.jpg" },
     { id: "korea-kimchi-daily", title: "キムチは1日何グラムが目安？塩分と腸活のバランス", summary: "キムチは1日どれくらいが目安かを、日本の食塩相当量の目標量(2025年版)をもとに整理。小皿1〜2枚分の目安、塩分との付き合い方、辛さを抑える種類まで紹介します。", category: "korea", date: "2026-12-02", url: "/ja/posts/korea-kimchi-daily.html", image: "/img/korea-kimchi-daily-1.jpg" },

@@ -1,0 +1,102 @@
+{
+  "slug": "travel-korea-sick",
+  "series": "travel",
+  "title": "韓国旅行で体調を崩したら｜病院・薬局・電話相談の使い方",
+  "url": "/ja/posts/travel-korea-sick.html",
+  "keyword": "韓国旅行",
+  "hooks": [
+    "今すぐできる韓国旅行4つのチェック",
+    "実は逆効果かも？韓国旅行"
+  ],
+  "hookTypes": [
+    "number",
+    "myth"
+  ],
+  "hashtags": [
+    "#韓国旅行",
+    "#健康"
+  ],
+  "image": "social/x/travel-korea-sick/card.png",
+  "posts": {
+    "a": {
+      "body": "今すぐできる韓国旅行4つのチェック\n\n✅ 強い胸の痛み、息が苦しい、意識がもうろうとする\n✅ 高い熱が続く、ぐったりして水分もとれない\n✅ 激しい腹痛や嘔吐・下痢が止まらない\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "text": "今すぐできる韓国旅行4つのチェック\n\n✅ 強い胸の痛み、息が苦しい、意識がもうろうとする\n✅ 高い熱が続く、ぐったりして水分もとれない\n✅ 激しい腹痛や嘔吐・下痢が止まらない\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/travel-korea-sick.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-sick&utm_content=reply_a",
+      "hookType": "number",
+      "link": "https://healthfortune.co.kr/ja/posts/travel-korea-sick.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-sick&utm_content=reply_a",
+      "weighted": 275,
+      "charCount": 147,
+      "ok": true
+    },
+    "b": {
+      "body": "実は逆効果かも？韓国旅行\n\n✅ 強い胸の痛み、息が苦しい\n✅ 高い熱が続く、ぐったりして水分もと…\n✅ 激しい腹痛や嘔吐\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "text": "実は逆効果かも？韓国旅行\n\n✅ 強い胸の痛み、息が苦しい\n✅ 高い熱が続く、ぐったりして水分もと…\n✅ 激しい腹痛や嘔吐\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/travel-korea-sick.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-sick&utm_content=reply_b",
+      "hookType": "myth",
+      "link": "https://healthfortune.co.kr/ja/posts/travel-korea-sick.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-sick&utm_content=reply_b",
+      "weighted": 251,
+      "charCount": 136,
+      "ok": true
+    }
+  },
+  "variants": [
+    {
+      "variant": "a",
+      "hookType": "number",
+      "body": "今すぐできる韓国旅行4つのチェック\n\n✅ 強い胸の痛み、息が苦しい、意識がもうろうとする\n✅ 高い熱が続く、ぐったりして水分もとれない\n✅ 激しい腹痛や嘔吐・下痢が止まらない\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/travel-korea-sick.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-sick&utm_content=reply_a",
+      "charCount": 147,
+      "image": "social/x/travel-korea-sick/card.png"
+    },
+    {
+      "variant": "b",
+      "hookType": "myth",
+      "body": "実は逆効果かも？韓国旅行\n\n✅ 強い胸の痛み、息が苦しい\n✅ 高い熱が続く、ぐったりして水分もと…\n✅ 激しい腹痛や嘔吐\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/travel-korea-sick.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-sick&utm_content=reply_b",
+      "charCount": 136,
+      "image": "social/x/travel-korea-sick/card.png"
+    }
+  ],
+  "checklist": [
+    "強い胸の痛み、息が苦しい",
+    "高い熱が続く、ぐったりして水分もとれない",
+    "激しい腹痛や嘔吐・下痢が止まらない",
+    "けがで出血が止まらない、頭を強く打った"
+  ],
+  "points": [
+    "強い胸の痛み、息が苦しい、意識がもうろうとする",
+    "高い熱が続く、ぐったりして水分もとれない",
+    "激しい腹痛や嘔吐・下痢が止まらない"
+  ],
+  "card": {
+    "vertical": "card.png",
+    "og": "card_og.png",
+    "alt": "セルフチェック：強い胸の痛み、息が苦しい、高い熱が続く、ぐったりして水分もとれない、激しい腹痛や嘔吐・下痢が止まらない、けがで出血が止まらない、頭を強く打った。当てはまる数を確認。健康フロー。"
+  },
+  "cardResults": [
+    {
+      "file": "card.png",
+      "path": "/home/user/secondwebsite/social/x/travel-korea-sick/card.png",
+      "w": 1080,
+      "h": 1350,
+      "overflow": false,
+      "bytes": 410066,
+      "over1mb": false
+    },
+    {
+      "file": "card_og.png",
+      "path": "/home/user/secondwebsite/social/x/travel-korea-sick/card_og.png",
+      "w": 1200,
+      "h": 675,
+      "overflow": false,
+      "bytes": 248516,
+      "over1mb": false
+    }
+  ],
+  "forbidden": {
+    "a": [],
+    "b": [],
+    "hooks": []
+  },
+  "generatedAt": "2026-12-03T01:29:52.823Z"
+}

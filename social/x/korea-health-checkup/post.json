@@ -1,0 +1,103 @@
+{
+  "slug": "korea-health-checkup",
+  "series": "korea",
+  "title": "韓国の国の健康診断はどう違う？日本の特定健診と比べてみた",
+  "url": "/ja/posts/korea-health-checkup.html",
+  "keyword": "韓国",
+  "hooks": [
+    "今すぐできる韓国5つのチェック",
+    "実は逆効果かも？韓国"
+  ],
+  "hookTypes": [
+    "number",
+    "myth"
+  ],
+  "hashtags": [
+    "#韓国",
+    "#健康習慣"
+  ],
+  "image": "social/x/korea-health-checkup/card.png",
+  "posts": {
+    "a": {
+      "body": "今すぐできる韓国5つのチェック\n\n✅ 韓国に住んでいて、国民健康保険の健診の案内を受け…\n✅ 韓国にいる家族(親など)の健診の予約や付き添いを…\n✅ 日本と韓国を行き来していて\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "text": "今すぐできる韓国5つのチェック\n\n✅ 韓国に住んでいて、国民健康保険の健診の案内を受け…\n✅ 韓国にいる家族(親など)の健診の予約や付き添いを…\n✅ 日本と韓国を行き来していて\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/korea-health-checkup.html?utm_source=x&utm_medium=social&utm_campaign=korea-health-checkup&utm_content=reply_a",
+      "hookType": "number",
+      "link": "https://healthfortune.co.kr/ja/posts/korea-health-checkup.html?utm_source=x&utm_medium=social&utm_campaign=korea-health-checkup&utm_content=reply_a",
+      "weighted": 273,
+      "charCount": 148,
+      "ok": true
+    },
+    "b": {
+      "body": "実は逆効果かも？韓国\n\n✅ 韓国に住んでいて、国民健康保険の健診の案…\n✅ 韓国にいる家族(親など)の健診の予約や付…\n✅ 日本と韓国を行き来して…\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "text": "実は逆効果かも？韓国\n\n✅ 韓国に住んでいて、国民健康保険の健診の案…\n✅ 韓国にいる家族(親など)の健診の予約や付…\n✅ 日本と韓国を行き来して…\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/korea-health-checkup.html?utm_source=x&utm_medium=social&utm_campaign=korea-health-checkup&utm_content=reply_b",
+      "hookType": "myth",
+      "link": "https://healthfortune.co.kr/ja/posts/korea-health-checkup.html?utm_source=x&utm_medium=social&utm_campaign=korea-health-checkup&utm_content=reply_b",
+      "weighted": 275,
+      "charCount": 150,
+      "ok": true
+    }
+  },
+  "variants": [
+    {
+      "variant": "a",
+      "hookType": "number",
+      "body": "今すぐできる韓国5つのチェック\n\n✅ 韓国に住んでいて、国民健康保険の健診の案内を受け…\n✅ 韓国にいる家族(親など)の健診の予約や付き添いを…\n✅ 日本と韓国を行き来していて\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/korea-health-checkup.html?utm_source=x&utm_medium=social&utm_campaign=korea-health-checkup&utm_content=reply_a",
+      "charCount": 148,
+      "image": "social/x/korea-health-checkup/card.png"
+    },
+    {
+      "variant": "b",
+      "hookType": "myth",
+      "body": "実は逆効果かも？韓国\n\n✅ 韓国に住んでいて、国民健康保険の健診の案…\n✅ 韓国にいる家族(親など)の健診の予約や付…\n✅ 日本と韓国を行き来して…\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/korea-health-checkup.html?utm_source=x&utm_medium=social&utm_campaign=korea-health-checkup&utm_content=reply_b",
+      "charCount": 150,
+      "image": "social/x/korea-health-checkup/card.png"
+    }
+  ],
+  "checklist": [
+    "韓国に住んでいて、国民健康保険の健診の…",
+    "韓国にいる家族(親など)の健診の予約や…",
+    "日本と韓国を行き来していて",
+    "健診とがん検診が「別々なのか一緒なのか…",
+    "制度の違いそのものに関心がある"
+  ],
+  "points": [
+    "韓国に住んでいて、国民健康保険の健診の案内を受け取った",
+    "韓国にいる家族(親など)の健診の予約や付き添いを手伝う",
+    "日本と韓国を行き来していて、どちらで受けるか迷っている"
+  ],
+  "card": {
+    "vertical": "card.png",
+    "og": "card_og.png",
+    "alt": "セルフチェック：韓国に住んでいて、国民健康保険の健診の…、韓国にいる家族(親など)の健診の予約や…、日本と韓国を行き来していて、健診とがん検診が「別々なのか一緒なのか…、制度の違いそのものに関心がある。当てはまる数を確認。健康フロー。"
+  },
+  "cardResults": [
+    {
+      "file": "card.png",
+      "path": "/home/user/secondwebsite/social/x/korea-health-checkup/card.png",
+      "w": 1080,
+      "h": 1350,
+      "overflow": false,
+      "bytes": 434076,
+      "over1mb": false
+    },
+    {
+      "file": "card_og.png",
+      "path": "/home/user/secondwebsite/social/x/korea-health-checkup/card_og.png",
+      "w": 1200,
+      "h": 675,
+      "overflow": false,
+      "bytes": 250834,
+      "over1mb": false
+    }
+  ],
+  "forbidden": {
+    "a": [],
+    "b": [],
+    "hooks": []
+  },
+  "generatedAt": "2026-12-03T01:27:59.451Z"
+}
