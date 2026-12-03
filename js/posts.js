@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "child-allowance-age-under-10-2027-by-birth-year",
+    title: "아동수당 나이 2027년 만 10세 미만으로, 2017년생은 언제까지? 출생연도별 대상·금액 정리",
+    summary: "아동수당 나이 기준이 2027년 만 10세 미만으로 확대됩니다. 2018~2027년생 대상, 2017년생 생일 기준 종료 시점, 지역별 월 10만~12만 원 금액과 지급일·신청 기한까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-03",
+    url: "/posts/child-allowance-age-under-10-2027-by-birth-year.html",
+    image: "/img/child-allowance-age-under-10-2027-by-birth-year-1.jpg",
+  },
+  {
     id: "frostbite-early-symptoms-first-aid-stages",
     title: "동상 초기 증상, 손끝이 하얗게 굳었다면? 단계별 구분법과 문지르면 안 되는 이유",
     summary: "동상 초기 증상은 시림·찌르는 통증 뒤 저림과 무감각, 창백한 피부로 나타납니다. 녹인 뒤 물집·피부색으로 보는 1~4도 구분, 따뜻한 물 응급처치 순서, 문지르기 등 금기 행동, 동창과의 차이를 정리했습니다.",
