@@ -1,6 +1,7 @@
 /* 일본어 건강 미러 글 레지스트리 (factory-publish-ja.js 가 자동 갱신) */
 (function (root) {
   var JA_POSTS = [
+    { id: "health-checkup-result-normal-b-borderline-meaning", title: "健康診断の「正常B(境界)」とは？血圧・血糖・コレステロールの境界値と3か月の管理法", summary: "韓国の国家健康診断の総合判定「正常B(境界)」の意味を整理。血圧・血糖・総コレステロール・BMIの境界値、3か月の見直し方、疾患の疑い時の制度までまとめました。", category: "info", date: "2026-12-03", url: "/ja/posts/health-checkup-result-normal-b-borderline-meaning.html", image: "/img/health-checkup-result-normal-b-borderline-meaning-1.jpg" },
     { id: "frostbite-early-symptoms-first-aid-stages", title: "凍傷の初期症状、指先が白くこわばったら？段階の見分け方とこすってはいけない理由", summary: "凍傷の初期症状と応急手当を整理。1〜4度の段階の見分け方、37〜39℃の温め方、こすらない・直接温めないなどのNG、しもやけとの違い、受診の目安までまとめました。", category: "info", date: "2026-12-03", url: "/ja/posts/frostbite-early-symptoms-first-aid-stages.html", image: "/img/frostbite-early-symptoms-first-aid-stages-1.jpg" },
     { id: "travel-korea-sick", title: "韓国旅行で体調を崩したら｜病院・薬局・電話相談の使い方", summary: "韓国旅行で体調を崩したときの対応を整理。日本語対応の1330と救急119の使い分け、薬局・病院のかかり方、指さし韓国語、緊急連絡先までまとめました(2026年11月時点)。", category: "travel", date: "2026-12-03", url: "/ja/posts/travel-korea-sick.html", image: "/img/travel-korea-sick-1.jpg" },
     { id: "korea-health-checkup", title: "韓国の国の健康診断はどう違う？日本の特定健診と比べてみた", summary: "韓国の国家健康診断と日本の特定健診の違いを2026年時点で比較。対象年齢、受診周期、がん検診がセットかどうか、検査項目や運営の違いを整理しました。", category: "korea", date: "2026-12-03", url: "/ja/posts/korea-health-checkup.html", image: "/img/korea-health-checkup-1.jpg" },

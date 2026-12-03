@@ -1,0 +1,102 @@
+{
+  "slug": "health-checkup-result-normal-b-borderline-meaning",
+  "series": "info",
+  "title": "健康診断の「正常B(境界)」とは？血圧・血糖・コレステロールの境界値と3か月の管理法",
+  "url": "/ja/posts/health-checkup-result-normal-b-borderline-meaning.html",
+  "keyword": "健康診断",
+  "hooks": [
+    "今すぐできる健康診断4つのポイント",
+    "実は逆効果かも？健康診断"
+  ],
+  "hookTypes": [
+    "number",
+    "myth"
+  ],
+  "hashtags": [
+    "#健康",
+    "#健康情報"
+  ],
+  "image": "social/x/health-checkup-result-normal-b-borderline-meaning/card.png",
+  "posts": {
+    "a": {
+      "body": "今すぐできる健康診断4つのポイント\n\n✅ 韓国の総合判定5区分の中で\n✅ 項目別の正常B区分を数字で確認\n✅ 正常Bが出たときの3か月の管理方法\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "text": "今すぐできる健康診断4つのポイント\n\n✅ 韓国の総合判定5区分の中で\n✅ 項目別の正常B区分を数字で確認\n✅ 正常Bが出たときの3か月の管理方法\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/health-checkup-result-normal-b-borderline-meaning.html?utm_source=x&utm_medium=social&utm_campaign=health-checkup-result-normal-b-borderline-meaning&utm_content=reply_a",
+      "hookType": "number",
+      "link": "https://healthfortune.co.kr/ja/posts/health-checkup-result-normal-b-borderline-meaning.html?utm_source=x&utm_medium=social&utm_campaign=health-checkup-result-normal-b-borderline-meaning&utm_content=reply_a",
+      "weighted": 221,
+      "charCount": 122,
+      "ok": true
+    },
+    "b": {
+      "body": "実は逆効果かも？健康診断\n\n✅ 韓国の総合判定5区分の中で\n✅ 項目別の正常B区分を数字で確認\n✅ 正常Bが出たときの3か月の管理方法\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "text": "実は逆効果かも？健康診断\n\n✅ 韓国の総合判定5区分の中で\n✅ 項目別の正常B区分を数字で確認\n✅ 正常Bが出たときの3か月の管理方法\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/health-checkup-result-normal-b-borderline-meaning.html?utm_source=x&utm_medium=social&utm_campaign=health-checkup-result-normal-b-borderline-meaning&utm_content=reply_b",
+      "hookType": "myth",
+      "link": "https://healthfortune.co.kr/ja/posts/health-checkup-result-normal-b-borderline-meaning.html?utm_source=x&utm_medium=social&utm_campaign=health-checkup-result-normal-b-borderline-meaning&utm_content=reply_b",
+      "weighted": 242,
+      "charCount": 133,
+      "ok": true
+    }
+  },
+  "variants": [
+    {
+      "variant": "a",
+      "hookType": "number",
+      "body": "今すぐできる健康診断4つのポイント\n\n✅ 韓国の総合判定5区分の中で\n✅ 項目別の正常B区分を数字で確認\n✅ 正常Bが出たときの3か月の管理方法\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/health-checkup-result-normal-b-borderline-meaning.html?utm_source=x&utm_medium=social&utm_campaign=health-checkup-result-normal-b-borderline-meaning&utm_content=reply_a",
+      "charCount": 122,
+      "image": "social/x/health-checkup-result-normal-b-borderline-meaning/card.png"
+    },
+    {
+      "variant": "b",
+      "hookType": "myth",
+      "body": "実は逆効果かも？健康診断\n\n✅ 韓国の総合判定5区分の中で\n✅ 項目別の正常B区分を数字で確認\n✅ 正常Bが出たときの3か月の管理方法\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/health-checkup-result-normal-b-borderline-meaning.html?utm_source=x&utm_medium=social&utm_campaign=health-checkup-result-normal-b-borderline-meaning&utm_content=reply_b",
+      "charCount": 133,
+      "image": "social/x/health-checkup-result-normal-b-borderline-meaning/card.png"
+    }
+  ],
+  "checklist": [
+    "韓国の総合判定5区分の中で",
+    "項目別の正常B区分を数字で確認",
+    "正常Bが出たときの3か月の管理方法",
+    "「疾患の疑い」が出たら"
+  ],
+  "points": [
+    "韓国の総合判定5区分の中で",
+    "項目別の正常B区分を数字で確認",
+    "正常Bが出たときの3か月の管理方法"
+  ],
+  "card": {
+    "vertical": "card.png",
+    "og": "card_og.png",
+    "alt": "この記事のポイント：韓国の総合判定5区分の中で、項目別の正常B区分を数字で確認、正常Bが出たときの3か月の管理方法、「疾患の疑い」が出たら。健康フロー。"
+  },
+  "cardResults": [
+    {
+      "file": "card.png",
+      "path": "/home/user/secondwebsite/social/x/health-checkup-result-normal-b-borderline-meaning/card.png",
+      "w": 1080,
+      "h": 1350,
+      "overflow": false,
+      "bytes": 389264,
+      "over1mb": false
+    },
+    {
+      "file": "card_og.png",
+      "path": "/home/user/secondwebsite/social/x/health-checkup-result-normal-b-borderline-meaning/card_og.png",
+      "w": 1200,
+      "h": 675,
+      "overflow": false,
+      "bytes": 239578,
+      "over1mb": false
+    }
+  ],
+  "forbidden": {
+    "a": [],
+    "b": [],
+    "hooks": []
+  },
+  "generatedAt": "2026-12-03T11:27:57.632Z"
+}

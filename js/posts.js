@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "health-checkup-result-normal-b-borderline-meaning",
+    title: "건강검진 결과 정상B 뜻은? 혈압·혈당·콜레스테롤 경계 수치와 3개월 관리법",
+    summary: "건강검진 결과 정상B(경계)는 무슨 뜻일까? 혈압·공복혈당·총콜레스테롤 항목별 정상B 구간과 3개월 관리법, 질환의심 시 다음 해 3월 31일까지 첫 진료비 면제까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-03",
+    url: "/posts/health-checkup-result-normal-b-borderline-meaning.html",
+    image: "/img/health-checkup-result-normal-b-borderline-meaning-1.jpg",
+  },
+  {
     id: "child-allowance-age-under-10-2027-by-birth-year",
     title: "아동수당 나이 2027년 만 10세 미만으로, 2017년생은 언제까지? 출생연도별 대상·금액 정리",
     summary: "아동수당 나이 기준이 2027년 만 10세 미만으로 확대됩니다. 2018~2027년생 대상, 2017년생 생일 기준 종료 시점, 지역별 월 10만~12만 원 금액과 지급일·신청 기한까지 정리했습니다.",
