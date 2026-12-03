@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "teen-transit-card-age-13-18-fare-2027-by-birth-year",
+    title: "청소년 교통카드 나이 기준, 2027년 몇 년생까지? 만 13~18세 요금과 등록법",
+    summary: "청소년 교통카드 나이는 만 13세 이상 만 19세 미만. 2027년 2009~2013년생 대상, 2008·2014년생 생일 기준 전환, 지하철 청소년 900원과 현금 1,650원 차이, 등록법까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-04",
+    url: "/posts/teen-transit-card-age-13-18-fare-2027-by-birth-year.html",
+    image: "/img/teen-transit-card-age-13-18-fare-2027-by-birth-year-1.jpg",
+  },
+  {
     id: "health-checkup-result-normal-b-borderline-meaning",
     title: "건강검진 결과 정상B 뜻은? 혈압·혈당·콜레스테롤 경계 수치와 3개월 관리법",
     summary: "건강검진 결과 정상B(경계)는 무슨 뜻일까? 혈압·공복혈당·총콜레스테롤 항목별 정상B 구간과 3개월 관리법, 질환의심 시 다음 해 3월 31일까지 첫 진료비 면제까지 정리했습니다.",
