@@ -1,0 +1,101 @@
+{
+  "slug": "frostbite-early-symptoms-first-aid-stages",
+  "series": "info",
+  "title": "凍傷の初期症状、指先が白くこわばったら？段階の見分け方とこすってはいけない理由",
+  "url": "/ja/posts/frostbite-early-symptoms-first-aid-stages.html",
+  "keyword": "凍傷",
+  "hooks": [
+    "今すぐできる凍傷3つのポイント",
+    "実は逆効果かも？凍傷"
+  ],
+  "hookTypes": [
+    "number",
+    "myth"
+  ],
+  "hashtags": [
+    "#健康",
+    "#健康情報"
+  ],
+  "image": "social/x/frostbite-early-symptoms-first-aid-stages/card.png",
+  "posts": {
+    "a": {
+      "body": "今すぐできる凍傷3つのポイント\n\n✅ 温めても感覚が戻らない\n✅ 水ぶくれができた。特に血の混じった水ぶ…\n✅ 皮膚が灰色・黒っぽく変わった\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "text": "今すぐできる凍傷3つのポイント\n\n✅ 温めても感覚が戻らない\n✅ 水ぶくれができた。特に血の混じった水ぶ…\n✅ 皮膚が灰色・黒っぽく変わった\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/frostbite-early-symptoms-first-aid-stages.html?utm_source=x&utm_medium=social&utm_campaign=frostbite-early-symptoms-first-aid-stages&utm_content=reply_a",
+      "hookType": "number",
+      "link": "https://healthfortune.co.kr/ja/posts/frostbite-early-symptoms-first-aid-stages.html?utm_source=x&utm_medium=social&utm_campaign=frostbite-early-symptoms-first-aid-stages&utm_content=reply_a",
+      "weighted": 220,
+      "charCount": 120,
+      "ok": true
+    },
+    "b": {
+      "body": "実は逆効果かも？凍傷\n\n✅ 温めても感覚が戻らない\n✅ 水ぶくれができた。特に血の混じった水ぶ…\n✅ 皮膚が灰色・黒っぽく変わった\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "text": "実は逆効果かも？凍傷\n\n✅ 温めても感覚が戻らない\n✅ 水ぶくれができた。特に血の混じった水ぶ…\n✅ 皮膚が灰色・黒っぽく変わった\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/frostbite-early-symptoms-first-aid-stages.html?utm_source=x&utm_medium=social&utm_campaign=frostbite-early-symptoms-first-aid-stages&utm_content=reply_b",
+      "hookType": "myth",
+      "link": "https://healthfortune.co.kr/ja/posts/frostbite-early-symptoms-first-aid-stages.html?utm_source=x&utm_medium=social&utm_campaign=frostbite-early-symptoms-first-aid-stages&utm_content=reply_b",
+      "weighted": 241,
+      "charCount": 131,
+      "ok": true
+    }
+  },
+  "variants": [
+    {
+      "variant": "a",
+      "hookType": "number",
+      "body": "今すぐできる凍傷3つのポイント\n\n✅ 温めても感覚が戻らない\n✅ 水ぶくれができた。特に血の混じった水ぶ…\n✅ 皮膚が灰色・黒っぽく変わった\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/frostbite-early-symptoms-first-aid-stages.html?utm_source=x&utm_medium=social&utm_campaign=frostbite-early-symptoms-first-aid-stages&utm_content=reply_a",
+      "charCount": 120,
+      "image": "social/x/frostbite-early-symptoms-first-aid-stages/card.png"
+    },
+    {
+      "variant": "b",
+      "hookType": "myth",
+      "body": "実は逆効果かも？凍傷\n\n✅ 温めても感覚が戻らない\n✅ 水ぶくれができた。特に血の混じった水ぶ…\n✅ 皮膚が灰色・黒っぽく変わった\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/frostbite-early-symptoms-first-aid-stages.html?utm_source=x&utm_medium=social&utm_campaign=frostbite-early-symptoms-first-aid-stages&utm_content=reply_b",
+      "charCount": 131,
+      "image": "social/x/frostbite-early-symptoms-first-aid-stages/card.png"
+    }
+  ],
+  "checklist": [
+    "温めても感覚が戻らない",
+    "水ぶくれができた。特に血の混じった水ぶ…",
+    "皮膚が灰色・黒っぽく変わった"
+  ],
+  "points": [
+    "温めても感覚が戻らない",
+    "水ぶくれができた。特に血の混じった水ぶ…",
+    "皮膚が灰色・黒っぽく変わった"
+  ],
+  "card": {
+    "vertical": "card.png",
+    "og": "card_og.png",
+    "alt": "この記事のポイント：温めても感覚が戻らない、水ぶくれができた。特に血の混じった水ぶ…、皮膚が灰色・黒っぽく変わった。健康フロー。"
+  },
+  "cardResults": [
+    {
+      "file": "card.png",
+      "path": "/home/user/secondwebsite/social/x/frostbite-early-symptoms-first-aid-stages/card.png",
+      "w": 1080,
+      "h": 1350,
+      "overflow": false,
+      "bytes": 381789,
+      "over1mb": false
+    },
+    {
+      "file": "card_og.png",
+      "path": "/home/user/secondwebsite/social/x/frostbite-early-symptoms-first-aid-stages/card_og.png",
+      "w": 1200,
+      "h": 675,
+      "overflow": false,
+      "bytes": 229771,
+      "over1mb": false
+    }
+  ],
+  "forbidden": {
+    "a": [],
+    "b": [],
+    "hooks": []
+  },
+  "generatedAt": "2026-12-03T03:58:43.894Z"
+}

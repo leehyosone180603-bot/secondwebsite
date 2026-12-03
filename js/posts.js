@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "frostbite-early-symptoms-first-aid-stages",
+    title: "동상 초기 증상, 손끝이 하얗게 굳었다면? 단계별 구분법과 문지르면 안 되는 이유",
+    summary: "동상 초기 증상은 시림·찌르는 통증 뒤 저림과 무감각, 창백한 피부로 나타납니다. 녹인 뒤 물집·피부색으로 보는 1~4도 구분, 따뜻한 물 응급처치 순서, 문지르기 등 금기 행동, 동창과의 차이를 정리했습니다.",
+    category: "info",
+    date: "2026-12-03",
+    url: "/posts/frostbite-early-symptoms-first-aid-stages.html",
+    image: "/img/frostbite-early-symptoms-first-aid-stages-1.jpg",
+  },
+  {
     id: "car-seat-mandatory-age-under-6-fine-by-birth-year-2026",
     title: "카시트 의무 나이 몇 살까지? 만 6세 미만 기준과 2020·2021년생 계산, 과태료 6만 원 정리",
     summary: "카시트 의무 나이는 도로교통법상 만 6세 미만입니다. 2026년 12월 기준 2020·2021년생 계산법, 운전자 과태료 6만 원, 13세 미만 안전띠 기준, 부스터시트로 넘어가는 시점까지 정리했습니다.",

@@ -1,6 +1,7 @@
 /* 일본어 건강 미러 글 레지스트리 (factory-publish-ja.js 가 자동 갱신) */
 (function (root) {
   var JA_POSTS = [
+    { id: "frostbite-early-symptoms-first-aid-stages", title: "凍傷の初期症状、指先が白くこわばったら？段階の見分け方とこすってはいけない理由", summary: "凍傷の初期症状と応急手当を整理。1〜4度の段階の見分け方、37〜39℃の温め方、こすらない・直接温めないなどのNG、しもやけとの違い、受診の目安までまとめました。", category: "info", date: "2026-12-03", url: "/ja/posts/frostbite-early-symptoms-first-aid-stages.html", image: "/img/frostbite-early-symptoms-first-aid-stages-1.jpg" },
     { id: "travel-korea-sick", title: "韓国旅行で体調を崩したら｜病院・薬局・電話相談の使い方", summary: "韓国旅行で体調を崩したときの対応を整理。日本語対応の1330と救急119の使い分け、薬局・病院のかかり方、指さし韓国語、緊急連絡先までまとめました(2026年11月時点)。", category: "travel", date: "2026-12-03", url: "/ja/posts/travel-korea-sick.html", image: "/img/travel-korea-sick-1.jpg" },
     { id: "korea-health-checkup", title: "韓国の国の健康診断はどう違う？日本の特定健診と比べてみた", summary: "韓国の国家健康診断と日本の特定健診の違いを2026年時点で比較。対象年齢、受診周期、がん検診がセットかどうか、検査項目や運営の違いを整理しました。", category: "korea", date: "2026-12-03", url: "/ja/posts/korea-health-checkup.html", image: "/img/korea-health-checkup-1.jpg" },
     { id: "flu-daycare-school-return-criteria-24-hours-fever-free", title: "【韓国】インフルエンザの登園はいつから？解熱剤なしで24時間の目安と書類", summary: "韓国のインフルエンザ登園・登校の目安(解熱剤なしで平熱24時間)と必要書類、出席の扱いを整理。日本の学校保健安全法の基準との違いもあわせて紹介します。", category: "info", date: "2026-12-02", url: "/ja/posts/flu-daycare-school-return-criteria-24-hours-fever-free.html", image: "/img/flu-daycare-school-return-criteria-24-hours-fever-free-1.jpg" },
