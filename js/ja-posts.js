@@ -1,6 +1,7 @@
 /* 일본어 건강 미러 글 레지스트리 (factory-publish-ja.js 가 자동 갱신) */
 (function (root) {
   var JA_POSTS = [
+    { id: "tamiflu-side-effects-vomiting-abnormal-behavior-2-day-watch", title: "タミフルの副作用、嘔吐や異常行動はいつ心配する？子どもの服用後2日間の見守り方", summary: "タミフルの副作用で多い吐き気・嘔吐への対処、小児・青少年の異常行動と服用後少なくとも2日間の見守りの心得、48時間以内・5日間の飲み方、すぐ病院へ行くべきサインまで整理しました。", category: "info", date: "2026-12-04", url: "/ja/posts/tamiflu-side-effects-vomiting-abnormal-behavior-2-day-watch.html", image: "/img/tamiflu-side-effects-vomiting-abnormal-behavior-2-day-watch-1.jpg" },
     { id: "winter-bath-heat-shock-prevention-blood-pressure", title: "冬の入浴のヒートショック予防法、脱衣所の温度差が血圧を揺らす？危険な人と安全な入り方", summary: "冬の入浴のヒートショック予防法を整理。脱衣所と浴室の温度差が血圧を揺らす仕組み、高齢者・高血圧などの危険な人、お湯の温度と入る順番、シャワー・サウナの注意点、倒れたときの対処までまとめました。", category: "info", date: "2026-12-04", url: "/ja/posts/winter-bath-heat-shock-prevention-blood-pressure.html", image: "/img/winter-bath-heat-shock-prevention-blood-pressure-1.jpg" },
     { id: "travel-korea-convenience-medicine", title: "韓国のコンビニで買える常備薬は？24時間対応の安全常備薬", summary: "韓国のコンビニで24時間買える安全常備医薬品の種類を整理。解熱鎮痛薬・かぜ薬・消化薬・貼り薬の目安、買い方の注意、指さし韓国語、緊急連絡先までまとめました(2026年11月時点)。", category: "travel", date: "2026-12-04", url: "/ja/posts/travel-korea-convenience-medicine.html", image: "/img/travel-korea-convenience-medicine-1.jpg" },
     { id: "travel-korea-pharmacy", title: "韓国の薬局の使い方｜営業時間・買い方・指さしで使える韓国語", summary: "韓国旅行での薬局の使い方を整理。営業時間や休日当番・深夜薬局の探し方、症状の伝え方、指さし韓国語、緊急連絡先までまとめました(2026年11月時点)。", category: "travel", date: "2026-12-04", url: "/ja/posts/travel-korea-pharmacy.html", image: "/img/travel-korea-pharmacy-1.jpg" },

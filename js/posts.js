@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "tamiflu-side-effects-vomiting-abnormal-behavior-2-day-watch",
+    title: "타미플루 부작용, 구토·이상행동 언제 걱정할까? 아이 복용 후 2일 관찰법",
+    summary: "타미플루 부작용으로 흔한 메스꺼움·구토 대처법, 소아·청소년 이상행동과 복용 후 최소 2일 관찰 수칙, 48시간·5일 복용법, 바로 병원에 가야 할 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-04",
+    url: "/posts/tamiflu-side-effects-vomiting-abnormal-behavior-2-day-watch.html",
+    image: "/img/tamiflu-side-effects-vomiting-abnormal-behavior-2-day-watch-1.jpg",
+  },
+  {
     id: "elderly-driver-license-renewal-age-65-75-2026",
     title: "고령운전자 면허 갱신 나이, 75세부터 3년마다? 2026 생일 기준 기간과 교육·과태료 정리",
     summary: "고령운전자 면허 갱신 나이를 정리했습니다. 만 65세 이상 5년·75세 이상 3년 주기, 2026년부터 생일 전후 6개월로 바뀐 갱신 기간, 75세 교통안전교육·인지검사 순서, 과태료와 면허 반납 지원까지.",
