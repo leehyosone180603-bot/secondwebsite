@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "pneumococcal-vaccine-age-65-free-born-1961-2026",
+    title: "폐렴구균 예방접종 나이 만 65세, 2026년 1961년생까지 무료? 재접종 기준과 2027 백신 전환",
+    summary: "폐렴구균 예방접종 나이는 만 65세 이상, 2026년엔 1961년 이전 출생자가 23가 백신 1회 무료입니다. 이미 맞았을 때 재접종 기준, 2027년 단백결합백신 전환 소식, 고위험군 접종까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-04",
+    url: "/posts/pneumococcal-vaccine-age-65-free-born-1961-2026.html",
+    image: "/img/pneumococcal-vaccine-age-65-free-born-1961-2026-1.jpg",
+  },
+  {
     id: "dongji-red-bean-porridge-calories-2026",
     title: "동지 팥죽 칼로리 한 그릇 얼마? 2026 동지 날짜와 새알심·혈당 주의점",
     summary: "2026년 동지는 12월 22일(중동지). 팥죽 1인분 칼로리와 새알심·설탕에 따른 차이, 당뇨·신장 질환자가 덜 부담스럽게 먹는 법, 남은 팥죽 보관법까지 정리했습니다.",
