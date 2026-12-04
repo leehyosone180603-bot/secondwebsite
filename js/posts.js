@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "infant-health-checkup-schedule-by-months-oral-exam",
+    title: "영유아 건강검진 시기 총정리, 생후 몇 개월에 몇 번? 차수별 기간과 구강검진·놓쳤을 때",
+    summary: "영유아 건강검진 시기는 생후 14일~71개월 8회, 구강검진은 18~65개월 4회. 생년월일로 개월 수 계산하는 법, K-DST 준비, 기간을 놓쳤을 때와 비용까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-05",
+    url: "/posts/infant-health-checkup-schedule-by-months-oral-exam.html",
+    image: "/img/infant-health-checkup-schedule-by-months-oral-exam-1.jpg",
+  },
+  {
     id: "tamiflu-side-effects-vomiting-abnormal-behavior-2-day-watch",
     title: "타미플루 부작용, 구토·이상행동 언제 걱정할까? 아이 복용 후 2일 관찰법",
     summary: "타미플루 부작용으로 흔한 메스꺼움·구토 대처법, 소아·청소년 이상행동과 복용 후 최소 2일 관찰 수칙, 48시간·5일 복용법, 바로 병원에 가야 할 신호까지 정리했습니다.",
