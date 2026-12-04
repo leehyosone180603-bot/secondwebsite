@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "winter-bath-heat-shock-prevention-blood-pressure",
+    title: "겨울 목욕 히트쇼크 예방법, 탈의실 온도차가 혈압을 흔든다? 위험군과 안전한 입욕 순서",
+    summary: "겨울 목욕 히트쇼크 예방법을 정리했습니다. 탈의실·욕실 온도차가 혈압을 흔드는 원리, 고령자·고혈압 등 위험군, 물 온도와 입욕 순서, 샤워·사우나 주의점, 쓰러졌을 때 대처법까지.",
+    category: "info",
+    date: "2026-12-04",
+    url: "/posts/winter-bath-heat-shock-prevention-blood-pressure.html",
+    image: "/img/winter-bath-heat-shock-prevention-blood-pressure-1.jpg",
+  },
+  {
     id: "pneumococcal-vaccine-age-65-free-born-1961-2026",
     title: "폐렴구균 예방접종 나이 만 65세, 2026년 1961년생까지 무료? 재접종 기준과 2027 백신 전환",
     summary: "폐렴구균 예방접종 나이는 만 65세 이상, 2026년엔 1961년 이전 출생자가 23가 백신 1회 무료입니다. 이미 맞았을 때 재접종 기준, 2027년 단백결합백신 전환 소식, 고위험군 접종까지 정리했습니다.",

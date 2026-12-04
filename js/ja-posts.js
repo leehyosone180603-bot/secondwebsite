@@ -1,6 +1,7 @@
 /* 일본어 건강 미러 글 레지스트리 (factory-publish-ja.js 가 자동 갱신) */
 (function (root) {
   var JA_POSTS = [
+    { id: "winter-bath-heat-shock-prevention-blood-pressure", title: "冬の入浴のヒートショック予防法、脱衣所の温度差が血圧を揺らす？危険な人と安全な入り方", summary: "冬の入浴のヒートショック予防法を整理。脱衣所と浴室の温度差が血圧を揺らす仕組み、高齢者・高血圧などの危険な人、お湯の温度と入る順番、シャワー・サウナの注意点、倒れたときの対処までまとめました。", category: "info", date: "2026-12-04", url: "/ja/posts/winter-bath-heat-shock-prevention-blood-pressure.html", image: "/img/winter-bath-heat-shock-prevention-blood-pressure-1.jpg" },
     { id: "travel-korea-convenience-medicine", title: "韓国のコンビニで買える常備薬は？24時間対応の安全常備薬", summary: "韓国のコンビニで24時間買える安全常備医薬品の種類を整理。解熱鎮痛薬・かぜ薬・消化薬・貼り薬の目安、買い方の注意、指さし韓国語、緊急連絡先までまとめました(2026年11月時点)。", category: "travel", date: "2026-12-04", url: "/ja/posts/travel-korea-convenience-medicine.html", image: "/img/travel-korea-convenience-medicine-1.jpg" },
     { id: "travel-korea-pharmacy", title: "韓国の薬局の使い方｜営業時間・買い方・指さしで使える韓国語", summary: "韓国旅行での薬局の使い方を整理。営業時間や休日当番・深夜薬局の探し方、症状の伝え方、指さし韓国語、緊急連絡先までまとめました(2026年11月時点)。", category: "travel", date: "2026-12-04", url: "/ja/posts/travel-korea-pharmacy.html", image: "/img/travel-korea-pharmacy-1.jpg" },
     { id: "dongji-red-bean-porridge-calories-2026", title: "冬至のあずき粥のカロリーは一杯どのくらい？2026年の冬至と白玉・血糖の注意点", summary: "韓国の冬至に食べるあずき粥のカロリーを整理。2026年の冬至の日付、塩味・甘いあずき粥の違い、白玉や砂糖の減らし方、血糖・腎臓(カリウム)の注意点までまとめました。", category: "food", date: "2026-12-04", url: "/ja/posts/dongji-red-bean-porridge-calories-2026.html", image: "/img/dongji-red-bean-porridge-calories-2026-1.jpg" },
