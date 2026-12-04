@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "elderly-driver-license-renewal-age-65-75-2026",
+    title: "고령운전자 면허 갱신 나이, 75세부터 3년마다? 2026 생일 기준 기간과 교육·과태료 정리",
+    summary: "고령운전자 면허 갱신 나이를 정리했습니다. 만 65세 이상 5년·75세 이상 3년 주기, 2026년부터 생일 전후 6개월로 바뀐 갱신 기간, 75세 교통안전교육·인지검사 순서, 과태료와 면허 반납 지원까지.",
+    category: "calc",
+    date: "2026-12-04",
+    url: "/posts/elderly-driver-license-renewal-age-65-75-2026.html",
+    image: "/img/elderly-driver-license-renewal-age-65-75-2026-1.jpg",
+  },
+  {
     id: "winter-bath-heat-shock-prevention-blood-pressure",
     title: "겨울 목욕 히트쇼크 예방법, 탈의실 온도차가 혈압을 흔든다? 위험군과 안전한 입욕 순서",
     summary: "겨울 목욕 히트쇼크 예방법을 정리했습니다. 탈의실·욕실 온도차가 혈압을 흔드는 원리, 고령자·고혈압 등 위험군, 물 온도와 입욕 순서, 샤워·사우나 주의점, 쓰러졌을 때 대처법까지.",
