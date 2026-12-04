@@ -1,0 +1,102 @@
+{
+  "slug": "travel-korea-pharmacy",
+  "series": "travel",
+  "title": "韓国の薬局の使い方｜営業時間・買い方・指さしで使える韓国語",
+  "url": "/ja/posts/travel-korea-pharmacy.html",
+  "keyword": "韓国",
+  "hooks": [
+    "今すぐできる韓国4つのチェック",
+    "実は逆効果かも？韓国"
+  ],
+  "hookTypes": [
+    "number",
+    "myth"
+  ],
+  "hashtags": [
+    "#韓国旅行",
+    "#健康"
+  ],
+  "image": "social/x/travel-korea-pharmacy/card.png",
+  "posts": {
+    "a": {
+      "body": "今すぐできる韓国4つのチェック\n\n✅ 軽い頭痛・生理痛・筋肉痛\n✅ 鼻水・のどの軽い痛みなどの風邪の初期症状\n✅ 食べすぎ・胃もたれ・軽い下痢\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "text": "今すぐできる韓国4つのチェック\n\n✅ 軽い頭痛・生理痛・筋肉痛\n✅ 鼻水・のどの軽い痛みなどの風邪の初期症状\n✅ 食べすぎ・胃もたれ・軽い下痢\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/travel-korea-pharmacy.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-pharmacy&utm_content=reply_a",
+      "hookType": "number",
+      "link": "https://healthfortune.co.kr/ja/posts/travel-korea-pharmacy.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-pharmacy&utm_content=reply_a",
+      "weighted": 243,
+      "charCount": 131,
+      "ok": true
+    },
+    "b": {
+      "body": "実は逆効果かも？韓国\n\n✅ 軽い頭痛・生理痛・筋肉痛\n✅ 鼻水・のどの軽い痛みなどの風邪の初期症状\n✅ 食べすぎ・胃もたれ・軽い下痢\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "text": "実は逆効果かも？韓国\n\n✅ 軽い頭痛・生理痛・筋肉痛\n✅ 鼻水・のどの軽い痛みなどの風邪の初期症状\n✅ 食べすぎ・胃もたれ・軽い下痢\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/travel-korea-pharmacy.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-pharmacy&utm_content=reply_b",
+      "hookType": "myth",
+      "link": "https://healthfortune.co.kr/ja/posts/travel-korea-pharmacy.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-pharmacy&utm_content=reply_b",
+      "weighted": 264,
+      "charCount": 142,
+      "ok": true
+    }
+  },
+  "variants": [
+    {
+      "variant": "a",
+      "hookType": "number",
+      "body": "今すぐできる韓国4つのチェック\n\n✅ 軽い頭痛・生理痛・筋肉痛\n✅ 鼻水・のどの軽い痛みなどの風邪の初期症状\n✅ 食べすぎ・胃もたれ・軽い下痢\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/travel-korea-pharmacy.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-pharmacy&utm_content=reply_a",
+      "charCount": 131,
+      "image": "social/x/travel-korea-pharmacy/card.png"
+    },
+    {
+      "variant": "b",
+      "hookType": "myth",
+      "body": "実は逆効果かも？韓国\n\n✅ 軽い頭痛・生理痛・筋肉痛\n✅ 鼻水・のどの軽い痛みなどの風邪の初期症状\n✅ 食べすぎ・胃もたれ・軽い下痢\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/travel-korea-pharmacy.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-pharmacy&utm_content=reply_b",
+      "charCount": 142,
+      "image": "social/x/travel-korea-pharmacy/card.png"
+    }
+  ],
+  "checklist": [
+    "軽い頭痛・生理痛・筋肉痛",
+    "鼻水・のどの軽い痛みなどの風邪の初期症状",
+    "食べすぎ・胃もたれ・軽い下痢",
+    "肩こりや打ち身に貼る湿布がほしい"
+  ],
+  "points": [
+    "軽い頭痛・生理痛・筋肉痛",
+    "鼻水・のどの軽い痛みなどの風邪の初期症状",
+    "食べすぎ・胃もたれ・軽い下痢"
+  ],
+  "card": {
+    "vertical": "card.png",
+    "og": "card_og.png",
+    "alt": "セルフチェック：軽い頭痛・生理痛・筋肉痛、鼻水・のどの軽い痛みなどの風邪の初期症状、食べすぎ・胃もたれ・軽い下痢、肩こりや打ち身に貼る湿布がほしい。当てはまる数を確認。健康フロー。"
+  },
+  "cardResults": [
+    {
+      "file": "card.png",
+      "path": "/home/user/secondwebsite/social/x/travel-korea-pharmacy/card.png",
+      "w": 1080,
+      "h": 1350,
+      "overflow": false,
+      "bytes": 400196,
+      "over1mb": false
+    },
+    {
+      "file": "card_og.png",
+      "path": "/home/user/secondwebsite/social/x/travel-korea-pharmacy/card_og.png",
+      "w": 1200,
+      "h": 675,
+      "overflow": false,
+      "bytes": 241315,
+      "over1mb": false
+    }
+  ],
+  "forbidden": {
+    "a": [],
+    "b": [],
+    "hooks": []
+  },
+  "generatedAt": "2026-12-04T01:27:22.805Z"
+}
