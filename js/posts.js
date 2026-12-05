@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "pc-bang-youth-entry-hours-age-18-high-school-2026",
+    title: "PC방 청소년 출입시간 밤 10시까지, 고3·2008년생 졸업 후 달라지는 나이 기준",
+    summary: "PC방 청소년 출입시간은 오전 9시~오후 10시입니다. 만 18세 미만·고교 재학생 기준, 수능 끝난 고3과 졸업한 2008년생 차이, 2026년 10월 청소년 보호법 개정 후 노래방 규정까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-06",
+    url: "/posts/pc-bang-youth-entry-hours-age-18-high-school-2026.html",
+    image: "/img/pc-bang-youth-entry-hours-age-18-high-school-2026-1.jpg",
+  },
+  {
     id: "gastroscopy-day-before-fasting-time-dinner-water-medication",
     title: "위내시경 전날 금식 몇 시부터? 저녁 메뉴·물·커피·복용 약까지 한 번에 정리",
     summary: "위내시경 전날 금식은 몇 시부터일까요? 최소 8시간 금식 기준과 전날 저녁 메뉴, 당일 아침 물·커피·껌 가능 여부, 혈압약·당뇨약·아스피린 확인법, 수면내시경 후 운전 주의점을 정리했습니다.",
