@@ -1,17 +1,17 @@
-# X 게시 예정 — 2026-12-04
+# X 게시 예정 — 2026-12-05
 
-_대기 174건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初回リプ)** 을 직접 달아 링크를 넣으세요._
+_대기 178건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初回リプ)** 을 직접 달아 링크를 넣으세요._
 
-## 07:30 JST · colonoscopy-prep-guide (B)
+## 09:00 JST · health-checkup-before-ng (B)
 
 **본문:**
 
 ```
-大腸内視鏡の下剤2L？
+健康診断の前日・当日にやってはいけない7つのこと？
 
-✅ 腸をしっかり空にする前処置が検査の質を左右すると言…
-✅ 下剤は一気飲みを避け
-✅ 冷やし方・割り方・薬の扱いなど具体的な方法は医療機…
+✅ 健診前の注意は検査項目で…
+✅ 夜遅い食事・飲酒・慣れない運動
+✅ 守れなかったときや迷ったときは自己判…
 
 あとで見返せるように保存推奨📌
 今日からできるものを一つ選んでみてください。
@@ -24,52 +24,23 @@ _대기 174건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初�
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/colonoscopy-prep-guide.html?utm_source=x&utm_medium=social&utm_campaign=colonoscopy-prep-guide&utm_content=reply_b
+https://healthfortune.co.kr/ja/posts/health-checkup-before-ng.html?utm_source=x&utm_medium=social&utm_campaign=health-checkup-before-ng&utm_content=reply_b
 ```
 
-이미지: `social/x/colonoscopy-prep-guide/card.png` · 대체텍스트: この記事のポイント：腸をしっかり空にする前処置が検査の質を…、下剤は一気飲みを避け、冷やし方・割り方・薬の扱いなど具体的な…。健康フロー。
+이미지: `social/x/health-checkup-before-ng/card.png` · 대체텍스트: この記事のポイント：健診前の注意は検査項目で異なり、夜遅い食事・飲酒・慣れない運動、守れなかったときや迷ったときは自己判断…。健康フロー。
 
 ---
 
-## 12:10 JST · walking-10000-steps-myth (B)
+## 12:10 JST · gyeran-good-pairings-3foods (B)
 
 **본문:**
 
 ```
-今すぐできる1万歩6つのチェック
+実は逆効果かも？卵と相性のよい食べ合わせ
 
-✅ 歩数は多いが、息が弾む場面がほとん…
-✅ 歩いた日ほど、間食やご褒美が増え…
-✅ 1週間のうち歩くのは数日だけで
-
-あとで見返せるように保存推奨📌
-気になるサインが続くときは、無理せず医師にご相談ください。
-あなたはいくつ当てはまりましたか？
-
-#運動 #健康
-```
-
-⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
-
-```
-詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/walking-10000-steps-myth.html?utm_source=x&utm_medium=social&utm_campaign=walking-10000-steps-myth&utm_content=reply_b
-```
-
-이미지: `social/x/walking-10000-steps-myth/card.png` · 대체텍스트: セルフチェック：歩数は多いが、息が弾む場面がほとんどない、歩いた日ほど、間食やご褒美が増えている、1週間のうち歩くのは数日だけで、だらだら歩きが中心で、歩幅が小さい、座っている時間が1日合計で8時間を大き…、歩数計やアプリの数字だけを見て満足して…。当てはまる数を確認。健康フロー。
-
----
-
-## 15:30 JST · bujong-good-5foods (B)
-
-**본문:**
-
-```
-むくみによい食べ物5つ？
-
-✅ 朝はバナナ1本で軽く始める
-✅ 食事の途中にきゅうりを添える
-✅ コーヒー一杯を温かい小豆茶に替えてみる
+✅ 朝は温かくトマトと卵の炒め物
+✅ 夕食のおかずにニラたっぷりの卵焼き
+✅ 骨が気になるときはチーズをのせた茶碗蒸し
 
 あとで見返せるように保存推奨📌
 今日からできるものを一つ選んでみてください。
@@ -82,23 +53,23 @@ https://healthfortune.co.kr/ja/posts/walking-10000-steps-myth.html?utm_source=x&
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/bujong-good-5foods.html?utm_source=x&utm_medium=social&utm_campaign=bujong-good-5foods&utm_content=reply_b
+https://healthfortune.co.kr/ja/posts/gyeran-good-pairings-3foods.html?utm_source=x&utm_medium=social&utm_campaign=gyeran-good-pairings-3foods&utm_content=reply_b
 ```
 
-이미지: `social/x/bujong-good-5foods/card.png` · 대체텍스트: この記事のポイント：朝はバナナ1本で軽く始める、食事の途中にきゅうりを添える、コーヒー一杯を温かい小豆茶に替えてみる。健康フロー。
+이미지: `social/x/gyeran-good-pairings-3foods/card.png` · 대체텍스트: この記事のポイント：朝は温かくトマトと卵の炒め物、夕食のおかずにニラたっぷりの卵焼き、骨が気になるときはチーズをのせた茶碗蒸し。健康フロー。
 
 ---
 
-## 18:30 JST · biripjong-eye-causes-removal (B)
+## 15:30 JST · choeak-breakfast-4foods (B)
 
 **본문:**
 
 ```
-実は逆効果かも？稗粒腫
+最悪の朝食、知っておきたい3つのポイント
 
-✅ 洗顔のときに強くこすりすぎない
-✅ 粗いスクラブを目のまわりまで使わない
-✅ 自分の肌に合った化粧品を適量
+✅ 砂糖入りシリアルの代わりに温かい水…
+✅ パンとジャムの代わりにレシチンが豊…
+✅ ジュースの代わりに生の果物を少しと…
 
 あとで見返せるように保存推奨📌
 今日からできるものを一つ選んでみてください。
@@ -111,23 +82,23 @@ https://healthfortune.co.kr/ja/posts/bujong-good-5foods.html?utm_source=x&utm_me
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/biripjong-eye-causes-removal.html?utm_source=x&utm_medium=social&utm_campaign=biripjong-eye-causes-removal&utm_content=reply_b
+https://healthfortune.co.kr/ja/posts/choeak-breakfast-4foods.html?utm_source=x&utm_medium=social&utm_campaign=choeak-breakfast-4foods&utm_content=reply_b
 ```
 
-이미지: `social/x/biripjong-eye-causes-removal/card.png` · 대체텍스트: この記事のポイント：洗顔のときに強くこすりすぎない、粗いスクラブを目のまわりまで使わない、自分の肌に合った化粧品を適量、メイクをしたら寝る前にきれいにクレンジ…。健康フロー。
+이미지: `social/x/choeak-breakfast-4foods/card.png` · 대체텍스트: この記事のポイント：砂糖入りシリアルの代わりに温かい水一杯…、パンとジャムの代わりにレシチンが豊富な…、ジュースの代わりに生の果物を少しと無糖…。健康フロー。
 
 ---
 
-## 21:00 JST · flu-vs-cold-symptoms (B)
+## 18:30 JST · heat-shock-winter-bath (B)
 
 **본문:**
 
 ```
-インフルエンザと風邪の違い6つ？
+今すぐできるヒートショック6つのチェック
 
-✅ 数時間のうちに38℃以上の熱が急…
-✅ 全身の筋肉痛・関節痛
-✅ 強いだるさで起き上がるのが…
+✅ 脱衣所や浴室に暖房がなく
+✅ 42度以上の熱いお湯が…
+✅ 10分以上ゆっくりつかること…
 
 あとで見返せるように保存推奨📌
 気になるサインが続くときは、無理せず医師にご相談ください。
@@ -140,10 +111,39 @@ https://healthfortune.co.kr/ja/posts/biripjong-eye-causes-removal.html?utm_sourc
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/flu-vs-cold-symptoms.html?utm_source=x&utm_medium=social&utm_campaign=flu-vs-cold-symptoms&utm_content=reply_b
+https://healthfortune.co.kr/ja/posts/heat-shock-winter-bath.html?utm_source=x&utm_medium=social&utm_campaign=heat-shock-winter-bath&utm_content=reply_b
 ```
 
-이미지: `social/x/flu-vs-cold-symptoms/card.png` · 대체텍스트: セルフチェック：数時間のうちに38℃以上の熱が急に出た、全身の筋肉痛・関節痛・寒けがある、強いだるさで起き上がるのがつらい、周囲でインフルエンザが流行している、のどや鼻より先に、発熱と体の痛みが出た。当てはまる数を確認。健康フロー。
+이미지: `social/x/heat-shock-winter-bath/card.png` · 대체텍스트: セルフチェック：脱衣所や浴室に暖房がなく、冬は寒い、42度以上の熱いお湯が好きだ、10分以上ゆっくりつかることが多い、お酒を飲んだあとに入浴することがある、一人で入浴し、家族に声をかけない、高血圧や心臓・血管の持病がある。当てはまる数を確認。健康フロー。
+
+---
+
+## 21:00 JST · hyeolgwan-cleansing-3foods (B)
+
+**본문:**
+
+```
+実は逆効果かも？血管によい食べ物
+
+✅ ① サイリウム — 水に溶かして飲むと…
+✅ ② 紅麹米 — ご飯に少し混ぜると肝臓…
+✅ ③ 玉ねぎ — 毎日食べる食材ですが血…
+
+あとで見返せるように保存推奨📌
+今日からできるものを一つ選んでみてください。
+あなたはどれから試しますか？
+
+#健康 #食事
+```
+
+⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
+
+```
+詳しい原因と対処法はこちら👇
+https://healthfortune.co.kr/ja/posts/hyeolgwan-cleansing-3foods.html?utm_source=x&utm_medium=social&utm_campaign=hyeolgwan-cleansing-3foods&utm_content=reply_b
+```
+
+이미지: `social/x/hyeolgwan-cleansing-3foods/card.png` · 대체텍스트: この記事のポイント：① サイリウム — 水に溶かして飲むと…、② 紅麹米 — ご飯に少し混ぜると肝臓…、③ 玉ねぎ — 毎日食べる食材ですが血…、食べ物と同じくらい大事だった生活習慣。健康フロー。
 
 ---
 
