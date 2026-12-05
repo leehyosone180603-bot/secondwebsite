@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "down-padding-jacket-washing-at-home-drying-tips",
+    title: "패딩 세탁법 집에서 하는 법, 숨 죽지 않게 중성세제·짧은 탈수·저온 건조 순서 정리",
+    summary: "패딩 세탁법 집에서 하는 법. 라벨 확인, 중성세제와 30도 이하 미온수, 섬유유연제 금지, 짧은 탈수, 테니스공 저온 건조와 보관 요령까지 순서대로 정리했습니다.",
+    category: "info",
+    date: "2026-12-06",
+    url: "/posts/down-padding-jacket-washing-at-home-drying-tips.html",
+    image: "/img/down-padding-jacket-washing-at-home-drying-tips-1.jpg",
+  },
+  {
     id: "pc-bang-youth-entry-hours-age-18-high-school-2026",
     title: "PC방 청소년 출입시간 밤 10시까지, 고3·2008년생 졸업 후 달라지는 나이 기준",
     summary: "PC방 청소년 출입시간은 오전 9시~오후 10시입니다. 만 18세 미만·고교 재학생 기준, 수능 끝난 고3과 졸업한 2008년생 차이, 2026년 10월 청소년 보호법 개정 후 노래방 규정까지 정리했습니다.",
