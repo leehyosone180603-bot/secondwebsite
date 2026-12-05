@@ -1,6 +1,7 @@
 /* 일본어 건강 미러 글 레지스트리 (factory-publish-ja.js 가 자동 갱신) */
 (function (root) {
   var JA_POSTS = [
+    { id: "minimum-wage-2027-weekly-holiday-pay-calculation", title: "2027年 韓国の最低賃金と週休手当の計算｜時給10,700ウォンで週15・20時間のアルバイトの週給は？", summary: "2027年の韓国の最低賃金は時給10,700ウォン、月額換算2,236,300ウォン。週休手当の条件(週15時間・皆勤)と計算式、週15・20・40時間の週給例、2026年比の増加額までまとめました。", category: "info", date: "2026-12-05", url: "/ja/posts/minimum-wage-2027-weekly-holiday-pay-calculation.html", image: "/img/minimum-wage-2027-weekly-holiday-pay-calculation-1.jpg" },
     { id: "hand-eczema-winter-care-moisturize-gloves", title: "手湿疹(主婦湿疹)のケア｜冬の食器洗いで指先の割れを減らす保湿3分と手袋の使い方", summary: "冬の食器洗いやキムジャンでひどくなる手湿疹(主婦湿疹)の原因、3分保湿・綿手袋+ゴム手袋の使い方、汗疱・水虫との見分け、ステロイド軟膏の注意点までまとめました。", category: "info", date: "2026-12-05", url: "/ja/posts/hand-eczema-winter-care-moisturize-gloves.html", image: "/img/hand-eczema-winter-care-moisturize-gloves-1.jpg" },
     { id: "travel-korea-winter-cold", title: "冬の韓国旅行の寒さ対策｜マイナス10℃でも体調を崩さない服装と習慣", summary: "冬の韓国旅行の寒さ対策を整理。重ね着の基本、足元・耳・手先の防寒、屋内外の温度差への備え、受診の目安、指さし韓国語、緊急連絡先までまとめました(2026年11月時点)。", category: "travel", date: "2026-12-05", url: "/ja/posts/travel-korea-winter-cold.html", image: "/img/travel-korea-winter-cold-1.jpg" },
     { id: "travel-korea-spicy-food-stomach", title: "辛い料理でお腹を壊さないコツ｜韓国旅行の胃腸ケア", summary: "韓国旅行で辛い料理を楽しみつつお腹を壊さないコツを整理。食べ方の工夫、乳製品の使い方、受診の目安、指さし韓国語、緊急連絡先までまとめました(2026年11月時点)。", category: "travel", date: "2026-12-05", url: "/ja/posts/travel-korea-spicy-food-stomach.html", image: "/img/travel-korea-spicy-food-stomach-1.jpg" },

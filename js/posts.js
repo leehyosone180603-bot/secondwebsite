@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "minimum-wage-2027-weekly-holiday-pay-calculation",
+    title: "2027 최저임금 주휴수당 계산법, 시급 10,700원이면 주 15시간·20시간 알바 주급은 얼마?",
+    summary: "2027년 최저임금 시급 10,700원, 월 환산 2,236,300원. 주휴수당 조건(주 15시간·개근)과 계산 공식, 주 15·20·40시간 주급 예시, 2026년 대비 증가액과 수습 감액까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-05",
+    url: "/posts/minimum-wage-2027-weekly-holiday-pay-calculation.html",
+    image: "/img/minimum-wage-2027-weekly-holiday-pay-calculation-1.jpg",
+  },
+  {
     id: "hand-eczema-winter-care-moisturize-gloves",
     title: "주부습진 관리법, 겨울 설거지 후 손끝 갈라짐 줄이는 보습 3분·장갑 사용 요령",
     summary: "겨울 설거지·김장 뒤 심해지는 주부습진, 원인과 3분 보습·면장갑+고무장갑 사용법, 한포진·무좀과 구별하는 법, 스테로이드 연고 주의점까지 정리했습니다.",
