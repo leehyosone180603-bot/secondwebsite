@@ -1,6 +1,7 @@
 /* 일본어 건강 미러 글 레지스트리 (factory-publish-ja.js 가 자동 갱신) */
 (function (root) {
   var JA_POSTS = [
+    { id: "hand-eczema-winter-care-moisturize-gloves", title: "手湿疹(主婦湿疹)のケア｜冬の食器洗いで指先の割れを減らす保湿3分と手袋の使い方", summary: "冬の食器洗いやキムジャンでひどくなる手湿疹(主婦湿疹)の原因、3分保湿・綿手袋+ゴム手袋の使い方、汗疱・水虫との見分け、ステロイド軟膏の注意点までまとめました。", category: "info", date: "2026-12-05", url: "/ja/posts/hand-eczema-winter-care-moisturize-gloves.html", image: "/img/hand-eczema-winter-care-moisturize-gloves-1.jpg" },
     { id: "travel-korea-winter-cold", title: "冬の韓国旅行の寒さ対策｜マイナス10℃でも体調を崩さない服装と習慣", summary: "冬の韓国旅行の寒さ対策を整理。重ね着の基本、足元・耳・手先の防寒、屋内外の温度差への備え、受診の目安、指さし韓国語、緊急連絡先までまとめました(2026年11月時点)。", category: "travel", date: "2026-12-05", url: "/ja/posts/travel-korea-winter-cold.html", image: "/img/travel-korea-winter-cold-1.jpg" },
     { id: "travel-korea-spicy-food-stomach", title: "辛い料理でお腹を壊さないコツ｜韓国旅行の胃腸ケア", summary: "韓国旅行で辛い料理を楽しみつつお腹を壊さないコツを整理。食べ方の工夫、乳製品の使い方、受診の目安、指さし韓国語、緊急連絡先までまとめました(2026年11月時点)。", category: "travel", date: "2026-12-05", url: "/ja/posts/travel-korea-spicy-food-stomach.html", image: "/img/travel-korea-spicy-food-stomach-1.jpg" },
     { id: "tamiflu-side-effects-vomiting-abnormal-behavior-2-day-watch", title: "タミフルの副作用、嘔吐や異常行動はいつ心配する？子どもの服用後2日間の見守り方", summary: "タミフルの副作用で多い吐き気・嘔吐への対処、小児・青少年の異常行動と服用後少なくとも2日間の見守りの心得、48時間以内・5日間の飲み方、すぐ病院へ行くべきサインまで整理しました。", category: "info", date: "2026-12-04", url: "/ja/posts/tamiflu-side-effects-vomiting-abnormal-behavior-2-day-watch.html", image: "/img/tamiflu-side-effects-vomiting-abnormal-behavior-2-day-watch-1.jpg" },

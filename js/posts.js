@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "hand-eczema-winter-care-moisturize-gloves",
+    title: "주부습진 관리법, 겨울 설거지 후 손끝 갈라짐 줄이는 보습 3분·장갑 사용 요령",
+    summary: "겨울 설거지·김장 뒤 심해지는 주부습진, 원인과 3분 보습·면장갑+고무장갑 사용법, 한포진·무좀과 구별하는 법, 스테로이드 연고 주의점까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-05",
+    url: "/posts/hand-eczema-winter-care-moisturize-gloves.html",
+    image: "/img/hand-eczema-winter-care-moisturize-gloves-1.jpg",
+  },
+  {
     id: "infant-health-checkup-schedule-by-months-oral-exam",
     title: "영유아 건강검진 시기 총정리, 생후 몇 개월에 몇 번? 차수별 기간과 구강검진·놓쳤을 때",
     summary: "영유아 건강검진 시기는 생후 14일~71개월 8회, 구강검진은 18~65개월 4회. 생년월일로 개월 수 계산하는 법, K-DST 준비, 기간을 놓쳤을 때와 비용까지 정리했습니다.",
