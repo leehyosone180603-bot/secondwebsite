@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "senior-job-program-age-criteria-2027-by-type",
+    title: "2027 노인일자리 나이 몇 살부터? 공익활동 65세·공동체사업단 60세 기준과 12월 신청법",
+    summary: "2027 노인일자리 나이 기준을 유형별로 정리했습니다. 공익활동 만 65세 기초연금 수급자, 역량활용사업 65세(일부 60세), 공동체사업단 60세. 12월 24일 모집 마감, 제외 대상과 선발 기준까지.",
+    category: "calc",
+    date: "2026-12-05",
+    url: "/posts/senior-job-program-age-criteria-2027-by-type.html",
+    image: "/img/senior-job-program-age-criteria-2027-by-type-1.jpg",
+  },
+  {
     id: "minimum-wage-2027-weekly-holiday-pay-calculation",
     title: "2027 최저임금 주휴수당 계산법, 시급 10,700원이면 주 15시간·20시간 알바 주급은 얼마?",
     summary: "2027년 최저임금 시급 10,700원, 월 환산 2,236,300원. 주휴수당 조건(주 15시간·개근)과 계산 공식, 주 15·20·40시간 주급 예시, 2026년 대비 증가액과 수습 감액까지 정리했습니다.",
