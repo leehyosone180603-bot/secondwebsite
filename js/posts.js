@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "gastroscopy-day-before-fasting-time-dinner-water-medication",
+    title: "위내시경 전날 금식 몇 시부터? 저녁 메뉴·물·커피·복용 약까지 한 번에 정리",
+    summary: "위내시경 전날 금식은 몇 시부터일까요? 최소 8시간 금식 기준과 전날 저녁 메뉴, 당일 아침 물·커피·껌 가능 여부, 혈압약·당뇨약·아스피린 확인법, 수면내시경 후 운전 주의점을 정리했습니다.",
+    category: "info",
+    date: "2026-12-05",
+    url: "/posts/gastroscopy-day-before-fasting-time-dinner-water-medication.html",
+    image: "/img/gastroscopy-day-before-fasting-time-dinner-water-medication-1.jpg",
+  },
+  {
     id: "senior-job-program-age-criteria-2027-by-type",
     title: "2027 노인일자리 나이 몇 살부터? 공익활동 65세·공동체사업단 60세 기준과 12월 신청법",
     summary: "2027 노인일자리 나이 기준을 유형별로 정리했습니다. 공익활동 만 65세 기초연금 수급자, 역량활용사업 65세(일부 60세), 공동체사업단 60세. 12월 24일 모집 마감, 제외 대상과 선발 기준까지.",
