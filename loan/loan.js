@@ -9,6 +9,18 @@
 
   function f(n) { return TK.fmt(n); }
 
+  // 금리 인상 시나리오(+0.25 / +0.5%p) — 첫 달 납입·총이자 변화
+  function scenarioHtml(amount, rate, months, type, grace) {
+    var rows = [0, 0.25, 0.5].map(function (d) {
+      var s = L.schedule(amount, rate + d, months, type, grace);
+      var tag = d === 0 ? "현재" : "+" + d + "%p";
+      return '<tr' + (d === 0 ? ' style="background:#eef6ff"' : '') + '><td>' + tag + ' (' + (rate + d).toFixed(2) + '%)</td><td>' + f(s.firstPayment) + ' 원</td><td>' + f(s.totalInterest) + ' 원</td></tr>';
+    }).join("");
+    return '<h3 style="margin:16px 0 6px;font-size:.95rem">금리 인상 시나리오</h3>' +
+      '<p class="hint" style="margin:0 0 6px">기준금리(2026.11 연 3.25%) 변동 등으로 대출금리가 오르면 부담이 이렇게 늘어납니다</p>' +
+      '<table class="calc-table"><thead><tr><th>금리</th><th>' + (grace ? '거치 월이자' : '첫 달 납입') + '</th><th>총 이자</th></tr></thead><tbody>' + rows + '</tbody></table>';
+  }
+
   function calc() {
     var err = document.getElementById("errorMsg"); err.textContent = "";
     if (!L) { err.textContent = "대출 모듈을 불러오지 못했습니다."; return; }
@@ -41,6 +53,7 @@
       '<tr><th>원금균등</th><td>' + f(cmp.equalPrincipal) + ' 원</td></tr>' +
       '<tr><th>만기일시</th><td>' + f(cmp.bullet) + ' 원</td></tr>' +
       '</tbody></table>' +
+      scenarioHtml(amount, rate, months, type, grace) +
       '<div class="result-actions"><button class="btn-sm" id="csvBtn">📄 상환 스케줄 CSV 저장</button></div>' +
       '<h3 style="margin:14px 0 6px;font-size:.95rem">월별 상환 스케줄</h3>' +
       '<table class="calc-table"><thead><tr><th>회차</th><th>납입액</th><th>원금/이자</th><th>잔액</th></tr></thead><tbody>' + rowsHtml + '</tbody></table>';

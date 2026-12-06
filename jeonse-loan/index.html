@@ -84,8 +84,11 @@
             <tr><th>실제 필요한 내 자금 <span class="hint">(보증금−대출)</span></th><td id="rOwn"></td></tr>
           </tbody></table>
           <p class="disc" id="note"></p>
+          <div id="scenario" style="margin-top:12px"></div>
         </div>
       </section>
+
+      <div class="callout" style="background:#eef6ff;border-color:#cfe3fb">📌 <strong>2026년 11월 기준 한국은행 기준금리는 연 3.25%</strong>입니다. 전세대출 금리는 기준금리에 가산금리가 붙어 정해지고, 전세를 월세로 돌릴 때 법정 상한 전환율(주택 5.25%)도 기준금리에 연동됩니다 → <a href="/rent-conversion/">전월세 전환율 계산기</a>.</div>
 
       <div class="callout">⚠️ 실제 한도는 <strong>보증기관(HUG·HF·SGI)·소득·신용·주택 유형</strong>에 따라 달라지고, 버팀목 등 <strong>정책 전세자금대출</strong>은 소득·보증금 요건과 별도 한도가 있습니다. 정확한 한도·금리는 은행·<a href="https://www.hf.go.kr" target="_blank" rel="noopener">주택금융공사</a> 등에서 확인하세요.</div>
 
@@ -127,6 +130,17 @@
         $("rYear").textContent=won(yr)+" 만원/년";
         $("rOwn").textContent=won(own)+" 만원";
         $("note").textContent = (ceil>0 && dep*ratio/100>ceil) ? "한도 상한("+won(ceil)+"만원)이 적용됐습니다." : "보증금의 "+ratio+"% 기준으로 계산했습니다.";
+
+        // 금리 인상 시나리오(+0.25 / +0.5%p) — 월 이자 변화
+        var rows=[0,0.25,0.5].map(function(d){
+          var mr=loan*(rate+d)/100/12;
+          var tag=d===0?"현재":"+"+d+"%p";
+          return "<tr"+(d===0?' style="background:#eef6ff"':'')+"><td>"+tag+" ("+(rate+d).toFixed(2)+"%)</td><td>"+won(mr)+" 만원/월</td><td>"+won(mr*12)+" 만원/년</td></tr>";
+        }).join("");
+        $("scenario").innerHTML =
+          '<p class="hint" style="margin:0 0 6px"><strong>금리 인상 시나리오</strong> — 금리가 오르면 이자 부담이 이렇게 늘어납니다</p>'+
+          '<table class="rtable"><thead><tr><th>금리</th><th>월 이자</th><th>연 이자</th></tr></thead><tbody>'+rows+'</tbody></table>';
+
         $("res").classList.add("show");
         $("res").scrollIntoView({behavior:"smooth",block:"nearest"});
       }

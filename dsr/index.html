@@ -94,8 +94,11 @@
             <tr><th>연간 상환 여력 <span class="hint">(연소득×상한−기존)</span></th><td id="rRoom"></td></tr>
           </tbody></table>
           <p class="disc" id="note"></p>
+          <div id="scenario" style="margin-top:12px"></div>
         </div>
       </section>
+
+      <div class="callout" style="background:#eef6ff;border-color:#cfe3fb">📌 <strong>2026년 11월 기준 한국은행 기준금리는 연 3.25%</strong>입니다(2026-11-26 인상). 대출금리는 기준금리에 가산금리가 붙어 정해지며, 전세보증금을 월세로 돌릴 때 법정 상한 전환율도 기준금리에 연동(주택 5.25%)됩니다. 전환율은 <a href="/rent-conversion/">전월세 전환율 계산기</a>로 확인하세요.</div>
 
       <div class="callout">⚠️ 스트레스 가산금리와 지방 유예 시점은 시기·지역·대출유형에 따라 다릅니다(수도권 주담대 등은 더 높을 수 있음). <strong>정확한 기준은 <a href="https://www.fsc.go.kr" target="_blank" rel="noopener">금융위원회</a> 발표와 은행 상담으로 확인</strong>하세요. 이 계산기는 참고용 모의계산입니다.</div>
 
@@ -152,6 +155,26 @@
         dsrEl.className="warn-dsr "+(dsr<=cap+0.5?"ok-dsr":"bad-dsr");
         $("rRoom").textContent=won(roomAnnual)+" 만원/년";
         $("note").textContent = roomAnnual<=0 ? "기존 상환액이 이미 상한을 넘어, 추가 대출 여력이 없습니다." : "스트레스 금리로 한도를 산출하고, 월 상환액은 실제 금리로 계산했습니다.";
+
+        // 금리 인상 시나리오 비교(+0.25 / +0.5%p) — 실제금리가 오를 때 한도·월상환
+        function scenario(actual){
+          var sr=(actual+stress)/100/12;
+          var mp = sr>0 ? roomMonthly*(1-Math.pow(1+sr,-n))/sr : roomMonthly*n;
+          if(mp<0) mp=0;
+          var ar=actual/100/12;
+          var pay = ar>0 ? mp*ar/(1-Math.pow(1+ar,-n)) : mp/n;
+          return {limit:mp, pay:pay};
+        }
+        var deltas=[0,0.25,0.5];
+        var rows=deltas.map(function(d){
+          var s=scenario(rate+d);
+          var tag = d===0 ? "현재" : "+"+d+"%p";
+          return "<tr"+(d===0?' style="background:#eef6ff"':'')+"><td>"+tag+" ("+(rate+d).toFixed(2)+"%)</td><td>"+won(s.limit)+" 만원</td><td>"+won(s.pay)+" 만원/월</td></tr>";
+        }).join("");
+        $("scenario").innerHTML =
+          '<p class="hint" style="margin:0 0 6px"><strong>금리 인상 시나리오</strong> — 실제 대출금리가 오르면 한도와 월 상환액이 이렇게 바뀝니다</p>'+
+          '<table class="rtable"><thead><tr><th>실제 금리</th><th>대출 한도</th><th>월 상환액</th></tr></thead><tbody>'+rows+'</tbody></table>';
+
         $("res").classList.add("show");
         $("res").scrollIntoView({behavior:"smooth",block:"nearest"});
       }
