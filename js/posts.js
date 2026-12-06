@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "free-dementia-screening-age-60-by-birth-year-2027",
+    title: "치매 검사 무료 나이 만 60세부터, 2027년 몇 년생? 치매안심센터 단계별 비용 지원 정리",
+    summary: "치매 검사 무료 나이는 만 60세 이상입니다. 치매안심센터 선별검사 무료 조건, 2027년 출생연도별 대상, 66세 이상 국가검진 인지기능검사, 진단·감별검사비 지원 기준까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-06",
+    url: "/posts/free-dementia-screening-age-60-by-birth-year-2027.html",
+    image: "/img/free-dementia-screening-age-60-by-birth-year-2027-1.jpg",
+  },
+  {
     id: "flu-type-a-vs-b-difference-symptoms-reinfection",
     title: "독감 A형 B형 차이, 증상·위험도·재감염까지 한 번에 정리 (한 겨울 두 번 걸리는 이유)",
     summary: "독감 A형 B형 차이를 바이러스 특징, 증상, 재감염 가능성, 검사·치료제, 전염 기간과 등교 기준까지 정리했습니다. 2026-2027절기 유행 상황도 함께 확인하세요.",

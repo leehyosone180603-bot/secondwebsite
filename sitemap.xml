@@ -102,6 +102,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://healthfortune.co.kr/capital-gains-tax/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://healthfortune.co.kr/acquisition-tax/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://healthfortune.co.kr/age/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -118,6 +128,11 @@
   </url>
   <url>
     <loc>https://healthfortune.co.kr/business-days/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://healthfortune.co.kr/annual-leave/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -172,27 +187,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://healthfortune.co.kr/capital-gains-tax/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://healthfortune.co.kr/acquisition-tax/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://healthfortune.co.kr/rent-conversion/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://healthfortune.co.kr/annual-leave/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://healthfortune.co.kr/parental-leave-pay/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -278,6 +273,11 @@
   </url>
   <url>
     <loc>https://healthfortune.co.kr/support-check/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://healthfortune.co.kr/parental-leave-pay/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -393,6 +393,12 @@
   </url>
   <url>
     <loc>https://healthfortune.co.kr/tools/rocket-growth/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://healthfortune.co.kr/posts/free-dementia-screening-age-60-by-birth-year-2027.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
