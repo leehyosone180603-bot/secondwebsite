@@ -18,7 +18,14 @@ module.exports = {
     '<option value="0.65">150인 이상 1,000인 미만</option>' +
     '<option value="0.85">1,000인 이상·국가·지자체</option></select></div>' +
     '<div class="field"><label for="injury">산재보험료율 <span class="hint">(업종별, 기본=전업종 평균)</span></label>' +
-    '<div class="input-unit"><input type="text" id="injury" data-share inputmode="decimal" placeholder="예: 1.47"><span class="unit">%</span></div></div>',
+    '<div class="input-unit"><input type="text" id="injury" data-share inputmode="decimal" placeholder="예: 1.47"><span class="unit">%</span></div></div>' +
+    '<details class="calc-details"><summary>국민연금 적용 시점 · 2027 미리보기</summary>' +
+    '<div class="field"><label for="npPeriod">국민연금 기준소득월액 적용 시점</label>' +
+    '<select id="npPeriod" data-share>' +
+    '<option value="h2">2026년 7월~ (상한 659만·하한 41만)</option>' +
+    '<option value="h1">2026년 1~6월 (상한 637만·하한 40만)</option></select></div>' +
+    '<div class="field"><label><input type="checkbox" id="preview2027" data-share> 2027년 국민연금 요율 10% 미리보기 <span class="hint">(근로자 5%)</span></label></div>' +
+    '</details>',
   resultHtml: '<div id="insResult"></div>',
   method:
     '<p>각 보험료 = 기준 보수 × 요율이며, 근로자와 사업주가 나눠 부담합니다(산재는 전액 사업주).</p>' +

@@ -8,11 +8,17 @@
   function won10(n) { return Math.floor(n / 10) * 10; } // 10원 미만 절사(통상)
 
   // pay: 과세 보수월액, R: rates, esRate: 고용안정 사업주요율(%), injuryRate: 산재요율(%)
-  function calc4(pay, R, esRate, injuryRate) {
+  // opts: { npMin, npMax, npWorkerRate, npEmployerRate } 국민연금 상·하한·요율 override(월별 분기·2027 미리보기)
+  function calc4(pay, R, esRate, injuryRate, opts) {
+    opts = opts || {};
     var ins = R.insurance;
     var np = ins.nationalPension, h = ins.health, ltc = ins.longTermCare, emp = ins.employment;
-    var npBase = clamp(pay, np.base.min.value, np.base.max.value);
-    var np_w = won10(npBase * np.worker.value / 100), np_e = won10(npBase * np.employer.value / 100);
+    var npMin = opts.npMin != null ? opts.npMin : np.base.min.value;
+    var npMax = opts.npMax != null ? opts.npMax : np.base.max.value;
+    var npWR = opts.npWorkerRate != null ? opts.npWorkerRate : np.worker.value;
+    var npER = opts.npEmployerRate != null ? opts.npEmployerRate : np.employer.value;
+    var npBase = clamp(pay, npMin, npMax);
+    var np_w = won10(npBase * npWR / 100), np_e = won10(npBase * npER / 100);
     var hBase = clamp(pay, h.base.min.value, h.base.max.value);
     var h_w = won10(hBase * h.worker.value / 100), h_e = won10(hBase * h.employer.value / 100);
     var ltcTotal = hBase * ltc.ofSalary.value / 100;           // 보수월액 대비
@@ -48,7 +54,17 @@
     var taxable = Math.max(0, pay - nontax);
     var esRate = parseFloat(document.getElementById("size").value) || 0;
     var injury = TK.num("injury"); if (isNaN(injury)) injury = (R.insurance.workersComp && R.insurance.workersComp.value) || 1.47;
-    var r = calc4(taxable, R, esRate, injury);
+
+    // 국민연금 상·하한 월별 분기 + 2027 미리보기
+    var opts = {};
+    var np = R.insurance.nationalPension;
+    var periodEl = document.getElementById("npPeriod");
+    if (periodEl && periodEl.value === "h1" && np.baseH1) { opts.npMin = np.baseH1.min.value; opts.npMax = np.baseH1.max.value; }
+    var prevEl = document.getElementById("preview2027");
+    var preview = prevEl && prevEl.checked && np.preview2027;
+    if (preview) { opts.npWorkerRate = np.preview2027.worker; opts.npEmployerRate = np.preview2027.worker; }
+
+    var r = calc4(taxable, R, esRate, injury, opts);
 
     var rows = r.items.map(function (it) {
       return '<tr><th>' + it.name + '</th><td>' + f(it.worker) + '</td><td>' + f(it.employer) + '</td><td>' + f(it.worker + it.employer) + '</td></tr>';
@@ -58,7 +74,9 @@
       '<table class="calc-table"><thead><tr><th>항목</th><th>근로자</th><th>사업주</th><th>합계</th></tr></thead><tbody>' + rows +
       '<tr><th>합계</th><td><strong>' + f(r.worker) + '</strong></td><td><strong>' + f(r.employer) + '</strong></td><td><strong>' + f(r.total) + '</strong></td></tr>' +
       '</tbody></table>' +
-      '<p class="footer-notice" style="margin:8px 0 0">※ 10원 미만 절사 기준 추정치. 국민연금은 기준소득월액(' + f(r.npBase) + '), 건강보험은 보수월액(' + f(r.hBase) + ') 상·하한이 적용됩니다.</p>';
+      '<p class="footer-notice" style="margin:8px 0 0">※ 10원 미만 절사 기준 추정치. 국민연금은 기준소득월액(' + f(r.npBase) + '), 건강보험은 보수월액(' + f(r.hBase) + ') 상·하한이 적용됩니다.' +
+      (periodEl && periodEl.value === "h1" ? ' 국민연금은 2026년 1~6월(상한 637만·하한 40만) 기준으로 계산했습니다.' : '') +
+      (preview ? ' 국민연금 요율은 2027년 10%(근로자 5%) 미리보기를 적용했습니다.' : '') + '</p>';
     TK.showResult();
   }
 

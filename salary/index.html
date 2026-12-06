@@ -52,7 +52,7 @@
   </div>
 
   <div class="ad-container" aria-label="광고">
-    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7143828779500885" data-ad-slot="3265568294" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7143828779500885" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
   </div>
 
   <main class="container">
@@ -60,7 +60,7 @@
       <div class="tool-main">
         <section class="card controls">
           <div class="intro"><p>연봉 또는 월급을 넣으면 4대보험과 소득세를 뺀 <strong>월 실수령액</strong>을 계산합니다. 요율은 적용 연도 기준 자동 반영됩니다.</p></div>
-          <div class="field"><label for="payType">급여 종류</label><select id="payType" data-share><option value="year">연봉</option><option value="month">월급</option></select></div><div class="field"><label for="payAmount"><span id="payLabel">연봉(세전)</span></label><div class="input-unit"><input type="text" id="payAmount" data-num data-share inputmode="numeric" placeholder="예: 40,000,000"><span class="unit">원</span></div></div><div class="field"><label for="nonTax">월 비과세 <span class="hint">(식대 등, 기본 20만원)</span></label><div class="input-unit"><input type="text" id="nonTax" data-num data-share inputmode="numeric" value="200,000" placeholder="200,000"><span class="unit">원</span></div></div><div class="field"><label for="family">부양가족 수 <span class="hint">(본인 포함)</span></label><div class="input-unit"><input type="text" id="family" data-share inputmode="numeric" value="1" placeholder="1"><span class="unit">명</span></div></div><div class="field"><label for="children">자녀 세액공제 대상 <span class="hint">(연말정산 기준 연령)</span></label><div class="input-unit"><input type="text" id="children" data-share inputmode="numeric" value="0" placeholder="0"><span class="unit">명</span></div></div>
+          <div class="field"><label for="payType">급여 종류</label><select id="payType" data-share><option value="year">연봉</option><option value="month">월급</option></select></div><div class="field"><label for="payAmount"><span id="payLabel">연봉(세전)</span></label><div class="input-unit"><input type="text" id="payAmount" data-num data-share inputmode="numeric" placeholder="예: 40,000,000"><span class="unit">원</span></div></div><div class="field"><label for="nonTax">월 비과세 <span class="hint">(식대 등, 기본 20만원)</span></label><div class="input-unit"><input type="text" id="nonTax" data-num data-share inputmode="numeric" value="200,000" placeholder="200,000"><span class="unit">원</span></div></div><div class="field"><label for="family">부양가족 수 <span class="hint">(본인 포함)</span></label><div class="input-unit"><input type="text" id="family" data-share inputmode="numeric" value="1" placeholder="1"><span class="unit">명</span></div></div><div class="field"><label for="children">자녀 세액공제 대상 <span class="hint">(연말정산 기준 연령)</span></label><div class="input-unit"><input type="text" id="children" data-share inputmode="numeric" value="0" placeholder="0"><span class="unit">명</span></div></div><details class="calc-details"><summary>국민연금 적용 시점 · 2027 미리보기</summary><div class="field"><label for="npPeriod">국민연금 기준소득월액 적용 시점</label><select id="npPeriod" data-share><option value="h2">2026년 7월~ (상한 659만)</option><option value="h1">2026년 1~6월 (상한 637만)</option></select></div><div class="field"><label><input type="checkbox" id="preview2027" data-share> 2027년 국민연금 요율 10% 미리보기 <span class="hint">(근로자 5%)</span></label></div></details>
           <p class="error" id="errorMsg" role="alert"></p>
           <button id="calcBtn" class="btn-primary" type="button" data-i18n="calc">계산하기</button>
         </section>
@@ -140,6 +140,5 @@
   <script src="/data/rates.js"></script>
   <script src="/js/tool-kit.js"></script>
   <script src="/salary/salary.js?v=1"></script>
-  <script defer src="/js/analytics.js"></script>
 </body>
 </html>

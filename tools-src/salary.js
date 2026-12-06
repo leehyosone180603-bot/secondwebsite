@@ -16,7 +16,14 @@ module.exports = {
     '<div class="field"><label for="family">부양가족 수 <span class="hint">(본인 포함)</span></label>' +
     '<div class="input-unit"><input type="text" id="family" data-share inputmode="numeric" value="1" placeholder="1"><span class="unit">명</span></div></div>' +
     '<div class="field"><label for="children">자녀 세액공제 대상 <span class="hint">(연말정산 기준 연령)</span></label>' +
-    '<div class="input-unit"><input type="text" id="children" data-share inputmode="numeric" value="0" placeholder="0"><span class="unit">명</span></div></div>',
+    '<div class="input-unit"><input type="text" id="children" data-share inputmode="numeric" value="0" placeholder="0"><span class="unit">명</span></div></div>' +
+    '<details class="calc-details"><summary>국민연금 적용 시점 · 2027 미리보기</summary>' +
+    '<div class="field"><label for="npPeriod">국민연금 기준소득월액 적용 시점</label>' +
+    '<select id="npPeriod" data-share>' +
+    '<option value="h2">2026년 7월~ (상한 659만)</option>' +
+    '<option value="h1">2026년 1~6월 (상한 637만)</option></select></div>' +
+    '<div class="field"><label><input type="checkbox" id="preview2027" data-share> 2027년 국민연금 요율 10% 미리보기 <span class="hint">(근로자 5%)</span></label></div>' +
+    '</details>',
   resultHtml: '<div id="salResult"></div>',
   method:
     '<p>월 실수령액 = 월 세전급여 − 4대보험(근로자) − 소득세 − 지방소득세.</p>' +

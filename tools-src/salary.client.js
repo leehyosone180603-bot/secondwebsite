@@ -40,10 +40,14 @@
     var K = R.childTaxCredit;
     return n === 1 ? K.one : (n === 2 ? K.two : K.two + (n - 2) * K.overTwoPerChild);
   }
-  // 4대보험 근로자 월 부담
-  function insuranceWorker(monthly, R) {
+  // 4대보험 근로자 월 부담. opts: { npMin, npMax, npWorkerRate } 국민연금 override
+  function insuranceWorker(monthly, R, opts) {
+    opts = opts || {};
     var i = R.insurance;
-    var np = Math.floor(clamp(monthly, i.nationalPension.base.min.value, i.nationalPension.base.max.value) * i.nationalPension.worker.value / 100 / 10) * 10;
+    var npMin = opts.npMin != null ? opts.npMin : i.nationalPension.base.min.value;
+    var npMax = opts.npMax != null ? opts.npMax : i.nationalPension.base.max.value;
+    var npWR = opts.npWorkerRate != null ? opts.npWorkerRate : i.nationalPension.worker.value;
+    var np = Math.floor(clamp(monthly, npMin, npMax) * npWR / 100 / 10) * 10;
     var hBase = clamp(monthly, i.health.base.min.value, i.health.base.max.value);
     var health = Math.floor(hBase * i.health.worker.value / 100 / 10) * 10;
     var ltc = Math.floor(hBase * i.longTermCare.ofSalary.value / 100 * 0.5 / 10) * 10;
@@ -51,11 +55,11 @@
     return { np: np, health: health, ltc: ltc, emp: emp, total: np + health + ltc + emp };
   }
   // 연말정산 기준 연간 소득세·지방소득세
-  function annualIncomeTax(annualTaxableGross, family, children, R) {
+  function annualIncomeTax(annualTaxableGross, family, children, R, opts) {
     var tg = annualTaxableGross;
     var earnedInc = tg - earnedDeduction(tg, R);
     var monthly = tg / 12;
-    var ins = insuranceWorker(monthly, R);
+    var ins = insuranceWorker(monthly, R, opts);
     var pensionY = ins.np * 12;                    // 연금보험료공제
     var insY = (ins.health + ins.ltc + ins.emp) * 12; // 보험료 특별소득공제
     var personal = R.personalDeduction.basic * family;
@@ -85,8 +89,18 @@
 
     var taxableAnnual = Math.max(0, annualGross - nonTaxMonthly * 12);
     var taxableMonthly = taxableAnnual / 12;
-    var ins = insuranceWorker(taxableMonthly, R);
-    var tax = annualIncomeTax(taxableAnnual, family, children, R);
+
+    // 국민연금 상·하한 월별 분기 + 2027 미리보기
+    var opts = {};
+    var np = R.insurance.nationalPension;
+    var periodEl = document.getElementById("npPeriod");
+    if (periodEl && periodEl.value === "h1" && np.baseH1) { opts.npMin = np.baseH1.min.value; opts.npMax = np.baseH1.max.value; }
+    var prevEl = document.getElementById("preview2027");
+    var preview = prevEl && prevEl.checked && np.preview2027;
+    if (preview) opts.npWorkerRate = np.preview2027.worker;
+
+    var ins = insuranceWorker(taxableMonthly, R, opts);
+    var tax = annualIncomeTax(taxableAnnual, family, children, R, opts);
     var monthlyGross = Math.round(annualGross / 12);
     var incomeTaxM = Math.round(tax.incomeTax / 12), localTaxM = Math.round(tax.localTax / 12);
     var deductM = ins.total + incomeTaxM + localTaxM;
@@ -105,7 +119,9 @@
       '<tr><th>공제 합계</th><td>-' + f(deductM) + ' 원</td></tr>' +
       '<tr><th>월 실수령액</th><td><strong>' + f(netM) + ' 원</strong></td></tr>' +
       '</tbody></table>' +
-      '<p class="footer-notice" style="margin:8px 0 0">※ 소득세는 <strong>연말정산 기준(1년 실제 세금)</strong> 추정입니다. 매월 급여명세서의 원천징수(간이세액표)와는 차이가 있으며 연말정산에서 정산됩니다. 부양가족·자녀 외 다른 공제는 반영하지 않았습니다.</p>';
+      '<p class="footer-notice" style="margin:8px 0 0">※ 소득세는 <strong>연말정산 기준(1년 실제 세금)</strong> 추정입니다. 매월 급여명세서의 원천징수(간이세액표)와는 차이가 있으며 연말정산에서 정산됩니다. 부양가족·자녀 외 다른 공제는 반영하지 않았습니다.' +
+      (periodEl && periodEl.value === "h1" ? ' 국민연금은 2026년 1~6월(상한 637만) 기준입니다.' : '') +
+      (preview ? ' 국민연금 요율은 2027년 10%(근로자 5%) 미리보기를 적용했습니다.' : '') + '</p>';
     TK.showResult();
   }
 

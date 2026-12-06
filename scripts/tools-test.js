@@ -666,5 +666,19 @@ function approx(a, b, eps) { assert.ok(Math.abs(a - b) <= (eps || 1e-9), a + " �
   });
 })();
 
+/* ── 보강: 국민연금 상·하한 월별 분기 + 2027 미리보기 ── */
+(function () {
+  const S = require(path.join(ROOT, "tools-src", "salary.client.js"));
+  const I = require(path.join(ROOT, "tools-src", "4insure.client.js"));
+  const R = require(path.join(ROOT, "data", "rates.2026.js"));
+  console.log("보강: 국민연금 월별 분기");
+  const h1 = { npMin: R.insurance.nationalPension.baseH1.min.value, npMax: R.insurance.nationalPension.baseH1.max.value };
+  test("월700만 H2(상한659만) 국민연금 근로자 313,020", () => assert.strictEqual(S.insuranceWorker(7000000, R).np, 313020));
+  test("월700만 H1(상한637만) 국민연금 근로자 302,570", () => assert.strictEqual(S.insuranceWorker(7000000, R, h1).np, 302570));
+  test("2027 미리보기 10%(근5%) → 월700만 329,500", () => assert.strictEqual(S.insuranceWorker(7000000, R, { npWorkerRate: R.insurance.nationalPension.preview2027.worker }).np, 329500));
+  test("4insure H1 상한 637만 적용(npBase)", () => assert.strictEqual(I.calc4(7000000, R, 0.25, 1.47, h1).npBase, 6370000));
+  test("기본(opts 없음)은 H2 상한 659만", () => assert.strictEqual(I.calc4(7000000, R, 0.25, 1.47).npBase, 6590000));
+})();
+
 console.log("\n결과: " + pass + " 통과, " + fail + " 실패");
 process.exit(fail ? 1 : 0);

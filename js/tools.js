@@ -53,7 +53,7 @@
   var TOOLS = [
     /* ── 세금·급여 ── */
     { id: "salary", slug: "salary", name: "연봉 실수령액 계산기", category: "tax", kind: "calculator", emoji: "💵",
-      desc: "연봉에서 4대보험·소득세를 뺀 월 실수령액을 계산합니다.", related: ["4insure", "severance", "parttime", "freelancer"], public: true },
+      desc: "연봉에서 4대보험·소득세를 뺀 월 실수령액을 계산합니다.", related: ["4insure", "severance", "parttime", "annual-leave"], public: true },
     { id: "severance", slug: "severance", name: "퇴직금 계산기", category: "tax", kind: "calculator", emoji: "🧾",
       desc: "평균임금과 재직일수로 예상 퇴직금을 계산합니다.", related: ["salary", "freelancer"], public: true },
     { id: "vat", slug: "vat", name: "부가세 계산기", category: "tax", kind: "calculator", emoji: "🧮",
@@ -61,7 +61,7 @@
     { id: "freelancer", slug: "freelancer", name: "프리랜서 세금(3.3%) 계산기", category: "tax", kind: "calculator", emoji: "💼",
       desc: "프리랜서 지급액의 원천징수 3.3%와 실수령액을 계산합니다.", related: ["salary", "vat", "4insure"], public: true },
     { id: "parttime", slug: "parttime", name: "알바 급여 계산기", category: "tax", kind: "calculator", emoji: "🧑‍🍳",
-      desc: "시급·근무시간으로 주휴수당 포함 주급·월급·실수령액을 계산합니다.", related: ["salary", "4insure", "freelancer"], public: true, isNew: true },
+      desc: "시급·근무시간으로 주휴수당 포함 주급·월급·실수령액을 계산합니다.", related: ["salary", "annual-leave", "4insure"], public: true, isNew: true },
     { id: "4insure", slug: "4insure", name: "4대보험 계산기", category: "tax", kind: "calculator", emoji: "🛡️",
       desc: "월 보수로 국민연금·건강·장기요양·고용·산재 보험료를 계산합니다.", related: ["salary", "health-insurance", "freelancer"], public: true, isNew: true },
     { id: "health-insurance", slug: "health-insurance", name: "건강보험료 계산기", category: "tax", kind: "calculator", emoji: "🏥",
