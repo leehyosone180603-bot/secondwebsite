@@ -511,5 +511,160 @@ function approx(a, b, eps) { assert.ok(Math.abs(a - b) <= (eps || 1e-9), a + " �
   });
 })();
 
+/* ── rent-conversion (전월세 전환율) ── */
+(function () {
+  global.window = global.window || {};
+  const RC = require(path.join(ROOT, "tools-src", "rent-conversion.client.js"));
+  const R = require(path.join(ROOT, "data", "rates.2026.js"));
+  console.log("rent-conversion");
+  test("주택 법정 전환율 = min(10, 기준금리+2) = 5.25", () => assert.strictEqual(RC.legalRate("housing", R.baseRate.value, R), 5.25));
+  test("상가 법정 전환율 = min(12, 기준금리×4.5) = 12", () => assert.strictEqual(RC.legalRate("commercial", R.baseRate.value, R), 12));
+  test("전세→월세: 전환보증금 1억 × 5.25% ÷ 12 = 437,500", () => {
+    const r = RC.compute({ direction: "j2w", propType: "housing", deposit: 200000000, newDeposit: 100000000 }, R);
+    assert.strictEqual(r.monthlyCeil, 437500);
+  });
+  test("검증: 제시 50만 - 상한 437,500 = 초과 62,500", () => {
+    const r = RC.compute({ direction: "verify", propType: "housing", deposit: 200000000, newDeposit: 100000000, offered: 500000 }, R);
+    assert.strictEqual(r.over, 62500); assert.strictEqual(r.isOver, true);
+  });
+  test("월세→전세: 월 50만 × 12 ÷ 5.25% = 114,285,714", () => {
+    const r = RC.compute({ direction: "w2j", propType: "housing", monthly: 500000 }, R);
+    assert.strictEqual(r.depositIncrease, 114285714);
+  });
+})();
+
+/* ── capital-gains-tax (양도소득세) ── */
+(function () {
+  const CG = require(path.join(ROOT, "tools-src", "capital-gains-tax.client.js"));
+  const R = require(path.join(ROOT, "data", "rates.2026.js"));
+  console.log("capital-gains-tax");
+  test("1세대1주택 12억 이하 3년 → 비과세", () => {
+    const r = CG.compute({ assetType: "house", salePrice: 1000000000, buyPrice: 700000000, expense: 10000000, holdYears: 3, holdTotalMonths: 40, liveYears: 3, houseCount: "one", adjusted: false, share: 100 }, R);
+    assert.strictEqual(r.exempt, true); assert.strictEqual(r.total, 0);
+  });
+  test("고가주택 15억(취득10억)·10년보유10년거주 → 과세차익 1억·장특 80%·총 1,501,500", () => {
+    const r = CG.compute({ assetType: "house", salePrice: 1500000000, buyPrice: 1000000000, expense: 0, holdYears: 10, holdTotalMonths: 126, liveYears: 10, houseCount: "one", adjusted: false, share: 100 }, R);
+    assert.strictEqual(r.taxableGain, 100000000); assert.strictEqual(r.ltsdRate, 80); assert.strictEqual(r.total, 1501500);
+  });
+  test("조정지역 3주택 중과(+30%p)·장특 배제 → 총 200,596,000", () => {
+    const r = CG.compute({ assetType: "house", salePrice: 800000000, buyPrice: 500000000, expense: 0, holdYears: 5, holdTotalMonths: 63, liveYears: 0, houseCount: "three", adjusted: true, share: 100 }, R);
+    assert.strictEqual(r.heavy, true); assert.strictEqual(r.ltsdRate, 0); assert.strictEqual(r.total, 200596000);
+  });
+  test("단기 주택 6개월 70% → 총 75,075,000", () => {
+    const r = CG.compute({ assetType: "house", salePrice: 400000000, buyPrice: 300000000, expense: 0, holdYears: 0, holdTotalMonths: 6, liveYears: 0, houseCount: "two", adjusted: false, share: 100 }, R);
+    assert.strictEqual(r.rateType, "단기"); assert.strictEqual(r.total, 75075000);
+  });
+  test("공동명의 50% 분산 절세 비교 존재", () => {
+    const r = CG.compute({ assetType: "house", salePrice: 900000000, buyPrice: 700000000, expense: 0, holdYears: 5, holdTotalMonths: 63, liveYears: 0, houseCount: "two", adjusted: false, share: 50 }, R);
+    assert.ok(r.compare && r.compare.saved === 18733000);
+  });
+})();
+
+/* ── acquisition-tax (취득세) ── */
+(function () {
+  const AT = require(path.join(ROOT, "tools-src", "acquisition-tax.client.js"));
+  const R = require(path.join(ROOT, "data", "rates.2026.js"));
+  console.log("acquisition-tax");
+  test("6억 1주택 85㎡이하 → 취득세 600만·교육세 60만·총 660만", () => {
+    const r = AT.compute({ cause: "purchase", price: 600000000, area: "small", houseCount: "one", adjusted: false, temp2: false, firstHome: false }, R);
+    assert.strictEqual(r.acq, 6000000); assert.strictEqual(r.eduTax, 600000); assert.strictEqual(r.total, 6600000);
+  });
+  test("7.5억 1주택 6~9억 구간 → 세율 2%", () => {
+    const r = AT.compute({ cause: "purchase", price: 750000000, area: "large", houseCount: "one", adjusted: false, temp2: false, firstHome: false }, R);
+    assert.strictEqual(r.rate, 2);
+  });
+  test("10억 조정 2주택 중과 85㎡초과 → 세율 8%·교육세 0.4%·농특 0.6%·총 9천만", () => {
+    const r = AT.compute({ cause: "purchase", price: 1000000000, area: "large", houseCount: "two", adjusted: true, temp2: false, firstHome: false }, R);
+    assert.strictEqual(r.rate, 8); assert.strictEqual(r.eduRate, 0.4); assert.strictEqual(r.ruralRate, 0.6); assert.strictEqual(r.total, 90000000);
+  });
+  test("3억 생애최초 → 취득세 300만·감면 200만·감면후 100만 + 교육세 30만 = 총 130만", () => {
+    const r = AT.compute({ cause: "purchase", price: 300000000, area: "small", houseCount: "one", adjusted: false, temp2: false, firstHome: true }, R);
+    assert.strictEqual(r.firstHomeCut, 2000000); assert.strictEqual(r.acqAfter, 1000000); assert.strictEqual(r.total, 1300000);
+  });
+  test("증여 조정 4억 타인 → 12% 중과", () => {
+    const r = AT.compute({ cause: "gift", price: 400000000, area: "large", adjusted: true, giftRelation: "other", giftGiverOneHouse: false }, R);
+    assert.strictEqual(r.rate, 12);
+  });
+  test("증여 1주택자→배우자 조정 4억 → 3.5%(중과 제외)", () => {
+    const r = AT.compute({ cause: "gift", price: 400000000, area: "small", adjusted: true, giftRelation: "family", giftGiverOneHouse: true }, R);
+    assert.strictEqual(r.rate, 3.5);
+  });
+  test("상속 무주택 세대 → 0.8%", () => {
+    const r = AT.compute({ cause: "inherit", price: 300000000, area: "small", noHouse: true }, R);
+    assert.strictEqual(r.rate, 0.8);
+  });
+})();
+
+/* ── annual-leave (연차) ── */
+(function () {
+  const AL = require(path.join(ROOT, "tools-src", "annual-leave.client.js"));
+  console.log("annual-leave");
+  const iso = (y, m, d) => new Date(y, m - 1, d).toISOString().slice(0, 10);
+  const run = (j, r, ex) => AL.compute(Object.assign({ join: j, ref: r, basis: "join", fiscalStartMonth: 1, small: false, rate80: true, weekHours: 40, used: 0, wageType: "monthly", wage: 0 }, ex || {}), {});
+  test("6개월 → 월개근 6일", () => assert.strictEqual(run(iso(2026, 6, 6), iso(2026, 12, 6)).join, 6));
+  test("1년 → 15일·누적 26", () => { const r = run(iso(2025, 12, 6), iso(2026, 12, 6)); assert.strictEqual(r.join, 15); assert.strictEqual(r.joinCumulative, 26); });
+  test("3년 → 16일·누적 57", () => { const r = run(iso(2023, 12, 6), iso(2026, 12, 6)); assert.strictEqual(r.join, 16); assert.strictEqual(r.joinCumulative, 57); });
+  test("21년 → 25일 한도", () => assert.strictEqual(run(iso(2005, 12, 6), iso(2026, 12, 6)).join, 25));
+  test("단시간 주20 → 연차시간 60", () => assert.strictEqual(run(iso(2024, 6, 6), iso(2026, 12, 6), { weekHours: 20 }).remainHours, 60));
+  test("연차수당: 16일 중 6일 사용·월통상300만 → 1일 114,833·수당 1,148,330", () => {
+    const r = run(iso(2023, 12, 6), iso(2026, 12, 6), { used: 6, wage: 3000000, wageType: "monthly" });
+    assert.strictEqual(r.remain, 10); assert.strictEqual(r.dailyWage, 114833); assert.strictEqual(r.allowance, 1148330);
+  });
+})();
+
+/* ── parental-leave-pay (육아휴직급여) ── */
+(function () {
+  const PL = require(path.join(ROOT, "tools-src", "parental-leave-pay.client.js"));
+  const R = require(path.join(ROOT, "data", "rates.2026.js"));
+  console.log("parental-leave-pay");
+  test("통상 300만·12개월 단독 → 총 23,100,000", () => {
+    const r = PL.compute({ wage: 3000000, months: 12, useSpouse: false, singleParent: false }, R);
+    assert.strictEqual(r.me.applied, 23100000);
+  });
+  test("통상 200만 1월 상한 200만·7월 160만(80%)", () => {
+    const r = PL.compute({ wage: 2000000, months: 12, useSpouse: false, singleParent: false }, R);
+    assert.strictEqual(r.me.appliedRows[0].pay, 2000000); assert.strictEqual(r.me.appliedRows[6].pay, 1600000);
+  });
+  test("하한: 통상 60만 → 70만", () => {
+    const r = PL.compute({ wage: 600000, months: 3, useSpouse: false, singleParent: false }, R);
+    assert.strictEqual(r.me.appliedRows[0].pay, 700000);
+  });
+  test("6+6 통상 400만 6개월 → 본인 19,500,000(6월 상한450만>통상400만=400만)", () => {
+    const r = PL.compute({ wage: 4000000, months: 6, useSpouse: true, spouseWage: 4000000, spouseMonths: 6, within18: true }, R);
+    assert.strictEqual(r.use66, true); assert.strictEqual(r.me.applied, 19500000); assert.strictEqual(r.extra66, 12000000);
+  });
+  test("한부모 통상 350만 1월 → 상한 300만", () => {
+    const r = PL.compute({ wage: 3500000, months: 3, useSpouse: false, singleParent: true }, R);
+    assert.strictEqual(r.me.appliedRows[0].pay, 3000000);
+  });
+})();
+
+/* ── car-tax (자동차세) ── */
+(function () {
+  const CT = require(path.join(ROOT, "tools-src", "car-tax.client.js"));
+  const R = require(path.join(ROOT, "data", "rates.2026.js"));
+  console.log("car-tax");
+  test("비영업 2000cc 신차 → 본세 40만·교육세 12만·연세액 52만", () => {
+    const r = CT.compute({ vehicle: "car", commercial: false, cc: 2000, carAge: 0, prepayMonth: "" }, R);
+    assert.strictEqual(r.base, 400000); assert.strictEqual(r.edu, 120000); assert.strictEqual(r.annual, 520000);
+  });
+  test("1598cc 본세 223,720 / 1999cc 본세 399,800 (1600 경계)", () => {
+    assert.strictEqual(CT.compute({ vehicle: "car", commercial: false, cc: 1598, carAge: 0 }, R).base, 223720);
+    assert.strictEqual(CT.compute({ vehicle: "car", commercial: false, cc: 1999, carAge: 0 }, R).base, 399800);
+  });
+  test("12년차 차령경감 50% → 경감후 본세 20만", () => {
+    const r = CT.compute({ vehicle: "car", commercial: false, cc: 2000, carAge: 12 }, R);
+    assert.strictEqual(r.discRate, 50); assert.strictEqual(r.baseAfter, 200000);
+  });
+  test("전기차 비영업 → 본세 10만·교육세 3만·연세액 13만", () => {
+    const r = CT.compute({ vehicle: "electric", commercial: false, carAge: 0 }, R);
+    assert.strictEqual(r.base, 100000); assert.strictEqual(r.annual, 130000);
+  });
+  test("1월 연납 공제율 약 4.6% (2000cc 52만 → 공제 23,833)", () => {
+    const r = CT.compute({ vehicle: "car", commercial: false, cc: 2000, carAge: 0, prepayMonth: "1" }, R);
+    assert.strictEqual(r.prepaySel.cut, 23833); assert.strictEqual(r.prepaySel.savePct, 4.6);
+  });
+})();
+
 console.log("\n결과: " + pass + " 통과, " + fail + " 실패");
 process.exit(fail ? 1 : 0);
