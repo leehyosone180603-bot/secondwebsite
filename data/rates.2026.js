@@ -169,6 +169,25 @@
       note: "세금우대종합저축(9.5%)은 2014.12.31까지 가입분만 해당 → 신규 계산기에는 '일반 15.4% / 비과세 0%' 옵션 권장"
     },
 
+    /* ── 한국은행 기준금리(대출·전환율 계산 기준) ── */
+    baseRate: v(3.25, "%", "https://www.bok.or.kr/portal/singl/baseRate/list.do", {
+      근거: "한국은행 금융통화위원회 2026.11.26 인상(연 3.00% → 3.25%)",
+      effectiveFrom: "2026-11-26",
+      history: [
+        { date: "2026-11-26", rate: 3.25 },
+        { date: "2026-08-27", rate: 3.00 },
+        { date: "2026-07-16", rate: 2.75 },
+        { date: "2025-02-25", rate: 2.75 }
+      ]
+    }),
+    /* ── 전월세 전환율(법정 상한) ── */
+    rentConversion: {
+      source: LAW("주택임대차보호법"), year: YEAR, lastChecked: LC, todo: false,
+      note: "법정 전환율은 '기존 계약의 보증금↔월세 전환'에만 적용. 주택=min(10%, 기준금리+2%), 상가=min(12%, 기준금리×4.5)",
+      housing: { ceilingRate: 10, spread: 2, lawRef: "주택임대차보호법 §7의2, 시행령 §9" },
+      commercial: { ceilingRate: 12, multiple: 4.5, lawRef: "상가건물 임대차보호법 §12, 시행령 §5" }
+    },
+
     /* ── 근로소득 간이세액표 (국세청 홈택스) ── */
     simplifiedTaxTable: {
       year: YEAR, lastChecked: LC, todo: false,

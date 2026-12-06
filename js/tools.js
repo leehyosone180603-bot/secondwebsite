@@ -108,6 +108,8 @@
       desc: "공시가격과 1세대 1주택 여부로 주택 재산세 과세표준·본세·지방교육세를 계산합니다.", related: ["jongbuse", "jeonse-loan", "pyeong"], public: true, isNew: true },
     { id: "jongbuse", slug: "jongbuse", name: "종합부동산세 계산기", category: "realestate", kind: "calculator", emoji: "🏢",
       desc: "공시가격 합계·1세대 1주택·나이·보유기간으로 종부세 과세표준·세율·세액공제·농특세를 계산합니다.", related: ["property-tax", "dsr", "gift-tax"], public: true, isNew: true },
+    { id: "rent-conversion", slug: "rent-conversion", name: "전월세 전환율 계산기", category: "realestate", kind: "calculator", emoji: "🔄",
+      desc: "전세↔월세 전환 시 기준금리 기준 법정 상한 월세를 계산하고, 집주인 제시 월세가 상한을 넘는지 검증합니다.", related: ["jeonse-loan", "property-tax", "dsr"], public: true, isNew: true },
 
     /* ── 도구 모음 ── */
     { id: "scientific", slug: "scientific", name: "공학용 계산기", category: "toolbox", kind: "tool", emoji: "🧮",
