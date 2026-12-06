@@ -158,7 +158,9 @@
 
     /* ── 정부 정책 ── */
     { id: "support-check", slug: "support-check", name: "민생지원금 대상 조회", category: "policy", kind: "tool", emoji: "📋",
-      desc: "조건을 입력해 지원금 대상 여부와 안내를 확인합니다.", related: ["salary"], public: true }
+      desc: "조건을 입력해 지원금 대상 여부와 안내를 확인합니다.", related: ["salary"], public: true },
+    { id: "parental-leave-pay", slug: "parental-leave-pay", name: "육아휴직급여 계산기", category: "policy", kind: "calculator", emoji: "🍼",
+      desc: "월 통상임금·휴직 개월로 월별 육아휴직급여와 총액을, 6+6 부모육아휴직제까지 비교해 계산합니다.", related: ["annual-leave", "salary", "4insure"], public: true, isNew: true }
   ];
 
   /* ── 헬퍼 (브라우저/노드 공용) ── */
