@@ -88,6 +88,8 @@
       desc: "나이로 출생연도·띠를 찾고, 띠로 나이를 역산합니다.", related: ["age", "military"], public: true },
     { id: "business-days", slug: "business-days", name: "영업일 계산기", category: "date", kind: "calculator", emoji: "📆",
       desc: "주말·공휴일을 제외한 영업일수와 기준일을 계산합니다.", related: ["age", "military"], public: true },
+    { id: "annual-leave", slug: "annual-leave", name: "연차 계산기", category: "date", kind: "calculator", emoji: "🏖️",
+      desc: "입사일로 발생 연차·남은 연차·연차수당을 입사일 기준과 회계연도 기준으로 계산합니다.", related: ["parttime", "salary", "severance"], public: true, isNew: true },
     { id: "world-time", slug: "world-time", name: "세계 시차 계산기", category: "date", kind: "calculator", emoji: "🌏",
       desc: "주요 도시의 현재 시각과 시차를 확인하고, 특정 시각을 다른 도시 시각으로 변환합니다.", related: ["dday", "age"], public: true, isNew: true },
     { id: "military", slug: "military", name: "전역일 계산기", category: "date", kind: "calculator", emoji: "🎖️",
