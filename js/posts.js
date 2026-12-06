@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "minor-passport-issuance-age-under-18-fee-documents-online-reissue-2026",
+    title: "미성년자 여권 발급 나이 기준, 만 18세 미만 수수료·서류와 온라인 재발급 정리",
+    summary: "미성년자 여권 발급 나이 기준(만 18세 미만), 2026년 3월 인상된 만 8세 이상·미만 수수료, 최초 발급 준비물과 부모 동의서, 정부24 온라인 재발급 조건까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-07",
+    url: "/posts/minor-passport-issuance-age-under-18-fee-documents-online-reissue-2026.html",
+    image: "/img/minor-passport-issuance-age-under-18-fee-documents-online-reissue-2026-1.jpg",
+  },
+  {
     id: "norovirus-bleach-dilution-ratio-home-disinfection-vomit-cleanup",
     title: "노로바이러스 락스 소독 비율, 물 몇 배에 섞을까? 구토물 치우는 순서와 등원 기준",
     summary: "노로바이러스 락스 소독 비율을 일반 표면 1,000ppm 기준으로 정리하고, 구토물 치우는 5단계, 화장실·빨래 소독, 손 씻기와 증상 소실 후 48시간 등원 기준까지 안내합니다.",
