@@ -263,6 +263,18 @@
       maxMonths: 18,
       lawRef: "고용보험법 시행령 §95·§95의3"
     },
+    /* ── 자동차세(지방세법 §127) ── */
+    carTax: {
+      source: LAW("지방세법/제127조"), year: YEAR, lastChecked: LC, todo: false,
+      note: "승용차 기준. 승합·화물은 종류·적재량별 정액이라 위택스/이택스 확인. 차령경감·지방교육세는 비영업용 승용 기준.",
+      nonCommercial: { t1000: 80, t1600: 140, over: 200 },        // cc당 원
+      commercial: { t1000: 18, t1600: 18, t2000: 19, t2500: 19, over: 24 },
+      electric: { nonCommercial: 100000, commercial: 20000 },      // 전기·수소차 정액
+      ageDiscount: { startYear: 3, perYear: 5, max: 50 },          // 3년차부터 매년 5%, 최대 50%
+      eduTaxRate: 30,                                              // 지방교육세 = 자동차세 × 30%
+      prepay: { rate: 5, remainMonths: { "1": 11, "3": 9, "6": 6, "9": 3 } }, // 연납 공제율·남은 개월
+      lawRef: "지방세법 §127, §128"
+    },
 
     /* ── 근로소득 간이세액표 (국세청 홈택스) ── */
     simplifiedTaxTable: {

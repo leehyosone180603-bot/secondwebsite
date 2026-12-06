@@ -117,6 +117,10 @@
     { id: "rent-conversion", slug: "rent-conversion", name: "전월세 전환율 계산기", category: "realestate", kind: "calculator", emoji: "🔄",
       desc: "전세↔월세 전환 시 기준금리 기준 법정 상한 월세를 계산하고, 집주인 제시 월세가 상한을 넘는지 검증합니다.", related: ["jeonse-loan", "property-tax", "dsr"], public: true, isNew: true },
 
+    /* ── 자동차 ── */
+    { id: "car-tax", slug: "car-tax", name: "자동차세 계산기", category: "car", kind: "calculator", emoji: "🚗",
+      desc: "배기량·최초 등록일로 자동차세·지방교육세·차령 경감·연납 할인액을 계산하고 1·3·6·9월 연납 절감을 비교합니다.", related: ["acquisition-tax", "capital-gains-tax"], public: true, isNew: true },
+
     /* ── 도구 모음 ── */
     { id: "scientific", slug: "scientific", name: "공학용 계산기", category: "toolbox", kind: "tool", emoji: "🧮",
       desc: "삼각함수·로그·거듭제곱을 지원하는 공학용 계산기.", related: ["vat"], public: true },
