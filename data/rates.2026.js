@@ -187,6 +187,35 @@
       housing: { ceilingRate: 10, spread: 2, lawRef: "주택임대차보호법 §7의2, 시행령 §9" },
       commercial: { ceilingRate: 12, multiple: 4.5, lawRef: "상가건물 임대차보호법 §12, 시행령 §5" }
     },
+    /* ── 양도소득세 (소득세법) ── */
+    capitalGainsTax: {
+      source: LAW("소득세법"), year: YEAR, lastChecked: LC, todo: false,
+      note: "기본세율은 incomeTax.brackets(§55) 재사용. 비과세·중과·감면 판정은 세대 사실관계에 따라 달라짐 → 신고 전 홈택스/세무사 확인.",
+      basicDeduction: 2500000,            // 양도소득 기본공제 §103, 연 1회
+      highValueThreshold: 1200000000,     // 1세대1주택 고가주택(12억) §89①3
+      localTaxRate: 10,                   // 지방소득세(양도소득분) 10%
+      /* 장기보유특별공제 §95② */
+      ltsd: {
+        general: { startYear: 3, perYear: 2, max: 30, lawRef: "소득세법 §95② 표1" },
+        own1house: {
+          requireLiveYears: 2,            // 거주 2년 미만이면 표1(일반) 적용
+          hold: { startYear: 3, perYear: 4, max: 40 },
+          live: { startYear: 2, perYear: 4, max: 40 },
+          max: 80, lawRef: "소득세법 §95② 표2"
+        }
+      },
+      /* 단기 보유 세율(%) */
+      shortTermRate: {
+        house:   { under1y: 70, under2y: 60 },   // 주택·조합원입주권
+        presale: { under1y: 70, over1y: 60 },    // 분양권
+        land:    { under1y: 50, under2y: 40 }    // 토지·건물·기타부동산
+      },
+      /* 조정대상지역 다주택 중과 가산율(%p) */
+      heavySurcharge: { two: 20, three: 30, lawRef: "소득세법 §104⑦" },
+      heavyActive: true,                  // 2026-05-10부터 중과 부활(장특 배제)
+      heavyNote: "2022.5.10~2026.5.9 한시배제가 종료되어 2026.5.10 이후 조정대상지역 다주택 양도분은 중과(2주택 +20%p, 3주택↑ +30%p)·장특공제 배제. 2027~2028 완화는 세제개편안 단계로 국회 통과·국세청 공지 확인 필요.",
+      filingDeadline: "양도일이 속한 달의 말일부터 2개월"
+    },
 
     /* ── 근로소득 간이세액표 (국세청 홈택스) ── */
     simplifiedTaxTable: {
