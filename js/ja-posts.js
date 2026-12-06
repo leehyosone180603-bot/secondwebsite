@@ -1,6 +1,7 @@
 /* 일본어 건강 미러 글 레지스트리 (factory-publish-ja.js 가 자동 갱신) */
 (function (root) {
   var JA_POSTS = [
+    { id: "flu-type-a-vs-b-difference-symptoms-reinfection", title: "インフルエンザA型とB型の違い｜症状の見分け・2回かかる理由・治療と登校の目安", summary: "インフルエンザA型とB型の違いを、ウイルスの特徴・症状・再感染の可能性・検査と抗ウイルス薬・うつる期間と登校の目安まで整理。日本の出席停止の目安(学校保健安全法)も載せました。", category: "info", date: "2026-12-06", url: "/ja/posts/flu-type-a-vs-b-difference-symptoms-reinfection.html", image: "/img/flu-type-a-vs-b-difference-symptoms-reinfection-1.jpg" },
     { id: "travel-korea-tap-water", title: "韓国の水道水は飲める？旅行中の水分補給と注意点", summary: "韓国の水道水は飲めるのかを整理。国の基準・市販の水や沸かす選択肢、旅行中の水分補給のコツ、受診の目安、指さし韓国語、緊急連絡先までまとめました(2026年11月時点)。", category: "travel", date: "2026-12-06", url: "/ja/posts/travel-korea-tap-water.html", image: "/img/travel-korea-tap-water-1.jpg" },
     { id: "travel-korea-jjimjilbang", title: "チムジルバン(韓国サウナ)の入り方と健康への影響・注意点", summary: "韓国のチムジルバン(サウナ・温浴施設)の基本的な入り方と注意点を整理。のぼせ・脱水を防ぐコツ、飲酒後や持病がある人の注意、受診の目安、指さし韓国語、緊急連絡先までまとめました(2026年11月時点)。", category: "travel", date: "2026-12-06", url: "/ja/posts/travel-korea-jjimjilbang.html", image: "/img/travel-korea-jjimjilbang-1.jpg" },
     { id: "down-padding-jacket-washing-at-home-drying-tips", title: "ダウンジャケットの家での洗い方｜ふくらみを保つ洗濯・脱水・低温乾燥の順番", summary: "ダウンジャケット(ロングダウン)を家で洗う方法を整理。ラベル確認、中性洗剤と30度以下のぬるま湯、柔軟剤NG、短い脱水、テニスボールでの低温乾燥と保管のコツまで順番にまとめました。", category: "info", date: "2026-12-06", url: "/ja/posts/down-padding-jacket-washing-at-home-drying-tips.html", image: "/img/down-padding-jacket-washing-at-home-drying-tips-1.jpg" },

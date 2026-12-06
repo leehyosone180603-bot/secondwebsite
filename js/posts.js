@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "flu-type-a-vs-b-difference-symptoms-reinfection",
+    title: "독감 A형 B형 차이, 증상·위험도·재감염까지 한 번에 정리 (한 겨울 두 번 걸리는 이유)",
+    summary: "독감 A형 B형 차이를 바이러스 특징, 증상, 재감염 가능성, 검사·치료제, 전염 기간과 등교 기준까지 정리했습니다. 2026-2027절기 유행 상황도 함께 확인하세요.",
+    category: "info",
+    date: "2026-12-06",
+    url: "/posts/flu-type-a-vs-b-difference-symptoms-reinfection.html",
+    image: "/img/flu-type-a-vs-b-difference-symptoms-reinfection-1.jpg",
+  },
+  {
     id: "blood-donation-age-limit-16-69-over-65-condition",
     title: "헌혈 가능 나이 몇 살까지? 만 16~69세 기준과 65세 이상 조건, 상한 상향 진행 상황",
     summary: "헌혈 가능 나이는 전혈 만 16~69세, 65세 이상은 60~64세 헌혈 경험이 필요합니다. 전혈·성분헌혈별 나이와 체중, 2026·2027 출생연도 계산, 상한 상향 진행 상황까지 정리했습니다.",
