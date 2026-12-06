@@ -76,6 +76,8 @@
       desc: "총급여·부양가족·신용카드·연금·보험·의료·교육·기부·월세 공제로 결정세액과 예상 환급액을 추정합니다.", related: ["salary", "4insure", "unemployment"], public: true, isNew: true },
     { id: "capital-gains-tax", slug: "capital-gains-tax", name: "양도소득세 계산기", category: "tax", kind: "calculator", emoji: "🏘️",
       desc: "집·토지 양도 시 1세대1주택 비과세·장기보유특별공제·다주택 중과까지 반영해 양도소득세·지방소득세를 계산합니다.", related: ["acquisition-tax", "gift-tax", "property-tax"], public: true, isNew: true },
+    { id: "acquisition-tax", slug: "acquisition-tax", name: "취득세 계산기", category: "tax", kind: "calculator", emoji: "🔑",
+      desc: "집 살 때 취득세·지방교육세·농어촌특별세를 주택 수·조정지역 중과·생애최초 감면까지 반영해 계산합니다.", related: ["capital-gains-tax", "gift-tax", "property-tax"], public: true, isNew: true },
 
     /* ── 날짜·기간 ── */
     { id: "age", slug: "age", name: "만 나이 계산기", category: "date", kind: "calculator", emoji: "🎂",
