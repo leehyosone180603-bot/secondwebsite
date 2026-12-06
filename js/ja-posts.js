@@ -1,6 +1,7 @@
 /* 일본어 건강 미러 글 레지스트리 (factory-publish-ja.js 가 자동 갱신) */
 (function (root) {
   var JA_POSTS = [
+    { id: "norovirus-bleach-dilution-ratio-home-disinfection-vomit-cleanup", title: "ノロウイルスの漂白剤希釈比率は水の何倍?嘔吐物の片づけ手順と登園の目安", summary: "ノロウイルスの塩素系漂白剤の希釈比率を一般表面1,000ppmを基準に整理し、嘔吐物を片づける5手順、トイレ・洗濯の消毒、手洗いと症状が消えてから48時間の登園目安まで案内します。", category: "info", date: "2026-12-06", url: "/ja/posts/norovirus-bleach-dilution-ratio-home-disinfection-vomit-cleanup.html", image: "/img/norovirus-bleach-dilution-ratio-home-disinfection-vomit-cleanup-1.jpg" },
     { id: "flu-type-a-vs-b-difference-symptoms-reinfection", title: "インフルエンザA型とB型の違い｜症状の見分け・2回かかる理由・治療と登校の目安", summary: "インフルエンザA型とB型の違いを、ウイルスの特徴・症状・再感染の可能性・検査と抗ウイルス薬・うつる期間と登校の目安まで整理。日本の出席停止の目安(学校保健安全法)も載せました。", category: "info", date: "2026-12-06", url: "/ja/posts/flu-type-a-vs-b-difference-symptoms-reinfection.html", image: "/img/flu-type-a-vs-b-difference-symptoms-reinfection-1.jpg" },
     { id: "travel-korea-tap-water", title: "韓国の水道水は飲める？旅行中の水分補給と注意点", summary: "韓国の水道水は飲めるのかを整理。国の基準・市販の水や沸かす選択肢、旅行中の水分補給のコツ、受診の目安、指さし韓国語、緊急連絡先までまとめました(2026年11月時点)。", category: "travel", date: "2026-12-06", url: "/ja/posts/travel-korea-tap-water.html", image: "/img/travel-korea-tap-water-1.jpg" },
     { id: "travel-korea-jjimjilbang", title: "チムジルバン(韓国サウナ)の入り方と健康への影響・注意点", summary: "韓国のチムジルバン(サウナ・温浴施設)の基本的な入り方と注意点を整理。のぼせ・脱水を防ぐコツ、飲酒後や持病がある人の注意、受診の目安、指さし韓国語、緊急連絡先までまとめました(2026年11月時点)。", category: "travel", date: "2026-12-06", url: "/ja/posts/travel-korea-jjimjilbang.html", image: "/img/travel-korea-jjimjilbang-1.jpg" },

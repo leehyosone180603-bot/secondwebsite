@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "norovirus-bleach-dilution-ratio-home-disinfection-vomit-cleanup",
+    title: "노로바이러스 락스 소독 비율, 물 몇 배에 섞을까? 구토물 치우는 순서와 등원 기준",
+    summary: "노로바이러스 락스 소독 비율을 일반 표면 1,000ppm 기준으로 정리하고, 구토물 치우는 5단계, 화장실·빨래 소독, 손 씻기와 증상 소실 후 48시간 등원 기준까지 안내합니다.",
+    category: "info",
+    date: "2026-12-06",
+    url: "/posts/norovirus-bleach-dilution-ratio-home-disinfection-vomit-cleanup.html",
+    image: "/img/norovirus-bleach-dilution-ratio-home-disinfection-vomit-cleanup-1.jpg",
+  },
+  {
     id: "free-dementia-screening-age-60-by-birth-year-2027",
     title: "치매 검사 무료 나이 만 60세부터, 2027년 몇 년생? 치매안심센터 단계별 비용 지원 정리",
     summary: "치매 검사 무료 나이는 만 60세 이상입니다. 치매안심센터 선별검사 무료 조건, 2027년 출생연도별 대상, 66세 이상 국가검진 인지기능검사, 진단·감별검사비 지원 기준까지 정리했습니다.",
