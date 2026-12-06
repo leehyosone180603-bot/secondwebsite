@@ -42,6 +42,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "d
  */
 const POSTS = [
   {
+    id: "blood-donation-age-limit-16-69-over-65-condition",
+    title: "헌혈 가능 나이 몇 살까지? 만 16~69세 기준과 65세 이상 조건, 상한 상향 진행 상황",
+    summary: "헌혈 가능 나이는 전혈 만 16~69세, 65세 이상은 60~64세 헌혈 경험이 필요합니다. 전혈·성분헌혈별 나이와 체중, 2026·2027 출생연도 계산, 상한 상향 진행 상황까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-06",
+    url: "/posts/blood-donation-age-limit-16-69-over-65-condition.html",
+    image: "/img/blood-donation-age-limit-16-69-over-65-condition-1.jpg",
+  },
+  {
     id: "down-padding-jacket-washing-at-home-drying-tips",
     title: "패딩 세탁법 집에서 하는 법, 숨 죽지 않게 중성세제·짧은 탈수·저온 건조 순서 정리",
     summary: "패딩 세탁법 집에서 하는 법. 라벨 확인, 중성세제와 30도 이하 미온수, 섬유유연제 금지, 짧은 탈수, 테니스공 저온 건조와 보관 요령까지 순서대로 정리했습니다.",
