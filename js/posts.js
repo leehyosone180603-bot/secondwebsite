@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "rsv-symptoms-baby-vs-cold-warning-signs-2026",
+    title: "RSV 증상 아기, 감기와 다른 점은? 쌕쌕거림·수유량 줄면 병원 가야 할 신호",
+    summary: "2026년 12월 RSV 입원환자가 2주 새 두 배로 늘었습니다. 아기 RSV 증상과 감기 차이, 쌕쌕거림·함몰호흡 등 병원 가야 할 신호, 집 돌봄과 예방 항체 주사까지 정리했습니다.",
+    category: "disease",
+    date: "2026-12-07",
+    url: "/posts/rsv-symptoms-baby-vs-cold-warning-signs-2026.html",
+    image: "/img/rsv-symptoms-baby-vs-cold-warning-signs-2026-1.jpg",
+  },
+  {
     id: "horse-fortune-2027",
     title: "2027년 말띠 운세, 66·78·90·02년생 육합의 해 풀이",
     summary: "2027년 말띠는 정미년과 오미 육합이 되는 해로 결실·협력의 흐름으로 봅니다. 다만 2028년 삼재를 앞두고 정리가 필요한 해입니다. 1966·78·90·02년생 출생연도별로 정리했습니다.",
