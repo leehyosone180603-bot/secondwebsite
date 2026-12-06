@@ -57,7 +57,12 @@
       '<tr><th>신고세액공제(3%)</th><td>-' + f(r.filingCredit) + ' 원</td></tr>' +
       '<tr><th>납부세액</th><td><strong>' + f(r.payable) + ' 원</strong></td></tr>' +
       '</tbody></table>' +
-      '<p class="footer-notice" style="margin:8px 0 0">※ 10년 내 동일인 증여 합산, 세대생략·미성년 할증, 가산세 등은 반영하지 않은 추정치입니다. 정확한 금액은 세무 전문가·홈택스로 확인하세요.</p>';
+      '<div style="margin-top:10px;padding:12px 14px;border-radius:10px;background:#fff7ed;border:1px solid #fed7aa;font-size:14px">' +
+      '<strong>부동산을 증여받았다면 취득세도 따로</strong><br>' +
+      '증여재산이 부동산이면 받는 사람은 증여세와 별개로 <strong>취득세</strong>를 냅니다. 일반 증여 취득세는 시가표준액의 <strong>3.5%</strong>(조정대상지역 공시 3억 이상 주택은 12% 중과, 1주택자가 배우자·직계에 증여 시 제외)입니다. ' +
+      '이 가액 기준 3.5%는 약 <strong>' + f(Math.round(gift * 0.035)) + '원</strong>이며, 지방교육세·농특세가 더해집니다. ' +
+      '<a href="/acquisition-tax/">취득세 계산기</a>로 정확히 확인하세요.</div>' +
+      '<p class="footer-notice" style="margin:8px 0 0">※ 10년 내 동일인 증여 합산, 세대생략·미성년 할증, 가산세 등은 반영하지 않은 추정치입니다. 가족 간 시세보다 낮은 가격의 양도는 증여로 간주(저가양도 증여의제)될 수 있습니다. 정확한 금액은 세무 전문가·홈택스로 확인하세요.</p>';
     TK.showResult();
   }
 

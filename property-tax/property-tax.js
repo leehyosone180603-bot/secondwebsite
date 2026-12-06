@@ -29,7 +29,14 @@
     var main = progressive(base, rates);
     var edu = Math.round(main * P.localEduTaxRate / 100);
     var city = includeCity ? Math.round(base * P.cityAreaRate / 100) : 0;
-    return { ratio: ratio, base: base, useSpecial: useSpecial, main: main, edu: edu, city: city, total: main + edu + city };
+    // 특례 적용 시 일반세율 대비 절감액(본세+교육세)
+    var specialSaving = 0;
+    if (useSpecial) {
+      var stdMain = progressive(base, P.standardRates);
+      var stdEdu = Math.round(stdMain * P.localEduTaxRate / 100);
+      specialSaving = (stdMain + stdEdu) - (main + edu);
+    }
+    return { ratio: ratio, base: base, useSpecial: useSpecial, main: main, edu: edu, city: city, total: main + edu + city, specialSaving: specialSaving };
   }
 
   var LOGIC = { fairRatio: fairRatio, progressive: progressive, propertyTax: propertyTax };
@@ -60,6 +67,7 @@
       (includeCity ? '<tr><th>도시지역분 (과표 0.14%)</th><td>' + f(r.city) + ' 원</td></tr>' : '') +
       '<tr><th>합계</th><td><strong>' + f(r.total) + ' 원</strong></td></tr>' +
       '</tbody></table>' +
+      (r.useSpecial && r.specialSaving > 0 ? '<div style="margin-top:10px;padding:12px 14px;border-radius:10px;background:#eef6ff;border:1px solid #cfe3fb;font-size:14px"><strong>1세대 1주택 특례세율 혜택</strong><br>공시가격 9억 이하 1주택 특례세율(0.05%p 인하)로, 일반세율보다 약 <strong>' + f(r.specialSaving) + '원</strong> 적습니다.</div>' : '') +
       '<p class="footer-notice" style="margin:8px 0 0">※ 과세표준상한제·세부담상한, 지역자원시설세, 종합부동산세는 반영하지 않은 추정치입니다. 정확한 금액은 위택스·관할 지자체 고지서로 확인하세요.</p>';
     TK.showResult();
   }
