@@ -55,7 +55,28 @@
     };
   }
 
-  var LOGIC = { clamp: clamp, won10: won10, healthInsurance: healthInsurance, regionalHealth: regionalHealth, propertyScore: propertyScore };
+  // 피부양자 자격 판정. p: { annualIncome, propTaxBase, hasBizReg, bizIncome, relation:"lineal"|"sibling", spouseLost }
+  function dependentCheck(p, R) {
+    var d = R.insurance.health.dependent;
+    var income = Math.max(0, p.annualIncome || 0);
+    var prop = Math.max(0, p.propTaxBase || 0);
+    var reasons = [];
+    // 소득 요건
+    if (income > d.incomeLimit) reasons.push("연 합산소득 " + Math.round(income / 10000).toLocaleString() + "만원 > 기준 2,000만원");
+    // 사업소득 요건
+    if (p.hasBizReg && (p.bizIncome || 0) > 0) reasons.push("사업자등록이 있고 사업소득 발생(소득 1원↑ 탈락)");
+    else if (!p.hasBizReg && (p.bizIncome || 0) > d.bizNoRegLimit) reasons.push("사업자 미등록 사업소득 " + Math.round((p.bizIncome || 0) / 10000).toLocaleString() + "만원 > 500만원");
+    // 재산 요건
+    if (prop > d.propHigh) reasons.push("재산세 과세표준 " + Math.round(prop / 100000000 * 10) / 10 + "억 > 9억(소득 무관 탈락)");
+    else if (prop > d.propLow && income > d.midIncomeLimit) reasons.push("재산 과세표준 5.4~9억 + 소득 1,000만원 초과");
+    // 형제자매
+    if (p.relation === "sibling" && prop > d.siblingPropLimit) reasons.push("형제·자매 재산 과세표준 1.8억 초과");
+    // 부부 동반 탈락
+    if (p.spouseLost) reasons.push("배우자가 소득기준으로 자격 상실 → 부부 동반 탈락");
+    return { eligible: reasons.length === 0, reasons: reasons };
+  }
+
+  var LOGIC = { clamp: clamp, won10: won10, healthInsurance: healthInsurance, regionalHealth: regionalHealth, propertyScore: propertyScore, dependentCheck: dependentCheck };
   if (typeof module !== "undefined" && module.exports) module.exports = LOGIC;
   if (typeof document === "undefined") return;
 
@@ -63,9 +84,10 @@
   function f(n) { return TK.fmt(n); }
 
   function setMode(mode) {
-    var isReg = mode === "regional";
-    document.getElementById("empFields").style.display = isReg ? "none" : "";
-    document.getElementById("regFields").style.display = isReg ? "" : "none";
+    function show(id, on) { var el = document.getElementById(id); if (el) el.style.display = on ? "" : "none"; }
+    show("empFields", mode === "employee");
+    show("regFields", mode === "regional");
+    show("depFields", mode === "dependent");
     document.querySelectorAll(".mode-btn").forEach(function (b) {
       b.classList.toggle("active", b.getAttribute("data-mode") === mode);
     });
@@ -118,13 +140,51 @@
     TK.showResult();
   }
 
+  function chk(id) { var el = document.getElementById(id); return el ? el.checked : false; }
+
+  function calcDep(R) {
+    var err = document.getElementById("errorMsg");
+    var annual = TK.num("depIncome"); if (isNaN(annual)) annual = 0;
+    var taxBase = TK.num("depPropTaxBase"); if (isNaN(taxBase)) taxBase = 0;
+    var bizIncome = TK.num("depBizIncome"); if (isNaN(bizIncome)) bizIncome = 0;
+    if (annual <= 0 && taxBase <= 0 && bizIncome <= 0) { err.textContent = "소득 또는 재산 과세표준을 입력하세요."; return; }
+    var p = {
+      annualIncome: annual, propTaxBase: taxBase,
+      hasBizReg: chk("depBizReg"), bizIncome: bizIncome,
+      relation: (document.getElementById("depRelation") || {}).value || "lineal",
+      spouseLost: chk("depSpouseLost")
+    };
+    var r = LOGIC.dependentCheck(p, R);
+    var html;
+    if (r.eligible) {
+      html = '<div class="result-hero"><div class="big" style="color:#1a7f37"><span>자격 유지</span></div>' +
+        '<p class="result-sub">입력 기준으로 피부양자 자격을 유지합니다</p></div>' +
+        '<p class="footer-notice" style="margin:8px 0 0">※ 소득 2,000만원 이하, 재산 과세표준 5.4억 이하(5.4~9억은 소득 1,000만원 이하), 사업소득 요건을 모두 충족해야 합니다. 금융소득(이자·배당)이 연 1,000만원을 넘으면 전액 합산되니 포함해 입력하세요. 최종 판정은 국민건강보험공단 자가진단으로 확인하세요.</p>';
+    } else {
+      // 탈락 시 지역가입자 전환 예상 보험료
+      var reg = LOGIC.regionalHealth(annual / 12, taxBase, R);
+      html = '<div class="result-hero"><div class="big" style="color:#d12e2e"><span>자격 상실</span></div>' +
+        '<p class="result-sub">아래 사유로 피부양자 자격을 잃고 지역가입자로 전환됩니다</p></div>' +
+        '<table class="calc-table"><tbody>' +
+        r.reasons.map(function (x) { return '<tr><th>탈락 사유</th><td>' + x + '</td></tr>'; }).join("") +
+        '<tr><th>지역가입자 전환 시 예상 월 보험료</th><td><strong>' + f(reg.total) + ' 원</strong> <span class="hint">(건강 ' + f(reg.health) + ' + 장기요양 ' + f(reg.ltc) + ')</span></td></tr>' +
+        '<tr><th>연간 예상</th><td>' + f(reg.yearTotal) + ' 원</td></tr>' +
+        '</tbody></table>' +
+        '<p class="footer-notice" style="margin:8px 0 0">※ 전환 보험료는 ‘지역가입자’ 모드와 같은 방식의 추정치입니다(재산 기본공제 1억·별표4 점수). 부부 중 한 명이 소득기준으로 탈락하면 배우자도 함께 피부양자에서 제외됩니다. 정확한 판정·보험료는 국민건강보험공단으로 확인하세요.</p>';
+    }
+    document.getElementById("hiResult").innerHTML = html;
+    TK.showResult();
+  }
+
   function calc() {
     var err = document.getElementById("errorMsg"); err.textContent = "";
     var R = window.RATES;
     if (!R || !R.insurance || !R.insurance.health || !R.insurance.health.regional) { err.textContent = "요율 데이터를 불러오지 못했습니다."; return; }
     var mode = document.querySelector(".mode-btn.active");
     mode = mode ? mode.getAttribute("data-mode") : "employee";
-    if (mode === "regional") calcReg(R); else calcEmp(R);
+    if (mode === "regional") calcReg(R);
+    else if (mode === "dependent") calcDep(R);
+    else calcEmp(R);
   }
 
   document.querySelectorAll(".mode-btn").forEach(function (b) {

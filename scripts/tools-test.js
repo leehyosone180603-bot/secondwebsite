@@ -680,5 +680,21 @@ function approx(a, b, eps) { assert.ok(Math.abs(a - b) <= (eps || 1e-9), a + " �
   test("기본(opts 없음)은 H2 상한 659만", () => assert.strictEqual(I.calc4(7000000, R, 0.25, 1.47).npBase, 6590000));
 })();
 
+/* ── 보강: 건강보험 피부양자 자격 판정 ── */
+(function () {
+  const H = require(path.join(ROOT, "tools-src", "health-insurance.client.js"));
+  const R = require(path.join(ROOT, "data", "rates.2026.js"));
+  console.log("보강: 피부양자 자격 판정");
+  test("소득1800만·재산4억 → 유지", () => assert.strictEqual(H.dependentCheck({ annualIncome: 18000000, propTaxBase: 400000000 }, R).eligible, true));
+  test("소득2500만 → 탈락", () => assert.strictEqual(H.dependentCheck({ annualIncome: 25000000 }, R).eligible, false));
+  test("재산9억 초과 → 탈락(소득 무관)", () => assert.strictEqual(H.dependentCheck({ annualIncome: 0, propTaxBase: 1000000000 }, R).eligible, false));
+  test("재산5.4~9억 + 소득1천만 초과 → 탈락", () => assert.strictEqual(H.dependentCheck({ annualIncome: 15000000, propTaxBase: 700000000 }, R).eligible, false));
+  test("재산7억 + 소득800만 → 유지", () => assert.strictEqual(H.dependentCheck({ annualIncome: 8000000, propTaxBase: 700000000 }, R).eligible, true));
+  test("사업자등록+사업소득 → 탈락", () => assert.strictEqual(H.dependentCheck({ hasBizReg: true, bizIncome: 1000000 }, R).eligible, false));
+  test("미등록 사업소득 400만 → 유지", () => assert.strictEqual(H.dependentCheck({ hasBizReg: false, bizIncome: 4000000 }, R).eligible, true));
+  test("형제자매 재산1.8억 초과 → 탈락", () => assert.strictEqual(H.dependentCheck({ propTaxBase: 200000000, relation: "sibling" }, R).eligible, false));
+  test("부부 동반 탈락", () => assert.strictEqual(H.dependentCheck({ spouseLost: true }, R).eligible, false));
+})();
+
 console.log("\n결과: " + pass + " 통과, " + fail + " 실패");
 process.exit(fail ? 1 : 0);

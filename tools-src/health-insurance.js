@@ -3,13 +3,14 @@ module.exports = {
   id: "health-insurance",
   title: "건강보험료 계산기 - 직장·지역가입자 건강·장기요양 보험료 | 건강흐름",
   description: "직장가입자는 보수월액으로, 지역가입자는 소득·재산 부과점수로 건강보험료와 장기요양보험료를 2026년 요율 기준 계산합니다.",
-  keywords: "건강보험료 계산기, 직장가입자 건강보험료, 지역가입자 건강보험료, 장기요양보험료 계산, 건강보험료율 2026, 지역가입자 재산 보험료",
+  keywords: "건강보험료 계산기, 직장가입자 건강보험료, 지역가입자 건강보험료, 장기요양보험료 계산, 건강보험료율 2026, 지역가입자 재산 보험료, 피부양자 자격, 피부양자 탈락, 피부양자 소득기준 2000만원",
   subtitle: "직장·지역가입자 건강·장기요양 보험료 계산",
   intro: '<p>직장가입자는 <strong>보수월액</strong>으로, 지역가입자는 <strong>소득·재산 부과점수</strong>로 건강보험료와 장기요양보험료를 계산합니다(2026년 요율). 국민연금·고용·산재까지 함께 보려면 <a href="/4insure/">4대보험 계산기</a>, 실수령액은 <a href="/salary/">연봉 실수령액 계산기</a>를 이용하세요. 지역가입자 재산보험료는 재산세 과세표준과 관련되어, <a href="/property-tax/">재산세 계산기</a>로 과표를 먼저 확인하면 좋습니다.</p>',
   inputsHtml:
     '<div class="mode-tabs" style="display:flex;gap:8px;margin-bottom:12px">' +
     '<button type="button" class="mode-btn active" data-mode="employee">직장가입자</button>' +
-    '<button type="button" class="mode-btn" data-mode="regional">지역가입자</button></div>' +
+    '<button type="button" class="mode-btn" data-mode="regional">지역가입자</button>' +
+    '<button type="button" class="mode-btn" data-mode="dependent">피부양자 자격</button></div>' +
     '<div id="empFields">' +
     '<div class="field"><label for="pay">월 보수월액 <span class="hint">(비과세 제외한 과세 보수)</span></label>' +
     '<div class="input-unit"><input type="text" id="pay" data-num data-share inputmode="numeric" placeholder="예: 3,000,000"><span class="unit">원</span></div></div></div>' +
@@ -18,7 +19,19 @@ module.exports = {
     '<div class="input-unit"><input type="text" id="annualIncome" data-num data-share inputmode="numeric" placeholder="예: 24,000,000"><span class="unit">원</span></div></div>' +
     '<div class="field"><label for="propTaxBase">재산세 과세표준 합계 <span class="hint">(주택·건물·토지 등, 재산세 고지서 기준·1억원 공제 전)</span></label>' +
     '<div class="input-unit"><input type="text" id="propTaxBase" data-num data-share inputmode="numeric" placeholder="예: 300,000,000"><span class="unit">원</span></div></div>' +
-    '<p class="hint" style="margin:-4px 0 0">재산등급표(별표4 60등급)로 과세표준−1억원을 점수로 환산합니다. 자동차 부과는 2024.2월분부터 폐지. 전월세 평가액·추가공제는 미반영.</p></div>',
+    '<p class="hint" style="margin:-4px 0 0">재산등급표(별표4 60등급)로 과세표준−1억원을 점수로 환산합니다. 자동차 부과는 2024.2월분부터 폐지. 전월세 평가액·추가공제는 미반영.</p></div>' +
+    '<div id="depFields" style="display:none">' +
+    '<div class="field"><label for="depIncome">연 합산소득 <span class="hint">(근로·연금·사업·금융 등 합계, 금융소득은 1천만 초과 시 전액 포함)</span></label>' +
+    '<div class="input-unit"><input type="text" id="depIncome" data-num data-share inputmode="numeric" placeholder="예: 18,000,000"><span class="unit">원</span></div></div>' +
+    '<div class="field"><label for="depPropTaxBase">재산세 과세표준 합계 <span class="hint">(재산세 고지서 기준)</span></label>' +
+    '<div class="input-unit"><input type="text" id="depPropTaxBase" data-num data-share inputmode="numeric" placeholder="예: 400,000,000"><span class="unit">원</span></div></div>' +
+    '<div class="field"><label for="depRelation">부양자와의 관계</label>' +
+    '<select id="depRelation" data-share><option value="lineal">직계존비속·배우자</option><option value="sibling">형제·자매</option></select></div>' +
+    '<div class="field"><label><input type="checkbox" id="depBizReg" data-share> 사업자등록이 있다</label></div>' +
+    '<div class="field"><label for="depBizIncome">사업소득 <span class="hint">(연, 미등록은 500만 이하 허용)</span></label>' +
+    '<div class="input-unit"><input type="text" id="depBizIncome" data-num data-share inputmode="numeric" placeholder="0"><span class="unit">원</span></div></div>' +
+    '<div class="field"><label><input type="checkbox" id="depSpouseLost" data-share> 배우자가 이미 피부양자 자격을 잃었다 <span class="hint">(부부 동반 탈락)</span></label></div>' +
+    '<p class="hint" style="margin:-4px 0 0">형제·자매는 만 30세 미만/65세 이상·장애인 등 요건과 재산 과세표준 1.8억 이하를 함께 충족해야 합니다.</p></div>',
   resultHtml: '<div id="hiResult"></div>',
   method:
     '<p><strong>직장가입자</strong> 건강보험료는 다음과 같이 계산합니다.</p>' +
@@ -49,7 +62,9 @@ module.exports = {
     { q: "장기요양보험료는 어떻게 계산되나요?", a: "건강보험료에 장기요양 요율을 적용해 산정하며, 근로자와 사업주가 각각 절반씩 부담합니다. 이 계산기는 보수월액 기준으로 함께 계산합니다." },
     { q: "지역가입자 건강보험료는 어떻게 계산되나요?", a: "지역가입자 탭에서 연 소득과 재산세 과세표준 합계를 넣으면 됩니다. 소득보험료는 소득월액(연소득÷12)×7.19%, 재산보험료는 과세표준에서 기본공제 1억원을 뺀 재산금액을 시행령 별표4 재산등급표(60등급)로 점수화해 점수당 211.5원을 곱해 자동 계산합니다. 자동차 부과는 2024.2월분부터 폐지됐습니다." },
     { q: "재산세 과세표준은 어디서 확인하나요?", a: "재산세 고지서나 위택스에서 확인할 수 있고, 공시가격만 안다면 재산세 계산기로 과세표준을 먼저 구할 수 있습니다. 전월세 보증금 평가액 등은 이 계산기에 반영되지 않아 실제 고지와 차이가 날 수 있습니다." },
-    { q: "계산 결과가 실제 고지와 다른 이유는?", a: "비과세 항목, 보수월액 상·하한, 정산분, 원 단위 절사 방식 차이 등으로 달라질 수 있습니다. 정확한 금액은 국민건강보험공단으로 확인하세요." }
+    { q: "계산 결과가 실제 고지와 다른 이유는?", a: "비과세 항목, 보수월액 상·하한, 정산분, 원 단위 절사 방식 차이 등으로 달라질 수 있습니다. 정확한 금액은 국민건강보험공단으로 확인하세요." },
+    { q: "피부양자 자격은 어떤 기준으로 탈락하나요?", a: "‘피부양자 자격’ 탭에서 확인할 수 있습니다. 연 합산소득 2,000만원 초과, 재산세 과세표준 9억원 초과(5.4~9억이면서 소득 1,000만원 초과), 사업자등록이 있고 사업소득 발생, 형제·자매 과세표준 1.8억 초과 중 하나라도 해당하면 자격을 잃고 지역가입자로 전환됩니다." },
+    { q: "부부 중 한 명만 소득이 있어도 둘 다 탈락하나요?", a: "부부 중 한 명이 소득기준(2,000만원)을 초과해 피부양자 자격을 잃으면, 그 배우자도 함께 피부양자에서 제외됩니다(부부 동반 탈락). ‘피부양자 자격’ 탭에서 체크하면 반영됩니다." }
   ],
   sources: [
     { name: "국민건강보험공단 — 보험료 계산", url: "https://www.nhis.or.kr" },
