@@ -1,0 +1,103 @@
+{
+  "slug": "travel-korea-tap-water",
+  "series": "travel",
+  "title": "韓国の水道水は飲める？旅行中の水分補給と注意点",
+  "url": "/ja/posts/travel-korea-tap-water.html",
+  "keyword": "韓国",
+  "hooks": [
+    "今すぐできる韓国5つのチェック",
+    "実は逆効果かも？韓国"
+  ],
+  "hookTypes": [
+    "number",
+    "myth"
+  ],
+  "hashtags": [
+    "#韓国旅行",
+    "#健康"
+  ],
+  "image": "social/x/travel-korea-tap-water/card.png",
+  "posts": {
+    "a": {
+      "body": "今すぐできる韓国5つのチェック\n\n✅ ふだんから水が変わるとおなかを壊し…\n✅ 胃腸が弱い、または過敏性腸症候群と言われたこと…\n✅ 小さな子どもや高齢の家族と一緒に旅…\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "text": "今すぐできる韓国5つのチェック\n\n✅ ふだんから水が変わるとおなかを壊し…\n✅ 胃腸が弱い、または過敏性腸症候群と言われたこと…\n✅ 小さな子どもや高齢の家族と一緒に旅…\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/travel-korea-tap-water.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-tap-water&utm_content=reply_a",
+      "hookType": "number",
+      "link": "https://healthfortune.co.kr/ja/posts/travel-korea-tap-water.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-tap-water&utm_content=reply_a",
+      "weighted": 268,
+      "charCount": 145,
+      "ok": true
+    },
+    "b": {
+      "body": "実は逆効果かも？韓国\n\n✅ ふだんから水が変わるとおなかを…\n✅ 胃腸が弱い、または過敏性腸症候群と言われた…\n✅ 小さな子どもや高齢の家族と一緒…\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "text": "実は逆効果かも？韓国\n\n✅ ふだんから水が変わるとおなかを…\n✅ 胃腸が弱い、または過敏性腸症候群と言われた…\n✅ 小さな子どもや高齢の家族と一緒…\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/travel-korea-tap-water.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-tap-water&utm_content=reply_b",
+      "hookType": "myth",
+      "link": "https://healthfortune.co.kr/ja/posts/travel-korea-tap-water.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-tap-water&utm_content=reply_b",
+      "weighted": 277,
+      "charCount": 150,
+      "ok": true
+    }
+  },
+  "variants": [
+    {
+      "variant": "a",
+      "hookType": "number",
+      "body": "今すぐできる韓国5つのチェック\n\n✅ ふだんから水が変わるとおなかを壊し…\n✅ 胃腸が弱い、または過敏性腸症候群と言われたこと…\n✅ 小さな子どもや高齢の家族と一緒に旅…\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/travel-korea-tap-water.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-tap-water&utm_content=reply_a",
+      "charCount": 145,
+      "image": "social/x/travel-korea-tap-water/card.png"
+    },
+    {
+      "variant": "b",
+      "hookType": "myth",
+      "body": "実は逆効果かも？韓国\n\n✅ ふだんから水が変わるとおなかを…\n✅ 胃腸が弱い、または過敏性腸症候群と言われた…\n✅ 小さな子どもや高齢の家族と一緒…\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/travel-korea-tap-water.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-tap-water&utm_content=reply_b",
+      "charCount": 150,
+      "image": "social/x/travel-korea-tap-water/card.png"
+    }
+  ],
+  "checklist": [
+    "ふだんから水が変わるとおなかを壊しやすい",
+    "胃腸が弱い、または過敏性腸症候群と言わ…",
+    "小さな子どもや高齢の家族と一緒に旅行する",
+    "妊娠中である",
+    "持病があり、体調を崩すと回復に時間がか…"
+  ],
+  "points": [
+    "ふだんから水が変わるとおなかを壊しやすい",
+    "胃腸が弱い、または過敏性腸症候群と言われたことがある",
+    "小さな子どもや高齢の家族と一緒に旅行する"
+  ],
+  "card": {
+    "vertical": "card.png",
+    "og": "card_og.png",
+    "alt": "セルフチェック：ふだんから水が変わるとおなかを壊しやすい、胃腸が弱い、または過敏性腸症候群と言わ…、小さな子どもや高齢の家族と一緒に旅行する、妊娠中である、持病があり、体調を崩すと回復に時間がか…。当てはまる数を確認。健康フロー。"
+  },
+  "cardResults": [
+    {
+      "file": "card.png",
+      "path": "/home/user/secondwebsite/social/x/travel-korea-tap-water/card.png",
+      "w": 1080,
+      "h": 1350,
+      "overflow": false,
+      "bytes": 435607,
+      "over1mb": false
+    },
+    {
+      "file": "card_og.png",
+      "path": "/home/user/secondwebsite/social/x/travel-korea-tap-water/card_og.png",
+      "w": 1200,
+      "h": 675,
+      "overflow": false,
+      "bytes": 251431,
+      "over1mb": false
+    }
+  ],
+  "forbidden": {
+    "a": [],
+    "b": [],
+    "hooks": []
+  },
+  "generatedAt": "2026-12-06T01:28:17.052Z"
+}

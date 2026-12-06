@@ -1,75 +1,17 @@
-# X 게시 예정 — 2026-12-05
+# X 게시 예정 — 2026-12-06
 
-_대기 186건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初回リプ)** 을 직접 달아 링크를 넣으세요._
+_대기 190건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初回リプ)** 을 직접 달아 링크를 넣으세요._
 
-## 09:00 JST · health-checkup-before-ng (B)
-
-**본문:**
-
-```
-健康診断の前日・当日にやってはいけない7つのこと？
-
-✅ 健診前の注意は検査項目で…
-✅ 夜遅い食事・飲酒・慣れない運動
-✅ 守れなかったときや迷ったときは自己判…
-
-あとで見返せるように保存推奨📌
-今日からできるものを一つ選んでみてください。
-あなたはどれから試しますか？
-
-#セルフチェック #健康
-```
-
-⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
-
-```
-詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/health-checkup-before-ng.html?utm_source=x&utm_medium=social&utm_campaign=health-checkup-before-ng&utm_content=reply_b
-```
-
-이미지: `social/x/health-checkup-before-ng/card.png` · 대체텍스트: この記事のポイント：健診前の注意は検査項目で異なり、夜遅い食事・飲酒・慣れない運動、守れなかったときや迷ったときは自己判断…。健康フロー。
-
----
-
-## 12:10 JST · gyeran-good-pairings-3foods (B)
+## 09:00 JST · gangbakjeung-symptoms-treatment (B)
 
 **본문:**
 
 ```
-実は逆効果かも？卵と相性のよい食べ合わせ
+実は逆効果かも？強迫症
 
-✅ 朝は温かくトマトと卵の炒め物
-✅ 夕食のおかずにニラたっぷりの卵焼き
-✅ 骨が気になるときはチーズをのせた茶碗蒸し
-
-あとで見返せるように保存推奨📌
-今日からできるものを一つ選んでみてください。
-あなたはどれから試しますか？
-
-#健康 #食事
-```
-
-⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
-
-```
-詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/gyeran-good-pairings-3foods.html?utm_source=x&utm_medium=social&utm_campaign=gyeran-good-pairings-3foods&utm_content=reply_b
-```
-
-이미지: `social/x/gyeran-good-pairings-3foods/card.png` · 대체텍스트: この記事のポイント：朝は温かくトマトと卵の炒め物、夕食のおかずにニラたっぷりの卵焼き、骨が気になるときはチーズをのせた茶碗蒸し。健康フロー。
-
----
-
-## 15:30 JST · choeak-breakfast-4foods (B)
-
-**본문:**
-
-```
-最悪の朝食、知っておきたい3つのポイント
-
-✅ 砂糖入りシリアルの代わりに温かい水…
-✅ パンとジャムの代わりにレシチンが豊…
-✅ ジュースの代わりに生の果物を少しと…
+✅ 強迫観念・強迫症とは？
+✅ もう一つの強迫症 — 確認強迫
+✅ 強迫症の治療と強迫症の薬
 
 あとで見返せるように保存推奨📌
 今日からできるものを一つ選んでみてください。
@@ -82,23 +24,23 @@ https://healthfortune.co.kr/ja/posts/gyeran-good-pairings-3foods.html?utm_source
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/choeak-breakfast-4foods.html?utm_source=x&utm_medium=social&utm_campaign=choeak-breakfast-4foods&utm_content=reply_b
+https://healthfortune.co.kr/ja/posts/gangbakjeung-symptoms-treatment.html?utm_source=x&utm_medium=social&utm_campaign=gangbakjeung-symptoms-treatment&utm_content=reply_b
 ```
 
-이미지: `social/x/choeak-breakfast-4foods/card.png` · 대체텍스트: この記事のポイント：砂糖入りシリアルの代わりに温かい水一杯…、パンとジャムの代わりにレシチンが豊富な…、ジュースの代わりに生の果物を少しと無糖…。健康フロー。
+이미지: `social/x/gangbakjeung-symptoms-treatment/card.png` · 대체텍스트: この記事のポイント：強迫観念・強迫症とは？、もう一つの強迫症 — 確認強迫、強迫症の治療と強迫症の薬。健康フロー。
 
 ---
 
-## 18:30 JST · heat-shock-winter-bath (B)
+## 12:10 JST · raw-oyster-norovirus-symptoms (B)
 
 **본문:**
 
 ```
-今すぐできるヒートショック6つのチェック
+実は逆効果かも？牡蠣
 
-✅ 脱衣所や浴室に暖房がなく
-✅ 42度以上の熱いお湯が…
-✅ 10分以上ゆっくりつかること…
+✅ 急な吐き気や、くり返す嘔吐がある
+✅ 水のような下痢と腹痛がある
+✅ 微熱・寒け・体のだるさをともなう
 
 あとで見返せるように保存推奨📌
 気になるサインが続くときは、無理せず医師にご相談ください。
@@ -111,23 +53,23 @@ https://healthfortune.co.kr/ja/posts/choeak-breakfast-4foods.html?utm_source=x&u
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/heat-shock-winter-bath.html?utm_source=x&utm_medium=social&utm_campaign=heat-shock-winter-bath&utm_content=reply_b
+https://healthfortune.co.kr/ja/posts/raw-oyster-norovirus-symptoms.html?utm_source=x&utm_medium=social&utm_campaign=raw-oyster-norovirus-symptoms&utm_content=reply_b
 ```
 
-이미지: `social/x/heat-shock-winter-bath/card.png` · 대체텍스트: セルフチェック：脱衣所や浴室に暖房がなく、冬は寒い、42度以上の熱いお湯が好きだ、10分以上ゆっくりつかることが多い、お酒を飲んだあとに入浴することがある、一人で入浴し、家族に声をかけない、高血圧や心臓・血管の持病がある。当てはまる数を確認。健康フロー。
+이미지: `social/x/raw-oyster-norovirus-symptoms/card.png` · 대체텍스트: セルフチェック：急な吐き気や、くり返す嘔吐がある、水のような下痢と腹痛がある、微熱・寒け・体のだるさをともなう、家族など同じものを食べた人も、食べてからおよそ12〜48時間で症状が…。当てはまる数を確認。健康フロー。
 
 ---
 
-## 21:00 JST · hyeolgwan-cleansing-3foods (B)
+## 15:30 JST · mechurial-benefits-intake (B)
 
 **본문:**
 
 ```
-実は逆効果かも？血管によい食べ物
+今すぐできるうずらの卵3つのポイント
 
-✅ ① サイリウム — 水に溶かして飲むと…
-✅ ② 紅麹米 — ご飯に少し混ぜると肝臓…
-✅ ③ 玉ねぎ — 毎日食べる食材ですが血…
+✅ 小さな卵に詰まったうずらの卵の効能
+✅ うずらの卵の効能5つ
+✅ うずらの卵の1日の推奨摂取量
 
 あとで見返せるように保存推奨📌
 今日からできるものを一つ選んでみてください。
@@ -140,10 +82,68 @@ https://healthfortune.co.kr/ja/posts/heat-shock-winter-bath.html?utm_source=x&ut
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/hyeolgwan-cleansing-3foods.html?utm_source=x&utm_medium=social&utm_campaign=hyeolgwan-cleansing-3foods&utm_content=reply_b
+https://healthfortune.co.kr/ja/posts/mechurial-benefits-intake.html?utm_source=x&utm_medium=social&utm_campaign=mechurial-benefits-intake&utm_content=reply_b
 ```
 
-이미지: `social/x/hyeolgwan-cleansing-3foods/card.png` · 대체텍스트: この記事のポイント：① サイリウム — 水に溶かして飲むと…、② 紅麹米 — ご飯に少し混ぜると肝臓…、③ 玉ねぎ — 毎日食べる食材ですが血…、食べ物と同じくらい大事だった生活習慣。健康フロー。
+이미지: `social/x/mechurial-benefits-intake/card.png` · 대체텍스트: この記事のポイント：小さな卵に詰まったうずらの卵の効能、うずらの卵の効能5つ、うずらの卵の1日の推奨摂取量。健康フロー。
+
+---
+
+## 18:30 JST · geonmangjeung-chimae-difference (B)
+
+**본문:**
+
+```
+実は逆効果かも？物忘れ
+
+✅ 規則的な運動 — 1日30分歩くだけでも血液循環と…
+✅ 頭を使う趣味 — 読書・パズル
+✅ 健康的な食習慣 — 野菜・果物・魚
+
+あとで見返せるように保存推奨📌
+気になるサインが続くときは、無理せず医師にご相談ください。
+あなたはいくつ当てはまりましたか？
+
+#健康 #健康情報
+```
+
+⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
+
+```
+詳しい原因と対処法はこちら👇
+https://healthfortune.co.kr/ja/posts/geonmangjeung-chimae-difference.html?utm_source=x&utm_medium=social&utm_campaign=geonmangjeung-chimae-difference&utm_content=reply_b
+```
+
+이미지: `social/x/geonmangjeung-chimae-difference/card.png` · 대체텍스트: セルフチェック：規則的な運動 — 1日30分歩くだけで…、頭を使う趣味 — 読書・パズル、健康的な食習慣 — 野菜・果物・魚、社会活動 — 人とよく会話し交流するこ…。当てはまる数を確認。健康フロー。
+
+---
+
+## 21:00 JST · roasted-sweet-potato-blood-sugar (B)
+
+**본문:**
+
+```
+焼き芋は血糖値が上がる？適量と食べ方
+
+✅ 蒸し芋より血糖値が上がりやすいとさ…
+✅ 間食なら1日70〜100g…
+✅ 冷ます・皮ごと
+
+あとで見返せるように保存推奨📌
+気になるサインが続くときは、無理せず医師にご相談ください。
+あなたはいくつ当てはまりましたか？
+
+#健康 #冬の健康
+```
+
+⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
+
+```
+詳しい原因と対処法はこちら👇
+https://healthfortune.co.kr/ja/posts/roasted-sweet-potato-blood-sugar.html?utm_source=x&utm_medium=social&utm_campaign=roasted-sweet-potato-blood-sugar&utm_content=reply_b
+```
+
+이미지: `social/x/roasted-sweet-potato-blood-sugar/card.png` · 대체텍스트: セルフチェック：温かいまま・単品で食べがち、ご飯に加えて食後に食べる、1回に1本（150g以上）食べる、空腹で焼き芋から食べ始める、皮をむいて中身だけ食べる、ねっとり甘い品種が多い。当てはまる数を確認。健康フロー。
 
 ---
 
