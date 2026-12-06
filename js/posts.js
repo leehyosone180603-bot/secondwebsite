@@ -31,16 +31,35 @@ const CATEGORIES = {
   disease:  { slug: "disease",  name: "질환·병",  ready: false },
   life:     { slug: "life",     name: "생활·정책", ready: true  },
   ent:      { slug: "ent",      name: "연예·인물", ready: true  },
+  fortune:  { slug: "fortune",  name: "운세·심리", ready: true  },
 };
 
 /* 상단 네비게이션에 노출할 순서 */
-const NAV_ORDER = ["food", "info", "calc", "life", "ent", "exercise", "diet", "disease"];
+const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise", "diet", "disease"];
 
 /*
  * 실제 발행 글 목록 (최신 글이 위로).
  * 새 글을 추가할 때 이 배열 맨 위에 객체를 추가하세요.
  */
 const POSTS = [
+  {
+    id: "sheep-fortune-2027",
+    title: "2027년 양띠 운세, 67·79·91·03년생 내 띠 해와 날삼재",
+    summary: "2027년 양띠 운세는 내 띠 해(본명년)와 삼재 마지막 해(날삼재)가 겹친 해입니다. 1955·67·79·91·03년생 출생연도별 주제, 일·돈·관계·건강과 상·하반기 흐름을 정리했습니다.",
+    category: "fortune",
+    date: "2026-12-07",
+    url: "/posts/sheep-fortune-2027.html",
+    image: "/img/sheep-fortune-2027-1.jpg",
+  },
+  {
+    id: "samjae-2027-zodiac-birth-year",
+    title: "2027년 삼재띠와 나이, 돼지·토끼·양띠 날삼재 언제 끝날까",
+    summary: "2027년 삼재띠는 돼지·토끼·양띠이며 세 띠 모두 마지막 해인 날삼재입니다. 출생연도별 만 나이, 들·눌·날삼재 흐름, 삼재가 끝나는 2028년 입춘 기준과 복삼재까지 정리했습니다.",
+    category: "fortune",
+    date: "2026-12-07",
+    url: "/posts/samjae-2027-zodiac-birth-year.html",
+    image: "/img/samjae-2027-zodiac-birth-year-1.jpg",
+  },
   {
     id: "minor-passport-issuance-age-under-18-fee-documents-online-reissue-2026",
     title: "미성년자 여권 발급 나이 기준, 만 18세 미만 수수료·서류와 온라인 재발급 정리",

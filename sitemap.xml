@@ -47,6 +47,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://healthfortune.co.kr/category.html?cat=fortune</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://healthfortune.co.kr/salary/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -393,6 +398,18 @@
   </url>
   <url>
     <loc>https://healthfortune.co.kr/tools/rocket-growth/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://healthfortune.co.kr/posts/sheep-fortune-2027.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://healthfortune.co.kr/posts/samjae-2027-zodiac-birth-year.html</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
