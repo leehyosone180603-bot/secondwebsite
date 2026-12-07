@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "minor-card-issuance-age-debit-7-family-credit-12-2026",
+    title: "미성년자 카드 발급 나이, 만 7세 체크카드·만 12세 가족카드·만 19세 신용카드 2026 정리",
+    summary: "2026년 5월 4일부터 바뀐 미성년자 카드 발급 나이를 정리했습니다. 만 7세 체크카드, 만 12세 후불교통 체크카드와 가족 신용카드 한도, 만 19세 신용카드 기준과 출생연도별 확인법까지.",
+    category: "calc",
+    date: "2026-12-07",
+    url: "/posts/minor-card-issuance-age-debit-7-family-credit-12-2026.html",
+    image: "/img/minor-card-issuance-age-debit-7-family-credit-12-2026-1.jpg",
+  },
+  {
     id: "rsv-symptoms-baby-vs-cold-warning-signs-2026",
     title: "RSV 증상 아기, 감기와 다른 점은? 쌕쌕거림·수유량 줄면 병원 가야 할 신호",
     summary: "2026년 12월 RSV 입원환자가 2주 새 두 배로 늘었습니다. 아기 RSV 증상과 감기 차이, 쌕쌕거림·함몰호흡 등 병원 가야 할 신호, 집 돌봄과 예방 항체 주사까지 정리했습니다.",
