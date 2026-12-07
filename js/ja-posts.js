@@ -1,6 +1,7 @@
 /* 일본어 건강 미러 글 레지스트리 (factory-publish-ja.js 가 자동 갱신) */
 (function (root) {
   var JA_POSTS = [
+    { id: "yellowtail-sashimi-parasite-red-worm-anisakis-symptoms", title: "ブリの寄生虫、赤い虫は食べても大丈夫?アニサキスの症状と安全な食べ方", summary: "ブリの刺身で見かける赤い虫はブリ糸状虫で、人にはうつらないとされます。注意すべきアニサキスの症状、受診の目安、加熱・冷凍など安全な食べ方を整理しました。", category: "food", date: "2026-12-07", url: "/ja/posts/yellowtail-sashimi-parasite-red-worm-anisakis-symptoms.html", image: "/img/yellowtail-sashimi-parasite-red-worm-anisakis-symptoms-1.jpg" },
     { id: "kdrama-ramyeon-night", title: "韓国ドラマでよく見るラーメン夜食｜カロリーと体への負担を減らす食べ方", summary: "韓国ドラマでおなじみの夜食ラーメン。1食のカロリーと塩分の目安、スープを残す・野菜を足す・時間を早めるなど、体への負担を軽くする食べ方を2026年時点の情報で整理しました。", category: "korea", date: "2026-12-07", url: "/ja/posts/kdrama-ramyeon-night.html", image: "/img/kdrama-ramyeon-night-1.jpg" },
     { id: "travel-korea-herbal-tea-souvenir", title: "韓国の漢方茶・健康茶のおみやげ選び｜種類と飲み方", summary: "韓国旅行で人気の漢方茶・健康茶のおみやげを、効能ではなく種類と飲み方で選ぶコツを整理。カフェインの有無、旅行タイプ別の選び方、指さし韓国語と緊急連絡先も紹介します。", category: "travel", date: "2026-12-07", url: "/ja/posts/travel-korea-herbal-tea-souvenir.html", image: "/img/travel-korea-herbal-tea-souvenir-1.jpg" },
     { id: "rsv-symptoms-baby-vs-cold-warning-signs-2026", title: "赤ちゃんのRSV症状、風邪との違いは?ゼーゼー・授乳量の減りは受診のサイン", summary: "2026年12月、韓国でRSVの入院患者が2週間で2倍に増加。赤ちゃんのRSV症状と風邪の違い、ゼーゼー・陥没呼吸など受診すべきサイン、家でのケアと予防抗体の注射まで整理しました。", category: "disease", date: "2026-12-07", url: "/ja/posts/rsv-symptoms-baby-vs-cold-warning-signs-2026.html", image: "/img/rsv-symptoms-baby-vs-cold-warning-signs-2026-1.jpg" },

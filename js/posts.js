@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "yellowtail-sashimi-parasite-red-worm-anisakis-symptoms",
+    title: "방어회 기생충, 붉은 벌레는 먹어도 될까? 고래회충 증상과 안전하게 먹는 법",
+    summary: "방어회 붉은 벌레는 방어사상충, 진짜 주의할 건 고래회충입니다. 감염 증상과 병원 갈 시점, 60℃ 가열·영하 20℃ 냉동 등 안전하게 먹는 법을 정리했습니다.",
+    category: "food",
+    date: "2026-12-07",
+    url: "/posts/yellowtail-sashimi-parasite-red-worm-anisakis-symptoms.html",
+    image: "/img/yellowtail-sashimi-parasite-red-worm-anisakis-symptoms-1.jpg",
+  },
+  {
     id: "minor-card-issuance-age-debit-7-family-credit-12-2026",
     title: "미성년자 카드 발급 나이, 만 7세 체크카드·만 12세 가족카드·만 19세 신용카드 2026 정리",
     summary: "2026년 5월 4일부터 바뀐 미성년자 카드 발급 나이를 정리했습니다. 만 7세 체크카드, 만 12세 후불교통 체크카드와 가족 신용카드 한도, 만 19세 신용카드 기준과 출생연도별 확인법까지.",
