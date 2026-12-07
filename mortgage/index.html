@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>주택담보대출 계산기 - 주담대 월 상환액·LTV 한도·이자 (2026) | 건강흐름</title>
+  <meta name="description" content="집값·지역·생애최초로 주담대 LTV 한도(6·27 대책 6억원 cap 참고)를 산출하고, 대출금액·금리·기간·상환방식으로 월 상환액과 총 이자를 계산합니다. 원리금균등·원금균등 비교, 금리 인상 시나리오, 상환 스케줄 CSV.">
+  <meta name="keywords" content="주택담보대출 계산기, 주담대 계산기, 주담대 이자 계산기, LTV 계산, 주담대 한도, 월 상환액, 원리금균등">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="주택담보대출(주담대) 계산기">
+  <meta property="og:description" content="집값·지역·생애최초로 주담대 LTV 한도를 산출하고, 금리·기간·상환방식으로 월 상환액과 총 이자를 계산합니다.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://healthfortune.co.kr/mortgage/">
+  <meta property="og:site_name" content="건강흐름">
+  <link rel="canonical" href="https://healthfortune.co.kr/mortgage/">
+  <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "주택담보대출 계산기",
+    "url": "https://healthfortune.co.kr/mortgage/",
+    "description": "집값·지역·생애최초로 주담대 LTV 한도를 산출하고, 금리·기간·상환방식으로 월 상환액과 총 이자를 계산합니다.",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Any",
+    "inLanguage": "ko",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+  }</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"주담대 LTV 한도는 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"지역·주택 보유 여부에 따라 다릅니다. 비규제지역은 통상 LTV 70%, 수도권·규제지역은 일반 50%·생애최초 70%가 적용되며, 6·27 대책으로 수도권·규제지역 주택구입 주담대는 최대 6억원으로 제한됩니다. 규제지역 지정과 세부 조건은 은행·금융위 최신 안내로 확인하세요."}},{"@type":"Question","name":"스트레스 DSR이 한도에 어떻게 영향을 주나요?","acceptedAnswer":{"@type":"Answer","text":"2025년 7월 스트레스 DSR 3단계가 시행되어 수도권 대출에 1.5%p의 가산(스트레스) 금리가 더해져 DSR 한도가 줄었습니다. 소득 대비 한도는 DSR 계산기로 함께 확인하세요."}},{"@type":"Question","name":"어떤 상환 방식이 유리한가요?","acceptedAnswer":{"@type":"Answer","text":"총 이자만 보면 원금균등이 가장 적습니다. 다만 초기 상환액이 커서, 매월 같은 금액이 편하면 원리금균등을 택합니다."}},{"@type":"Question","name":"중도상환수수료는 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"2025년 1월 개편으로 신규 주담대 중도상환수수료가 낮아졌고, 보통 3년이 지나면 면제됩니다. 중도상환수수료 계산기로 예상 금액을 확인할 수 있습니다."}}]}</script>
+
+  <!-- Google AdSense 게시자 ID: ca-pub-7143828779500885 -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7143828779500885"
+     crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="/style.css?v=14">
+  <link rel="stylesheet" href="/tool-kit.css?v=1">
+</head>
+<body data-tool="mortgage">
+  <nav class="back-nav"><a href="/tools.html">← <span data-i18n="tools">생활 도구</span></a></nav>
+
+  <header class="site-header">
+    <h1>🏠 주택담보대출 계산기</h1>
+    <p class="subtitle">주담대 LTV 한도와 월 상환액·총 이자</p>
+    <div class="lang-switch" id="tk-langswitch" aria-label="언어 선택"></div>
+  </header>
+
+  <div class="container">
+    <nav class="breadcrumb" id="tk-breadcrumb" aria-label="위치"></nav>
+  </div>
+
+  <div class="ad-container" aria-label="광고">
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7143828779500885" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  </div>
+
+  <main class="container">
+    <div class="tool-layout">
+      <div class="tool-main">
+        <section class="card controls">
+          <div class="field"><label for="price">집값(매매가)</label><div class="input-unit"><input type="text" id="price" data-num data-share inputmode="numeric" placeholder="예: 600,000,000"><span class="unit">원</span></div></div>
+          <div class="field"><label for="area">지역</label><select id="area" data-share><option value="non">비규제지역</option><option value="regulated">수도권·규제지역</option></select></div>
+          <div class="field"><label for="firstHome">주택 보유</label><select id="firstHome" data-share><option value="general">일반(기존 보유·교체 등)</option><option value="first">생애최초</option></select></div>
+          <div class="field"><label for="ltv">적용 LTV <span class="hint">(자동, 수정 가능)</span></label><div class="input-unit"><input type="text" id="ltv" data-share inputmode="decimal" placeholder="예: 70"><span class="unit">%</span></div><p class="hint" id="ltvNote" style="margin:4px 0 0"></p></div>
+          <div class="field"><label for="amount">대출희망액 <span class="hint">(비우면 최대한도로 계산)</span></label><div class="input-unit"><input type="text" id="amount" data-num data-share inputmode="numeric" placeholder="예: 400,000,000"><span class="unit">원</span></div></div>
+          <div class="field"><label for="rate">연 이자율</label><div class="input-unit"><input type="text" id="rate" data-share inputmode="decimal" placeholder="예: 4.3"><span class="unit">%</span></div></div>
+          <div class="field"><label for="months">기간 <span class="hint">(개월, 예: 360=30년)</span></label><div class="input-unit"><input type="text" id="months" data-share inputmode="numeric" placeholder="예: 360"><span class="unit">개월</span></div></div>
+          <div class="field"><label for="grace">거치기간 <span class="hint">(이자만, 없으면 0)</span></label><div class="input-unit"><input type="text" id="grace" data-share inputmode="numeric" value="0" placeholder="0"><span class="unit">개월</span></div></div>
+          <div class="field"><label for="type">상환 방식</label><select id="type" data-share><option value="equalPayment">원리금균등</option><option value="equalPrincipal">원금균등</option><option value="bullet">만기일시</option></select></div>
+          <p class="error" id="errorMsg" role="alert"></p>
+          <button id="calcBtn" class="btn-primary" type="button" data-i18n="calc">계산하기</button>
+        </section>
+
+        <section class="card results" id="tk-result-card" hidden>
+          <div id="tk-result"><div id="mortgageResult"></div></div>
+          <div class="result-actions">
+            <button class="btn-sm" data-tk="copy" data-copy-target="#tk-result"><span data-i18n="copy">결과 복사</span></button>
+            <button class="btn-sm" data-tk="share"><span data-i18n="shareLink">공유 링크</span></button>
+            <button class="btn-sm" data-tk="reset"><span data-i18n="reset">초기화</span></button>
+          </div>
+          <p class="footer-notice" style="margin:10px 0 0">참고용 추정치이며 실제 한도·금액은 은행 심사와 소득·DSR·규제지역 지정에 따라 달라집니다.</p>
+        </section>
+
+        <div class="share-bar" id="tk-sharebar"></div>
+        <div class="rating" id="tk-rating"></div>
+
+    <section class="card info">
+      <h2>주담대 한도는 이렇게 정해져요</h2>
+      <p>주택담보대출 한도는 ① 집값 × LTV, ② DSR(소득 대비 상환 비율), ③ 규제지역 6억원 한도 중 가장 낮은 금액으로 정해집니다.</p>
+      <table class="calc-table"><thead><tr><th>구분</th><th>LTV(참고)</th><th>비고</th></tr></thead><tbody>
+        <tr><td>비규제지역</td><td>통상 70%</td><td>상품·은행별 상이</td></tr>
+        <tr><td>수도권·규제지역 · 일반</td><td>50%</td><td>최대 6억원</td></tr>
+        <tr><td>수도권·규제지역 · 생애최초</td><td>70%</td><td>최대 6억원, 전입의무</td></tr>
+      </tbody></table>
+      <p class="hint">2025년 6·27 가계부채 대책 기준이며, 규제지역 지정은 수시로 바뀝니다. 실제 적용은 은행·금융위 안내로 확인하세요.</p>
+    </section>
+    <section class="card info">
+      <h2>더 알아보기</h2>
+      <div class="learn-cards">
+        <div class="learn-card"><h4>LTV와 DSR은 다릅니다</h4><p>LTV는 집값 대비 한도, DSR은 소득 대비 연간 원리금 비율입니다. 둘 다 통과해야 하며 보통 더 빡빡한 쪽이 실제 한도를 정합니다. <a href="/dsr/">DSR 계산기</a>로 함께 보세요.</p></div>
+        <div class="learn-card"><h4>스트레스 DSR</h4><p>2025년 7월 3단계 시행으로 수도권 대출에 1.5%p 가산금리가 더해져 한도가 줄었습니다. 변동금리일수록 영향이 큽니다.</p></div>
+        <div class="learn-card"><h4>중도상환수수료</h4><p>여유자금으로 원금을 미리 갚으면 총 이자를 줄일 수 있지만 수수료가 붙을 수 있습니다. <a href="/prepayment-fee/">중도상환수수료 계산기</a>로 확인하세요.</p></div>
+      </div>
+    </section>
+    <section class="card info">
+      <h2 data-i18n="faq">자주 묻는 질문</h2>
+      <h3>Q. 주담대 LTV 한도는 얼마인가요?</h3>
+      <p>지역·보유 여부에 따라 다릅니다. 비규제지역은 통상 70%, 수도권·규제지역은 일반 50%·생애최초 70%이며, 6·27 대책으로 수도권·규제지역 주택구입 주담대는 최대 6억원으로 제한됩니다.</p>
+      <h3>Q. 스트레스 DSR이 한도에 어떻게 영향을 주나요?</h3>
+      <p>2025년 7월 3단계가 시행되어 수도권 대출에 1.5%p의 가산금리가 더해져 DSR 한도가 줄었습니다. 소득 대비 한도는 DSR 계산기로 확인하세요.</p>
+      <h3>Q. 어떤 상환 방식이 유리한가요?</h3>
+      <p>총 이자만 보면 원금균등이 가장 적습니다. 다만 초기 상환액이 커서, 매월 같은 금액이 편하면 원리금균등을 택합니다.</p>
+      <h3>Q. 중도상환수수료는 어떻게 되나요?</h3>
+      <p>2025년 1월 개편으로 신규 주담대 수수료가 낮아졌고 보통 3년이 지나면 면제됩니다. 중도상환수수료 계산기로 예상 금액을 확인하세요.</p>
+    </section>
+    <section class="card info">
+      <h2 data-i18n="sources">자료 출처</h2>
+      <ul class="sources-list"><li><a href="https://www.fsc.go.kr" target="_blank" rel="noopener">금융위원회 — 가계부채 관리방안 ↗</a></li><li><a href="https://portal.kfb.or.kr" target="_blank" rel="noopener">은행연합회 소비자포털 — 대출금리 ↗</a></li><li><a href="https://nhuf.molit.go.kr" target="_blank" rel="noopener">주택도시기금 ↗</a></li></ul>
+    </section>
+        <section class="card info">
+          <h2 data-i18n="related">관련 도구</h2>
+          <div id="tk-related"></div>
+        </section>
+      </div>
+
+      <aside class="tool-side">
+        <div class="widget"><h3>🔥 <span data-i18n="popular">인기 페이지</span></h3><ul id="tk-popular"></ul></div>
+        <div class="widget"><h3>🆕 <span data-i18n="newTools">신규 출시</span></h3><ul id="tk-new"></ul></div>
+        <div class="widget"><h3>🕘 <span data-i18n="recent">최근 본 페이지</span></h3><ul id="tk-recent"></ul></div>
+        <div class="widget deal"><h3>🏷️ <span data-i18n="deal">할인 정보</span></h3><ul id="tk-deal"><li class="empty" data-i18n="none">아직 없습니다.</li></ul><p class="aff-note" data-i18n="dealNote">※ 일부 링크는 제휴(광고) 링크일 수 있습니다.</p></div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><span class="footer-logo">🏠</span><span class="footer-brandname">건강흐름</span></div>
+    <nav class="footer-links"><a href="/">홈</a> · <a href="/tools.html">생활 도구</a> · <a href="/about.html">운영자 소개</a> · <a href="/contact.html">문의하기</a> · <a href="/privacy.html">개인정보처리방침</a> · <a href="/terms.html">이용약관</a> · <a href="mailto:leelin12@naver.com">이메일</a></nav>
+    <div class="footer-biz">상호명 굿윌스토어 · 사업자등록번호 631-03-03874 · 대표 이효선 · 주소 부산 사하구 오작로 34<br>연락처 010-2934-1351 · 제휴문의 <a href="mailto:leelin12@naver.com">leelin12@naver.com</a></div>
+    <p class="footer-notice">건강흐름의 모든 콘텐츠는 저작권법의 보호를 받으며, 무단 전재·복사·배포를 금합니다.</p>
+    <p class="footer-copy">© <span id="year"></span> 건강흐름 (healthfortune.co.kr)</p>
+  </footer>
+
+  <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+  <script src="/js/i18n.js"></script>
+  <script src="/js/tools.js"></script>
+  <script src="/data/rates.2026.js"></script>
+  <script src="/data/rates.2027.js"></script>
+  <script src="/data/rates.js"></script>
+  <script src="/js/tool-kit.js"></script>
+  <script src="/js/lib/loan.js"></script>
+  <script src="/mortgage/mortgage.js?v=1"></script>
+</body>
+</html>

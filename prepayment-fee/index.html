@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>중도상환수수료 계산기 - 주담대 조기상환 수수료·면제 (2026) | 건강흐름</title>
+  <meta name="description" content="중도상환금액·수수료율·경과기간으로 대출 조기상환 수수료를 계산합니다. 잔존기간 비례(슬라이딩) 방식, 2025년 개편 수수료율 반영, 3년 경과 면제 여부 확인.">
+  <meta name="keywords" content="중도상환수수료 계산기, 중도상환수수료, 조기상환 수수료, 주담대 중도상환, 중도상환 면제, 대출 중도상환">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="중도상환수수료 계산기">
+  <meta property="og:description" content="중도상환금액·수수료율·경과기간으로 조기상환 수수료를 계산합니다. 잔존기간 비례 방식, 3년 경과 면제 확인.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://healthfortune.co.kr/prepayment-fee/">
+  <meta property="og:site_name" content="건강흐름">
+  <link rel="canonical" href="https://healthfortune.co.kr/prepayment-fee/">
+  <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "중도상환수수료 계산기",
+    "url": "https://healthfortune.co.kr/prepayment-fee/",
+    "description": "중도상환금액·수수료율·경과기간으로 대출 조기상환 수수료를 계산합니다.",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Any",
+    "inLanguage": "ko",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+  }</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"중도상환수수료는 어떻게 계산하나요?","acceptedAnswer":{"@type":"Answer","text":"대부분 '중도상환금액 × 수수료율 × (잔존기간 ÷ 면제기간)'의 슬라이딩 방식입니다. 면제기간은 보통 3년이며, 시간이 지날수록 수수료가 줄고 면제기간이 지나면 0원이 됩니다."}},{"@type":"Question","name":"언제 중도상환수수료가 면제되나요?","acceptedAnswer":{"@type":"Answer","text":"대출 실행일로부터 보통 3년이 지나면 면제됩니다. 다만 상품·은행별로 기간과 방식이 다를 수 있으니 약정서를 확인하세요."}},{"@type":"Question","name":"2025년에 수수료율이 낮아졌나요?","acceptedAnswer":{"@type":"Answer","text":"네. 2025년 1월 13일 개편으로 신규 대출의 중도상환수수료가 실비용 기준으로 낮아졌습니다. 5대 은행 주담대 평균은 약 0.6%대 수준으로 내려갔습니다. 기존 계약에는 소급 적용되지 않습니다."}}]}</script>
+
+  <!-- Google AdSense 게시자 ID: ca-pub-7143828779500885 -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7143828779500885"
+     crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="/style.css?v=14">
+  <link rel="stylesheet" href="/tool-kit.css?v=1">
+</head>
+<body data-tool="prepayment-fee">
+  <nav class="back-nav"><a href="/tools.html">← <span data-i18n="tools">생활 도구</span></a></nav>
+
+  <header class="site-header">
+    <h1>💸 중도상환수수료 계산기</h1>
+    <p class="subtitle">대출 조기상환 수수료·면제 여부 확인</p>
+    <div class="lang-switch" id="tk-langswitch" aria-label="언어 선택"></div>
+  </header>
+
+  <div class="container">
+    <nav class="breadcrumb" id="tk-breadcrumb" aria-label="위치"></nav>
+  </div>
+
+  <div class="ad-container" aria-label="광고">
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7143828779500885" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  </div>
+
+  <main class="container">
+    <div class="tool-layout">
+      <div class="tool-main">
+        <section class="card controls">
+          <div class="field"><label for="amount">중도상환금액</label><div class="input-unit"><input type="text" id="amount" data-num data-share inputmode="numeric" placeholder="예: 50,000,000"><span class="unit">원</span></div></div>
+          <div class="field"><label for="rate">수수료율 <span class="hint">(약정서 기준, 신규 주담대 약 0.6%)</span></label><div class="input-unit"><input type="text" id="rate" data-share inputmode="decimal" value="1.2" placeholder="예: 1.2"><span class="unit">%</span></div></div>
+          <div class="field"><label for="elapsed">대출 경과기간</label><div class="input-unit"><input type="text" id="elapsed" data-share inputmode="numeric" placeholder="예: 18"><span class="unit">개월</span></div></div>
+          <div class="field"><label for="waiver">수수료 면제기간 <span class="hint">(보통 36개월=3년)</span></label><div class="input-unit"><input type="text" id="waiver" data-share inputmode="numeric" value="36" placeholder="36"><span class="unit">개월</span></div></div>
+          <p class="error" id="errorMsg" role="alert"></p>
+          <button id="calcBtn" class="btn-primary" type="button" data-i18n="calc">계산하기</button>
+        </section>
+
+        <section class="card results" id="tk-result-card" hidden>
+          <div id="tk-result"><div id="prepayResult"></div></div>
+          <div class="result-actions">
+            <button class="btn-sm" data-tk="copy" data-copy-target="#tk-result"><span data-i18n="copy">결과 복사</span></button>
+            <button class="btn-sm" data-tk="share"><span data-i18n="shareLink">공유 링크</span></button>
+            <button class="btn-sm" data-tk="reset"><span data-i18n="reset">초기화</span></button>
+          </div>
+          <p class="footer-notice" style="margin:10px 0 0">참고용 추정치입니다. 실제 수수료율·면제기간·계산식은 대출 약정서와 은행 안내로 확인하세요.</p>
+        </section>
+
+        <div class="share-bar" id="tk-sharebar"></div>
+        <div class="rating" id="tk-rating"></div>
+
+    <section class="card info">
+      <h2>중도상환수수료 계산법</h2>
+      <p>대부분 은행은 아래 <strong>슬라이딩(잔존기간 비례)</strong> 방식을 씁니다. 시간이 지날수록 수수료가 줄고, 면제기간이 지나면 0원이 됩니다.</p>
+      <p style="background:#f3f6fb;padding:10px 12px;border-radius:8px"><strong>수수료 = 중도상환금액 × 수수료율 × (잔존기간 ÷ 면제기간)</strong></p>
+      <ul>
+        <li>잔존기간 = 면제기간 − 경과기간 (0보다 작으면 면제)</li>
+        <li>면제기간은 보통 3년(36개월)이며 상품별로 다릅니다</li>
+        <li>일부 상품은 기간과 무관한 정액·정률도 있어 약정서 확인이 필요합니다</li>
+      </ul>
+    </section>
+    <section class="card info">
+      <h2>더 알아보기</h2>
+      <div class="learn-cards">
+        <div class="learn-card"><h4>2025년 수수료 인하</h4><p>2025년 1월 13일 개편으로 신규 대출의 중도상환수수료가 실비용 기준으로 낮아졌습니다(5대 은행 주담대 평균 약 0.6%대). 기존 계약엔 소급되지 않습니다.</p></div>
+        <div class="learn-card"><h4>갚는 게 이득일까?</h4><p>남은 기간 아낄 이자와 수수료를 비교하세요. 면제기간이 가까웠다면 조금 기다렸다 갚는 것이 유리할 수 있습니다. <a href="/mortgage/">주택담보대출 계산기</a>로 이자를 확인하세요.</p></div>
+        <div class="learn-card"><h4>대환(갈아타기)</h4><p>더 낮은 금리로 갈아탈 때도 중도상환수수료가 듭니다. 금리 차이로 아낄 이자가 수수료보다 큰지 따져보세요.</p></div>
+      </div>
+    </section>
+    <section class="card info">
+      <h2 data-i18n="faq">자주 묻는 질문</h2>
+      <h3>Q. 중도상환수수료는 어떻게 계산하나요?</h3>
+      <p>대부분 '중도상환금액 × 수수료율 × (잔존기간 ÷ 면제기간)'의 슬라이딩 방식입니다. 면제기간(보통 3년)이 지나면 0원입니다.</p>
+      <h3>Q. 언제 면제되나요?</h3>
+      <p>대출 실행일로부터 보통 3년이 지나면 면제됩니다. 상품·은행별로 다를 수 있으니 약정서를 확인하세요.</p>
+      <h3>Q. 2025년에 수수료율이 낮아졌나요?</h3>
+      <p>네. 2025년 1월 개편으로 신규 대출 수수료가 낮아졌습니다(5대 은행 주담대 평균 약 0.6%대). 기존 계약엔 소급 적용되지 않습니다.</p>
+    </section>
+    <section class="card info">
+      <h2 data-i18n="sources">자료 출처</h2>
+      <ul class="sources-list"><li><a href="https://www.fsc.go.kr" target="_blank" rel="noopener">금융위원회 — 중도상환수수료 개편 보도자료 ↗</a></li><li><a href="https://portal.kfb.or.kr" target="_blank" rel="noopener">은행연합회 소비자포털 ↗</a></li><li><a href="https://fine.fss.or.kr" target="_blank" rel="noopener">금융감독원 파인 ↗</a></li></ul>
+    </section>
+        <section class="card info">
+          <h2 data-i18n="related">관련 도구</h2>
+          <div id="tk-related"></div>
+        </section>
+      </div>
+
+      <aside class="tool-side">
+        <div class="widget"><h3>🔥 <span data-i18n="popular">인기 페이지</span></h3><ul id="tk-popular"></ul></div>
+        <div class="widget"><h3>🆕 <span data-i18n="newTools">신규 출시</span></h3><ul id="tk-new"></ul></div>
+        <div class="widget"><h3>🕘 <span data-i18n="recent">최근 본 페이지</span></h3><ul id="tk-recent"></ul></div>
+        <div class="widget deal"><h3>🏷️ <span data-i18n="deal">할인 정보</span></h3><ul id="tk-deal"><li class="empty" data-i18n="none">아직 없습니다.</li></ul><p class="aff-note" data-i18n="dealNote">※ 일부 링크는 제휴(광고) 링크일 수 있습니다.</p></div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><span class="footer-logo">💸</span><span class="footer-brandname">건강흐름</span></div>
+    <nav class="footer-links"><a href="/">홈</a> · <a href="/tools.html">생활 도구</a> · <a href="/about.html">운영자 소개</a> · <a href="/contact.html">문의하기</a> · <a href="/privacy.html">개인정보처리방침</a> · <a href="/terms.html">이용약관</a> · <a href="mailto:leelin12@naver.com">이메일</a></nav>
+    <div class="footer-biz">상호명 굿윌스토어 · 사업자등록번호 631-03-03874 · 대표 이효선 · 주소 부산 사하구 오작로 34<br>연락처 010-2934-1351 · 제휴문의 <a href="mailto:leelin12@naver.com">leelin12@naver.com</a></div>
+    <p class="footer-notice">건강흐름의 모든 콘텐츠는 저작권법의 보호를 받으며, 무단 전재·복사·배포를 금합니다.</p>
+    <p class="footer-copy">© <span id="year"></span> 건강흐름 (healthfortune.co.kr)</p>
+  </footer>
+
+  <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+  <script src="/js/i18n.js"></script>
+  <script src="/js/tools.js"></script>
+  <script src="/data/rates.2026.js"></script>
+  <script src="/data/rates.2027.js"></script>
+  <script src="/data/rates.js"></script>
+  <script src="/js/tool-kit.js"></script>
+  <script src="/prepayment-fee/prepayment.js?v=1"></script>
+</body>
+</html>
