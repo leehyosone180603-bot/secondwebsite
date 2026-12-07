@@ -1,0 +1,103 @@
+{
+  "slug": "travel-korea-herbal-tea-souvenir",
+  "series": "travel",
+  "title": "韓国の漢方茶・健康茶のおみやげ選び｜種類と飲み方",
+  "url": "/ja/posts/travel-korea-herbal-tea-souvenir.html",
+  "keyword": "韓国",
+  "hooks": [
+    "今すぐできる韓国5つのチェック",
+    "実は逆効果かも？韓国"
+  ],
+  "hookTypes": [
+    "number",
+    "myth"
+  ],
+  "hashtags": [
+    "#韓国旅行",
+    "#健康"
+  ],
+  "image": "social/x/travel-korea-herbal-tea-souvenir/card.png",
+  "posts": {
+    "a": {
+      "body": "今すぐできる韓国5つのチェック\n\n✅ 甘い香りや果実系が好き → ゆず茶\n✅ 食後にすっきりしたい → とうもろこし…\n✅ 温かい飲み物でほっとしたい → しょうが茶\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "text": "今すぐできる韓国5つのチェック\n\n✅ 甘い香りや果実系が好き → ゆず茶\n✅ 食後にすっきりしたい → とうもろこし…\n✅ 温かい飲み物でほっとしたい → しょうが茶\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/travel-korea-herbal-tea-souvenir.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-herbal-tea-souvenir&utm_content=reply_a",
+      "hookType": "number",
+      "link": "https://healthfortune.co.kr/ja/posts/travel-korea-herbal-tea-souvenir.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-herbal-tea-souvenir&utm_content=reply_a",
+      "weighted": 257,
+      "charCount": 143,
+      "ok": true
+    },
+    "b": {
+      "body": "実は逆効果かも？韓国\n\n✅ 甘い香りや果実系が好き → ゆず茶\n✅ 食後にすっきりしたい → とうもろこし…\n✅ 温かい飲み物でほっとしたい → しょうが茶\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "text": "実は逆効果かも？韓国\n\n✅ 甘い香りや果実系が好き → ゆず茶\n✅ 食後にすっきりしたい → とうもろこし…\n✅ 温かい飲み物でほっとしたい → しょうが茶\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/travel-korea-herbal-tea-souvenir.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-herbal-tea-souvenir&utm_content=reply_b",
+      "hookType": "myth",
+      "link": "https://healthfortune.co.kr/ja/posts/travel-korea-herbal-tea-souvenir.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-herbal-tea-souvenir&utm_content=reply_b",
+      "weighted": 278,
+      "charCount": 154,
+      "ok": true
+    }
+  },
+  "variants": [
+    {
+      "variant": "a",
+      "hookType": "number",
+      "body": "今すぐできる韓国5つのチェック\n\n✅ 甘い香りや果実系が好き → ゆず茶\n✅ 食後にすっきりしたい → とうもろこし…\n✅ 温かい飲み物でほっとしたい → しょうが茶\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/travel-korea-herbal-tea-souvenir.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-herbal-tea-souvenir&utm_content=reply_a",
+      "charCount": 143,
+      "image": "social/x/travel-korea-herbal-tea-souvenir/card.png"
+    },
+    {
+      "variant": "b",
+      "hookType": "myth",
+      "body": "実は逆効果かも？韓国\n\n✅ 甘い香りや果実系が好き → ゆず茶\n✅ 食後にすっきりしたい → とうもろこし…\n✅ 温かい飲み物でほっとしたい → しょうが茶\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国旅行 #健康",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/travel-korea-herbal-tea-souvenir.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-herbal-tea-souvenir&utm_content=reply_b",
+      "charCount": 154,
+      "image": "social/x/travel-korea-herbal-tea-souvenir/card.png"
+    }
+  ],
+  "checklist": [
+    "甘い香りや果実系が好き → ゆず茶",
+    "食後にすっきりしたい → とうもろこし…",
+    "温かい飲み物でほっとしたい → しょう…",
+    "就寝前にも飲みたい → カフェインの少…",
+    "緑茶の渋みが好き → 緑茶系"
+  ],
+  "points": [
+    "甘い香りや果実系が好き → ゆず茶・かりん茶などの果実系",
+    "食後にすっきりしたい → とうもろこしひげ茶",
+    "温かい飲み物でほっとしたい → しょうが茶・なつめ茶など"
+  ],
+  "card": {
+    "vertical": "card.png",
+    "og": "card_og.png",
+    "alt": "セルフチェック：甘い香りや果実系が好き → ゆず茶、食後にすっきりしたい → とうもろこし…、温かい飲み物でほっとしたい → しょう…、就寝前にも飲みたい → カフェインの少…、緑茶の渋みが好き → 緑茶系。当てはまる数を確認。健康フロー。"
+  },
+  "cardResults": [
+    {
+      "file": "card.png",
+      "path": "/home/user/secondwebsite/social/x/travel-korea-herbal-tea-souvenir/card.png",
+      "w": 1080,
+      "h": 1350,
+      "overflow": false,
+      "bytes": 427944,
+      "over1mb": false
+    },
+    {
+      "file": "card_og.png",
+      "path": "/home/user/secondwebsite/social/x/travel-korea-herbal-tea-souvenir/card_og.png",
+      "w": 1200,
+      "h": 675,
+      "overflow": false,
+      "bytes": 248450,
+      "over1mb": false
+    }
+  ],
+  "forbidden": {
+    "a": [],
+    "b": [],
+    "hooks": []
+  },
+  "generatedAt": "2026-12-07T01:30:01.197Z"
+}
