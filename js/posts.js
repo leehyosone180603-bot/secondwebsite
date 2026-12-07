@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "insurance-age-calculation-sangryeongil-birthday-plus-6-months",
+    title: "보험나이 계산법, 상령일은 생일 + 6개월? 만 나이와 다른 이유와 가입 전 체크리스트",
+    summary: "보험나이는 계약일 기준 만 나이에서 직전 생일 후 6개월이 지나면 한 살을 더합니다. 상령일 계산법과 출생일별 예시, 보험료 차이, 자동차보험 만 나이 예외까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-07",
+    url: "/posts/insurance-age-calculation-sangryeongil-birthday-plus-6-months.html",
+    image: "/img/insurance-age-calculation-sangryeongil-birthday-plus-6-months-1.jpg",
+  },
+  {
     id: "yellowtail-sashimi-parasite-red-worm-anisakis-symptoms",
     title: "방어회 기생충, 붉은 벌레는 먹어도 될까? 고래회충 증상과 안전하게 먹는 법",
     summary: "방어회 붉은 벌레는 방어사상충, 진짜 주의할 건 고래회충입니다. 감염 증상과 병원 갈 시점, 60℃ 가열·영하 20℃ 냉동 등 안전하게 먹는 법을 정리했습니다.",
