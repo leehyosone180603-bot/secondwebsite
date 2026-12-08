@@ -1,0 +1,103 @@
+{
+  "slug": "kdrama-soju",
+  "series": "korea",
+  "title": "韓国ドラマでおなじみのソジュ(焼酎)｜度数・適量と悪酔いを防ぐコツ",
+  "url": "/ja/posts/kdrama-soju.html",
+  "keyword": "ソジュ",
+  "hooks": [
+    "今すぐできるソジュ5つのチェック",
+    "実は逆効果かも？ソジュ"
+  ],
+  "hookTypes": [
+    "number",
+    "myth"
+  ],
+  "hashtags": [
+    "#韓国",
+    "#健康習慣"
+  ],
+  "image": "social/x/kdrama-soju/card.png",
+  "posts": {
+    "a": {
+      "body": "今すぐできるソジュ5つのチェック\n\n✅ 空腹のまま、最初の1杯をいっきに飲む\n✅ 乾杯のたびにグラスを空けて、ペースが速い\n✅ 水をほとんど飲まず、ソジュだけを続ける\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "text": "今すぐできるソジュ5つのチェック\n\n✅ 空腹のまま、最初の1杯をいっきに飲む\n✅ 乾杯のたびにグラスを空けて、ペースが速い\n✅ 水をほとんど飲まず、ソジュだけを続ける\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/kdrama-soju.html?utm_source=x&utm_medium=social&utm_campaign=kdrama-soju&utm_content=reply_a",
+      "hookType": "number",
+      "link": "https://healthfortune.co.kr/ja/posts/kdrama-soju.html?utm_source=x&utm_medium=social&utm_campaign=kdrama-soju&utm_content=reply_a",
+      "weighted": 266,
+      "charCount": 143,
+      "ok": true
+    },
+    "b": {
+      "body": "実は逆効果かも？ソジュ\n\n✅ 空腹のまま、最初の1杯をいっき…\n✅ 乾杯のたびにグラスを空けて\n✅ 水をほとんど飲まず\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "text": "実は逆効果かも？ソジュ\n\n✅ 空腹のまま、最初の1杯をいっき…\n✅ 乾杯のたびにグラスを空けて\n✅ 水をほとんど飲まず\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/kdrama-soju.html?utm_source=x&utm_medium=social&utm_campaign=kdrama-soju&utm_content=reply_b",
+      "hookType": "myth",
+      "link": "https://healthfortune.co.kr/ja/posts/kdrama-soju.html?utm_source=x&utm_medium=social&utm_campaign=kdrama-soju&utm_content=reply_b",
+      "weighted": 248,
+      "charCount": 135,
+      "ok": true
+    }
+  },
+  "variants": [
+    {
+      "variant": "a",
+      "hookType": "number",
+      "body": "今すぐできるソジュ5つのチェック\n\n✅ 空腹のまま、最初の1杯をいっきに飲む\n✅ 乾杯のたびにグラスを空けて、ペースが速い\n✅ 水をほとんど飲まず、ソジュだけを続ける\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/kdrama-soju.html?utm_source=x&utm_medium=social&utm_campaign=kdrama-soju&utm_content=reply_a",
+      "charCount": 143,
+      "image": "social/x/kdrama-soju/card.png"
+    },
+    {
+      "variant": "b",
+      "hookType": "myth",
+      "body": "実は逆効果かも？ソジュ\n\n✅ 空腹のまま、最初の1杯をいっき…\n✅ 乾杯のたびにグラスを空けて\n✅ 水をほとんど飲まず\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/kdrama-soju.html?utm_source=x&utm_medium=social&utm_campaign=kdrama-soju&utm_content=reply_b",
+      "charCount": 135,
+      "image": "social/x/kdrama-soju/card.png"
+    }
+  ],
+  "checklist": [
+    "空腹のまま、最初の1杯をいっきに飲む",
+    "乾杯のたびにグラスを空けて、ペースが速い",
+    "水をほとんど飲まず、ソジュだけを続ける",
+    "ビールと混ぜるなど度数の感覚があいまい…",
+    "眠気覚ましや気分転換のために飲む習慣が…"
+  ],
+  "points": [
+    "空腹のまま、最初の1杯をいっきに飲む",
+    "乾杯のたびにグラスを空けて、ペースが速い",
+    "水をほとんど飲まず、ソジュだけを続ける"
+  ],
+  "card": {
+    "vertical": "card.png",
+    "og": "card_og.png",
+    "alt": "セルフチェック：空腹のまま、最初の1杯をいっきに飲む、乾杯のたびにグラスを空けて、ペースが速い、水をほとんど飲まず、ソジュだけを続ける、ビールと混ぜるなど度数の感覚があいまい…、眠気覚ましや気分転換のために飲む習慣が…。当てはまる数を確認。健康フロー。"
+  },
+  "cardResults": [
+    {
+      "file": "card.png",
+      "path": "/home/user/secondwebsite/social/x/kdrama-soju/card.png",
+      "w": 1080,
+      "h": 1350,
+      "overflow": false,
+      "bytes": 453873,
+      "over1mb": false
+    },
+    {
+      "file": "card_og.png",
+      "path": "/home/user/secondwebsite/social/x/kdrama-soju/card_og.png",
+      "w": 1200,
+      "h": 675,
+      "overflow": false,
+      "bytes": 259867,
+      "over1mb": false
+    }
+  ],
+  "forbidden": {
+    "a": [],
+    "b": [],
+    "hooks": []
+  },
+  "generatedAt": "2026-12-08T01:30:49.053Z"
+}

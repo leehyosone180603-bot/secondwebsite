@@ -1,0 +1,103 @@
+{
+  "slug": "kdrama-chimaek",
+  "series": "korea",
+  "title": "韓国ドラマの「チメク」(チキン×ビール)｜カロリーと飲み方の注意点",
+  "url": "/ja/posts/kdrama-chimaek.html",
+  "keyword": "チメク",
+  "hooks": [
+    "今すぐできるチメク5つのチェック",
+    "実は逆効果かも？チメク"
+  ],
+  "hookTypes": [
+    "number",
+    "myth"
+  ],
+  "hashtags": [
+    "#韓国",
+    "#健康習慣"
+  ],
+  "image": "social/x/kdrama-chimaek/card.png",
+  "posts": {
+    "a": {
+      "body": "今すぐできるチメク5つのチェック\n\n✅ お腹いっぱいでも「もう1ピース」と手が…\n✅ ビールを頼むと、気づけば3杯以上になっ…\n✅ タレまでパンやご飯につけて食べ切って…\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "text": "今すぐできるチメク5つのチェック\n\n✅ お腹いっぱいでも「もう1ピース」と手が…\n✅ ビールを頼むと、気づけば3杯以上になっ…\n✅ タレまでパンやご飯につけて食べ切って…\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/kdrama-chimaek.html?utm_source=x&utm_medium=social&utm_campaign=kdrama-chimaek&utm_content=reply_a",
+      "hookType": "number",
+      "link": "https://healthfortune.co.kr/ja/posts/kdrama-chimaek.html?utm_source=x&utm_medium=social&utm_campaign=kdrama-chimaek&utm_content=reply_a",
+      "weighted": 266,
+      "charCount": 145,
+      "ok": true
+    },
+    "b": {
+      "body": "実は逆効果かも？チメク\n\n✅ お腹いっぱいでも「もう1ピース」と…\n✅ ビールを頼むと、気づけば3杯以上に…\n✅ タレまでパンやご飯につけて食べ切…\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "text": "実は逆効果かも？チメク\n\n✅ お腹いっぱいでも「もう1ピース」と…\n✅ ビールを頼むと、気づけば3杯以上に…\n✅ タレまでパンやご飯につけて食べ切…\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/kdrama-chimaek.html?utm_source=x&utm_medium=social&utm_campaign=kdrama-chimaek&utm_content=reply_b",
+      "hookType": "myth",
+      "link": "https://healthfortune.co.kr/ja/posts/kdrama-chimaek.html?utm_source=x&utm_medium=social&utm_campaign=kdrama-chimaek&utm_content=reply_b",
+      "weighted": 275,
+      "charCount": 150,
+      "ok": true
+    }
+  },
+  "variants": [
+    {
+      "variant": "a",
+      "hookType": "number",
+      "body": "今すぐできるチメク5つのチェック\n\n✅ お腹いっぱいでも「もう1ピース」と手が…\n✅ ビールを頼むと、気づけば3杯以上になっ…\n✅ タレまでパンやご飯につけて食べ切って…\n\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/kdrama-chimaek.html?utm_source=x&utm_medium=social&utm_campaign=kdrama-chimaek&utm_content=reply_a",
+      "charCount": 145,
+      "image": "social/x/kdrama-chimaek/card.png"
+    },
+    {
+      "variant": "b",
+      "hookType": "myth",
+      "body": "実は逆効果かも？チメク\n\n✅ お腹いっぱいでも「もう1ピース」と…\n✅ ビールを頼むと、気づけば3杯以上に…\n✅ タレまでパンやご飯につけて食べ切…\n\nあとで見返せるように保存推奨📌\n気になるサインが続くときは、無理せず医師にご相談ください。\nあなたはいくつ当てはまりましたか？\n\n#韓国 #健康習慣",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/kdrama-chimaek.html?utm_source=x&utm_medium=social&utm_campaign=kdrama-chimaek&utm_content=reply_b",
+      "charCount": 150,
+      "image": "social/x/kdrama-chimaek/card.png"
+    }
+  ],
+  "checklist": [
+    "お腹いっぱいでも「もう1ピース」と手が…",
+    "ビールを頼むと、気づけば3杯以上になっ…",
+    "タレまでパンやご飯につけて食べ切ってし…",
+    "食べるのが速く、満腹を感じる前に食べ終…",
+    "翌朝に胃もたれやむくみ、のどの渇きが強い"
+  ],
+  "points": [
+    "お腹いっぱいでも「もう1ピース」と手が伸びる",
+    "ビールを頼むと、気づけば3杯以上になっている",
+    "タレまでパンやご飯につけて食べ切ってしまう"
+  ],
+  "card": {
+    "vertical": "card.png",
+    "og": "card_og.png",
+    "alt": "セルフチェック：お腹いっぱいでも「もう1ピース」と手が…、ビールを頼むと、気づけば3杯以上になっ…、タレまでパンやご飯につけて食べ切ってし…、食べるのが速く、満腹を感じる前に食べ終…、翌朝に胃もたれやむくみ、のどの渇きが強い。当てはまる数を確認。健康フロー。"
+  },
+  "cardResults": [
+    {
+      "file": "card.png",
+      "path": "/home/user/secondwebsite/social/x/kdrama-chimaek/card.png",
+      "w": 1080,
+      "h": 1350,
+      "overflow": false,
+      "bytes": 448244,
+      "over1mb": false
+    },
+    {
+      "file": "card_og.png",
+      "path": "/home/user/secondwebsite/social/x/kdrama-chimaek/card_og.png",
+      "w": 1200,
+      "h": 675,
+      "overflow": false,
+      "bytes": 256917,
+      "over1mb": false
+    }
+  ],
+  "forbidden": {
+    "a": [],
+    "b": [],
+    "hooks": []
+  },
+  "generatedAt": "2026-12-08T01:28:40.062Z"
+}
