@@ -1,0 +1,101 @@
+{
+  "slug": "stroke-warning-signs-winter-fast-check-golden-time",
+  "series": "info",
+  "title": "脳卒中の前兆症状、冬の朝に言葉がもつれたら?顔・腕・言葉・視線チェックとゴールデンタイム",
+  "url": "/ja/posts/stroke-warning-signs-winter-fast-check-golden-time.html",
+  "keyword": "脳卒中",
+  "hooks": [
+    "今すぐできる脳卒中3つのポイント",
+    "実は逆効果かも？脳卒中"
+  ],
+  "hookTypes": [
+    "number",
+    "myth"
+  ],
+  "hashtags": [
+    "#健康",
+    "#健康情報"
+  ],
+  "image": "social/x/stroke-warning-signs-winter-fast-check-golden-time/card.png",
+  "posts": {
+    "a": {
+      "body": "今すぐできる脳卒中3つのポイント\n\n✅ 脳卒中のサインは「突然」「片側」が鍵\n✅ 一つでも異常があれば様子を見ずに119へ連絡\n✅ 血栓溶解薬は4.5時間以内\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "text": "今すぐできる脳卒中3つのポイント\n\n✅ 脳卒中のサインは「突然」「片側」が鍵\n✅ 一つでも異常があれば様子を見ずに119へ連絡\n✅ 血栓溶解薬は4.5時間以内\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/stroke-warning-signs-winter-fast-check-golden-time.html?utm_source=x&utm_medium=social&utm_campaign=stroke-warning-signs-winter-fast-check-golden-time&utm_content=reply_a",
+      "hookType": "number",
+      "link": "https://healthfortune.co.kr/ja/posts/stroke-warning-signs-winter-fast-check-golden-time.html?utm_source=x&utm_medium=social&utm_campaign=stroke-warning-signs-winter-fast-check-golden-time&utm_content=reply_a",
+      "weighted": 233,
+      "charCount": 129,
+      "ok": true
+    },
+    "b": {
+      "body": "実は逆効果かも？脳卒中\n\n✅ 脳卒中のサインは「突然」「片側」が鍵\n✅ 一つでも異常があれば様子を見ずに119へ連絡\n✅ 血栓溶解薬は4.5時間以内\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "text": "実は逆効果かも？脳卒中\n\n✅ 脳卒中のサインは「突然」「片側」が鍵\n✅ 一つでも異常があれば様子を見ずに119へ連絡\n✅ 血栓溶解薬は4.5時間以内\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/stroke-warning-signs-winter-fast-check-golden-time.html?utm_source=x&utm_medium=social&utm_campaign=stroke-warning-signs-winter-fast-check-golden-time&utm_content=reply_b",
+      "hookType": "myth",
+      "link": "https://healthfortune.co.kr/ja/posts/stroke-warning-signs-winter-fast-check-golden-time.html?utm_source=x&utm_medium=social&utm_campaign=stroke-warning-signs-winter-fast-check-golden-time&utm_content=reply_b",
+      "weighted": 254,
+      "charCount": 140,
+      "ok": true
+    }
+  },
+  "variants": [
+    {
+      "variant": "a",
+      "hookType": "number",
+      "body": "今すぐできる脳卒中3つのポイント\n\n✅ 脳卒中のサインは「突然」「片側」が鍵\n✅ 一つでも異常があれば様子を見ずに119へ連絡\n✅ 血栓溶解薬は4.5時間以内\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/stroke-warning-signs-winter-fast-check-golden-time.html?utm_source=x&utm_medium=social&utm_campaign=stroke-warning-signs-winter-fast-check-golden-time&utm_content=reply_a",
+      "charCount": 129,
+      "image": "social/x/stroke-warning-signs-winter-fast-check-golden-time/card.png"
+    },
+    {
+      "variant": "b",
+      "hookType": "myth",
+      "body": "実は逆効果かも？脳卒中\n\n✅ 脳卒中のサインは「突然」「片側」が鍵\n✅ 一つでも異常があれば様子を見ずに119へ連絡\n✅ 血栓溶解薬は4.5時間以内\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/stroke-warning-signs-winter-fast-check-golden-time.html?utm_source=x&utm_medium=social&utm_campaign=stroke-warning-signs-winter-fast-check-golden-time&utm_content=reply_b",
+      "charCount": 140,
+      "image": "social/x/stroke-warning-signs-winter-fast-check-golden-time/card.png"
+    }
+  ],
+  "checklist": [
+    "脳卒中のサインは「突然」「片側」が鍵。…",
+    "一つでも異常があれば様子を見ずに119…",
+    "血栓溶解薬は4.5時間以内。症状が短時…"
+  ],
+  "points": [
+    "脳卒中のサインは「突然」「片側」が鍵",
+    "一つでも異常があれば様子を見ずに119へ連絡",
+    "血栓溶解薬は4.5時間以内"
+  ],
+  "card": {
+    "vertical": "card.png",
+    "og": "card_og.png",
+    "alt": "この記事のポイント：脳卒中のサインは「突然」「片側」が鍵。…、一つでも異常があれば様子を見ずに119…、血栓溶解薬は4.5時間以内。症状が短時…。健康フロー。"
+  },
+  "cardResults": [
+    {
+      "file": "card.png",
+      "path": "/home/user/secondwebsite/social/x/stroke-warning-signs-winter-fast-check-golden-time/card.png",
+      "w": 1080,
+      "h": 1350,
+      "overflow": false,
+      "bytes": 386274,
+      "over1mb": false
+    },
+    {
+      "file": "card_og.png",
+      "path": "/home/user/secondwebsite/social/x/stroke-warning-signs-winter-fast-check-golden-time/card_og.png",
+      "w": 1200,
+      "h": 675,
+      "overflow": false,
+      "bytes": 236213,
+      "over1mb": false
+    }
+  ],
+  "forbidden": {
+    "a": [],
+    "b": [],
+    "hooks": []
+  },
+  "generatedAt": "2026-12-08T00:54:14.890Z"
+}

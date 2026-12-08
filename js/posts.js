@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "stroke-warning-signs-winter-fast-check-golden-time",
+    title: "뇌졸중 전조증상, 겨울 아침 말이 어눌하다면? 이웃·손·발·시선 확인법과 골든타임",
+    summary: "갑자기 한쪽 팔다리가 저리거나 말이 어눌해진다면 뇌졸중 전조증상일 수 있습니다. 겨울에 위험이 커지는 이유, 집에서 하는 이웃·손·발·시선 점검법, 4.5시간 골든타임과 일과성 허혈발작 대처를 정리했습니다.",
+    category: "info",
+    date: "2026-12-08",
+    url: "/posts/stroke-warning-signs-winter-fast-check-golden-time.html",
+    image: "/img/stroke-warning-signs-winter-fast-check-golden-time-1.jpg",
+  },
+  {
     id: "insurance-age-calculation-sangryeongil-birthday-plus-6-months",
     title: "보험나이 계산법, 상령일은 생일 + 6개월? 만 나이와 다른 이유와 가입 전 체크리스트",
     summary: "보험나이는 계약일 기준 만 나이에서 직전 생일 후 6개월이 지나면 한 살을 더합니다. 상령일 계산법과 출생일별 예시, 보험료 차이, 자동차보험 만 나이 예외까지 정리했습니다.",
