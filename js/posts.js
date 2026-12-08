@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "year-end-overeating-acid-reflux-esophagitis-heartburn-tips",
+    title: "연말 과식 역류성 식도염, 송년회 뒤 가슴쓰림 줄이는 식사·수면 습관",
+    summary: "송년회 과식·과음 뒤 가슴쓰림과 신물이 올라오는 이유, 역류성 식도염 증상과 병원에 가야 할 신호, 식후 눕지 않기 등 당일·다음 날 실천 습관을 정리했습니다.",
+    category: "info",
+    date: "2026-12-08",
+    url: "/posts/year-end-overeating-acid-reflux-esophagitis-heartburn-tips.html",
+    image: "/img/year-end-overeating-acid-reflux-esophagitis-heartburn-tips-1.jpg",
+  },
+  {
     id: "civil-service-exam-age-limit-2027-grade-9-7-by-birth-year",
     title: "공무원 시험 나이 제한 2027, 9급·7급 몇 년생부터? 상한 폐지·경찰 기준까지",
     summary: "공무원 시험 나이 제한은 18세 이상(교정·보호 20세)이고 상한은 없습니다. 2027년 시험 기준 응시 가능 출생연도, 경찰 순경 연령, 2027 공채 일정을 정리했습니다.",
