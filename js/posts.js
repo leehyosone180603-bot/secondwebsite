@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "winter-chapped-lips-causes-cheilitis-care",
+    title: "겨울 입술 갈라짐 원인, 립밤 발라도 피 나는 이유와 구순염 구분법",
+    summary: "겨울 입술 갈라짐 원인은 건조한 환경과 침 바르기·각질 뜯기 습관입니다. 접촉성·구각·박탈성 구순염 구분법, 연고형 보습 순서, 피부과에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-08",
+    url: "/posts/winter-chapped-lips-causes-cheilitis-care.html",
+    image: "/img/winter-chapped-lips-causes-cheilitis-care-1.jpg",
+  },
+  {
     id: "military-enlistment-postponement-age-limit-by-school-2027",
     title: "입영 연기 나이 몇 살까지? 4년제 24세·석사 26세·박사 28세, 2027년 출생연도별 정리",
     summary: "재학생 입영 연기 나이는 연 나이로 계산합니다. 고교 28세, 4년제 24세, 석사 26세, 박사 28세 등 학교별 제한연령과 2027년 기준 출생연도, 신청·제외 대상을 정리했습니다.",
