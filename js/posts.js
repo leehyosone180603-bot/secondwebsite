@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "zodiac-caution-match-rat-2027",
+    title: "쥐띠와 조심해야 할 띠, 잘 맞는 띠 궁합 총정리 (2027)",
+    summary: "쥐띠가 조심하면 좋은 띠(충·해·원진)와 잘 맞는 띠(삼합·육합)를 2027 정미년 기준으로 정리했어요. 재미로 보는 전통 띠 궁합.",
+    category: "fortune",
+    date: "2026-12-08",
+    url: "/posts/zodiac-caution-match-rat-2027.html",
+    image: "",
+  },
+  {
     id: "winter-frequent-urination-causes-nocturia-tips",
     title: "겨울 소변 자주 마려운 이유, 물 안 마셔도 화장실 찾는 3가지 원인과 야간뇨 줄이는 법",
     summary: "겨울에 소변이 자주 마려운 이유를 땀 감소·혈압·방광 자극으로 정리하고, 빈뇨·야간뇨 기준, 밤에 덜 깨는 습관, 병원 가야 할 신호까지 알려드립니다.",
