@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "civil-service-exam-age-limit-2027-grade-9-7-by-birth-year",
+    title: "공무원 시험 나이 제한 2027, 9급·7급 몇 년생부터? 상한 폐지·경찰 기준까지",
+    summary: "공무원 시험 나이 제한은 18세 이상(교정·보호 20세)이고 상한은 없습니다. 2027년 시험 기준 응시 가능 출생연도, 경찰 순경 연령, 2027 공채 일정을 정리했습니다.",
+    category: "calc",
+    date: "2026-12-08",
+    url: "/posts/civil-service-exam-age-limit-2027-grade-9-7-by-birth-year.html",
+    image: "/img/civil-service-exam-age-limit-2027-grade-9-7-by-birth-year-1.jpg",
+  },
+  {
     id: "winter-chapped-lips-causes-cheilitis-care",
     title: "겨울 입술 갈라짐 원인, 립밤 발라도 피 나는 이유와 구순염 구분법",
     summary: "겨울 입술 갈라짐 원인은 건조한 환경과 침 바르기·각질 뜯기 습관입니다. 접촉성·구각·박탈성 구순염 구분법, 연고형 보습 순서, 피부과에 가야 할 신호를 정리했습니다.",
