@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "youth-restricted-movie-age-19-by-birth-year-2027-parent-accompany",
+    title: "청소년 관람불가 나이, 2027년부터 2008년생 가능? 생일 무관 연 나이 19세 기준과 부모 동반 규정",
+    summary: "청소년 관람불가 영화는 2024년 5월부터 연 나이 19세 기준입니다. 2026년 2007년생, 2027년 1월 1일부터 2008년생 관람 가능 여부와 12세·15세 보호자 동반 규정, 신분증 확인까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-08",
+    url: "/posts/youth-restricted-movie-age-19-by-birth-year-2027-parent-accompany.html",
+    image: "/img/youth-restricted-movie-age-19-by-birth-year-2027-parent-accompany-1.jpg",
+  },
+  {
     id: "year-end-overeating-acid-reflux-esophagitis-heartburn-tips",
     title: "연말 과식 역류성 식도염, 송년회 뒤 가슴쓰림 줄이는 식사·수면 습관",
     summary: "송년회 과식·과음 뒤 가슴쓰림과 신물이 올라오는 이유, 역류성 식도염 증상과 병원에 가야 할 신호, 식후 눕지 않기 등 당일·다음 날 실천 습관을 정리했습니다.",
