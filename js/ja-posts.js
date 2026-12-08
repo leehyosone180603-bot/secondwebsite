@@ -1,6 +1,7 @@
 /* 일본어 건강 미러 글 레지스트리 (factory-publish-ja.js 가 자동 갱신) */
 (function (root) {
   var JA_POSTS = [
+    { id: "winter-frequent-urination-causes-nocturia-tips", title: "冬に尿が近くなる理由、水を飲んでいなくてもトイレが近い3つの原因と夜間頻尿を減らす習慣", summary: "冬に尿が近くなる理由を発汗の減少・血圧・膀胱への刺激から整理し、頻尿・夜間頻尿の目安、夜に目を覚ましにくくする習慣、受診を考えるサインまでまとめました。", category: "info", date: "2026-12-08", url: "/ja/posts/winter-frequent-urination-causes-nocturia-tips.html", image: "" },
     { id: "year-end-overeating-acid-reflux-esophagitis-heartburn-tips", title: "年末の食べ過ぎと逆流性食道炎、忘年会後の胸やけを抑える食事・睡眠の習慣", summary: "忘年会の食べ過ぎ・飲み過ぎで胸やけや酸の逆流が起こる理由、逆流性食道炎の症状と受診の目安、食後すぐ横にならないなど当日・翌日の習慣をまとめました。", category: "info", date: "2026-12-08", url: "/ja/posts/year-end-overeating-acid-reflux-esophagitis-heartburn-tips.html", image: "" },
     { id: "winter-chapped-lips-causes-cheilitis-care", title: "冬の唇の荒れの原因、リップを塗っても血が出る理由と口唇炎の見分け方", summary: "冬に唇が荒れる原因は乾燥した環境と、唇をなめる・皮をむく習慣です。接触性・口角・剥脱性口唇炎の見分け方、軟膏での保湿の順番、皮膚科に行くべきサインを整理しました。", category: "info", date: "2026-12-08", url: "/ja/posts/winter-chapped-lips-causes-cheilitis-care.html", image: "/img/winter-chapped-lips-causes-cheilitis-care-1.jpg" },
     { id: "kdrama-soju", title: "韓国ドラマでおなじみのソジュ(焼酎)｜度数・適量と悪酔いを防ぐコツ", summary: "韓国ドラマでおなじみのソジュ(焼酎)。度数の目安や純アルコール量(厚労省2024)、悪酔いを防ぐ飲み方・適量の考え方を整理しました。20歳未満の飲酒は禁止です。", category: "korea", date: "2026-12-08", url: "/ja/posts/kdrama-soju.html", image: "/img/kdrama-soju-1.jpg" },

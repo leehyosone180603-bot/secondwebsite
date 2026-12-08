@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "winter-frequent-urination-causes-nocturia-tips",
+    title: "겨울 소변 자주 마려운 이유, 물 안 마셔도 화장실 찾는 3가지 원인과 야간뇨 줄이는 법",
+    summary: "겨울에 소변이 자주 마려운 이유를 땀 감소·혈압·방광 자극으로 정리하고, 빈뇨·야간뇨 기준, 밤에 덜 깨는 습관, 병원 가야 할 신호까지 알려드립니다.",
+    category: "info",
+    date: "2026-12-08",
+    url: "/posts/winter-frequent-urination-causes-nocturia-tips.html",
+    image: "/img/winter-frequent-urination-causes-nocturia-tips-1.jpg",
+  },
+  {
     id: "youth-restricted-movie-age-19-by-birth-year-2027-parent-accompany",
     title: "청소년 관람불가 나이, 2027년부터 2008년생 가능? 생일 무관 연 나이 19세 기준과 부모 동반 규정",
     summary: "청소년 관람불가 영화는 2024년 5월부터 연 나이 19세 기준입니다. 2026년 2007년생, 2027년 1월 1일부터 2008년생 관람 가능 여부와 12세·15세 보호자 동반 규정, 신분증 확인까지 정리했습니다.",
