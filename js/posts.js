@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "military-enlistment-postponement-age-limit-by-school-2027",
+    title: "입영 연기 나이 몇 살까지? 4년제 24세·석사 26세·박사 28세, 2027년 출생연도별 정리",
+    summary: "재학생 입영 연기 나이는 연 나이로 계산합니다. 고교 28세, 4년제 24세, 석사 26세, 박사 28세 등 학교별 제한연령과 2027년 기준 출생연도, 신청·제외 대상을 정리했습니다.",
+    category: "calc",
+    date: "2026-12-08",
+    url: "/posts/military-enlistment-postponement-age-limit-by-school-2027.html",
+    image: "/img/military-enlistment-postponement-age-limit-by-school-2027-1.jpg",
+  },
+  {
     id: "stroke-warning-signs-winter-fast-check-golden-time",
     title: "뇌졸중 전조증상, 겨울 아침 말이 어눌하다면? 이웃·손·발·시선 확인법과 골든타임",
     summary: "갑자기 한쪽 팔다리가 저리거나 말이 어눌해진다면 뇌졸중 전조증상일 수 있습니다. 겨울에 위험이 커지는 이유, 집에서 하는 이웃·손·발·시선 점검법, 4.5시간 골든타임과 일과성 허혈발작 대처를 정리했습니다.",
