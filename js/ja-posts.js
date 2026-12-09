@@ -1,6 +1,9 @@
 /* 일본어 건강 미러 글 레지스트리 (factory-publish-ja.js 가 자동 갱신) */
 (function (root) {
   var JA_POSTS = [
+    { id: "day-master-10-types-saju", title: "日干でわかる10タイプの性質｜四柱推命の基本", summary: "四柱推命で「自分自身」を表す日干（甲乙丙丁戊己庚辛壬癸）10タイプの性質を日本語で一覧に。自分の日干は無料計算ですぐ分かります。娯楽・参考用。", category: "info", date: "2026-12-09", url: "/ja/posts/day-master-10-types-saju.html", image: "" },
+    { id: "saju-what-is-vs-kyusei-kigaku", title: "四柱推命（サジュ）とは？九星気学との違いと見方", summary: "韓国でも人気の四柱推命（サジュ）とは何か、日本でなじみのある九星気学との違い、何が分かるのかを日本語でやさしく解説。無料で自分の四柱も計算できます。", category: "info", date: "2026-12-09", url: "/ja/posts/saju-what-is-vs-kyusei-kigaku.html", image: "" },
+    { id: "year-2027-jeongmi-saju", title: "2027年は丁未（ひのと ひつじ）の年｜四柱推命で見る全体の流れ", summary: "2027年は丁未（ひのと・ひつじ）の年。干支の意味、五行から見た一年のテーマ、過ごし方のヒントを四柱推命の視点で日本語でまとめました。娯楽・参考用。", category: "info", date: "2026-12-09", url: "/ja/posts/year-2027-jeongmi-saju.html", image: "" },
     { id: "kdrama-tteokbokki", title: "トッポッキのカロリーと糖質｜辛さと上手に付き合う食べ方", summary: "韓国ドラマでおなじみのトッポッキ。餅とタレでカロリー・糖質がどう変わるか、日本食品標準成分表をもとにした目安と、とりすぎを抑える食べ方の工夫をまとめました。", category: "korea", date: "2026-12-09", url: "/ja/posts/kdrama-tteokbokki.html", image: "/img/kdrama-tteokbokki-1.jpg" },
     { id: "winter-frequent-urination-causes-nocturia-tips", title: "冬に尿が近くなる理由、水を飲んでいなくてもトイレが近い3つの原因と夜間頻尿を減らす習慣", summary: "冬に尿が近くなる理由を発汗の減少・血圧・膀胱への刺激から整理し、頻尿・夜間頻尿の目安、夜に目を覚ましにくくする習慣、受診を考えるサインまでまとめました。", category: "info", date: "2026-12-08", url: "/ja/posts/winter-frequent-urination-causes-nocturia-tips.html", image: "" },
     { id: "year-end-overeating-acid-reflux-esophagitis-heartburn-tips", title: "年末の食べ過ぎと逆流性食道炎、忘年会後の胸やけを抑える食事・睡眠の習慣", summary: "忘年会の食べ過ぎ・飲み過ぎで胸やけや酸の逆流が起こる理由、逆流性食道炎の症状と受診の目安、食後すぐ横にならないなど当日・翌日の習慣をまとめました。", category: "info", date: "2026-12-08", url: "/ja/posts/year-end-overeating-acid-reflux-esophagitis-heartburn-tips.html", image: "" },
