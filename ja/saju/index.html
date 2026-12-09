@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JMGXSV1PJ2"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JMGXSV1PJ2');</script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>無料 四柱推命（サジュ）｜生年月日で占う韓国式 四柱・五行 | 健康の流れ</title>
+  <meta name="description" content="生年月日・出生時間から四柱（年月日時の干支）と五行バランス、日主の性質、2027年（丁未）の流れを無料で計算。韓国式 四柱推命（サジュ）を日本語で。登録・課金なし。">
+  <meta name="keywords" content="四柱推命,無料,サジュ,韓国 占い,生年月日 占い,五行,干支,2027 運勢,丁未">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="無料 四柱推命（サジュ）｜生年月日で占う韓国式">
+  <meta property="og:description" content="生年月日から四柱・五行・日主と2027年の流れを無料で。日本語の韓国式 四柱推命。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://healthfortune.co.kr/ja/saju/">
+  <meta property="og:site_name" content="健康の流れ">
+  <link rel="canonical" href="https://healthfortune.co.kr/ja/saju/">
+  <link rel="alternate" hreflang="ko" href="https://healthfortune.co.kr/saju/">
+  <link rel="alternate" hreflang="ja" href="https://healthfortune.co.kr/ja/saju/">
+  <link rel="alternate" hreflang="x-default" href="https://healthfortune.co.kr/ja/saju/">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"無料 四柱推命（サジュ）","url":"https://healthfortune.co.kr/ja/saju/","description":"生年月日から四柱・五行・日主を無料で計算する韓国式 四柱推命。","applicationCategory":"LifestyleApplication","operatingSystem":"Any","inLanguage":"ja","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"}}
+  </script>
+  <style>
+    :root{--bg:#0b0b0f;--card:#17161e;--line:#2a2833;--text:#ece7dd;--muted:#8f897c;--gold:#d8b25c;--gold-d:#b8923d;--teal:#3fb08f;--wood:#4caf7d;--fire:#e06a5a;--earth:#d2a24a;--metal:#c9c4bb;--water:#5aa0d0;--shadow:0 8px 30px rgba(0,0,0,.5);}
+    *{box-sizing:border-box;}
+    body{margin:0;background:radial-gradient(120% 80% at 50% -10%,#1a1622 0%,var(--bg) 55%) fixed;color:var(--text);line-height:1.75;font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;-webkit-font-smoothing:antialiased;}
+    .wrap{max-width:580px;margin:0 auto;padding:0 18px 64px;}
+    .back-nav{max-width:580px;margin:0 auto;padding:16px 18px 0;font-size:.85rem;}
+    .back-nav a{color:var(--muted);text-decoration:none;}
+    .back-nav a:hover{color:var(--gold);}
+    .hero{text-align:center;padding:24px 0 6px;}
+    .hero h1{font-size:1.5rem;margin:0;letter-spacing:.04em;font-weight:800;}
+    .hero h1 .g{color:var(--gold);}
+    .hero .sub{color:var(--muted);font-size:.92rem;margin:8px 0 0;}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:16px 0;box-shadow:var(--shadow);}
+    .field{margin-bottom:15px;}
+    .field>label{display:block;font-weight:700;font-size:.9rem;margin-bottom:7px;color:#d8d2c6;}
+    .field small{color:var(--muted);font-weight:400;}
+    .seg{display:flex;gap:8px;flex-wrap:wrap;}
+    .seg button{flex:1;min-width:60px;padding:11px 8px;font-size:.92rem;font-weight:700;color:var(--muted);background:#100f16;border:1px solid var(--line);border-radius:10px;cursor:pointer;transition:all .12s;}
+    .seg button.on{color:#1a1410;background:var(--gold);border-color:var(--gold);}
+    select{width:100%;padding:12px;font-size:1rem;color:var(--text);background:#100f16;border:1px solid var(--line);border-radius:10px;appearance:none;}
+    select:focus{outline:none;border-color:var(--gold);}
+    .ymd{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:8px;}
+    .btn-go{width:100%;padding:15px;margin-top:6px;font-size:1.08rem;font-weight:800;letter-spacing:.03em;color:#1a1410;background:linear-gradient(180deg,#e6c469,var(--gold-d));border:none;border-radius:12px;cursor:pointer;}
+    .err{color:#ff8a7a;font-size:.88rem;min-height:1em;margin:4px 0 0;}
+    .palja{text-align:center;background:#100f16;border:1px solid var(--line);border-radius:12px;padding:16px 10px;margin:4px 0 0;}
+    .pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;}
+    .pil{text-align:center;}
+    .pil .lab{font-size:.74rem;color:var(--muted);margin-bottom:5px;}
+    .pil .gz{font-size:1.7rem;font-weight:800;color:var(--gold);line-height:1.1;}
+    .pil .yo{font-size:.7rem;color:var(--muted);margin-top:3px;}
+    .lock-tag{display:inline-block;background:#16241d;color:var(--teal);border:1px solid var(--teal);border-radius:999px;padding:3px 12px;font-size:.76rem;font-weight:800;margin-bottom:8px;}
+    h2.sec{font-size:1.12rem;margin:6px 0 12px;font-weight:800;}
+    .oh-row{display:flex;align-items:center;gap:9px;margin:7px 0;}
+    .oh-l{width:84px;font-size:.86rem;font-weight:700;}
+    .oh-bar{flex:1;height:10px;background:#0f0e14;border-radius:999px;overflow:hidden;}
+    .oh-f{display:block;height:10px;border-radius:999px;}
+    .oh-v{width:26px;text-align:right;font-size:.84rem;font-weight:700;color:var(--muted);}
+    .note{color:#cfc8ba;font-size:.9rem;line-height:1.7;margin:12px 0 0;}
+    .note b{color:var(--gold);}
+    .daeun{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;}
+    .de{flex:0 0 auto;text-align:center;background:#131219;border:1px solid var(--line);border-radius:10px;padding:9px 11px;min-width:64px;}
+    .de .a{font-size:.72rem;color:var(--muted);}
+    .de .g{font-size:1.1rem;font-weight:800;color:var(--gold);}
+    .cta{display:block;text-align:center;text-decoration:none;padding:14px;border-radius:12px;font-weight:800;color:#1a1410;background:linear-gradient(180deg,#e6c469,var(--gold-d));}
+    .hidden{display:none!important;}
+    footer{text-align:center;color:var(--muted);font-size:.8rem;padding:20px 18px 40px;}
+    footer a{color:var(--muted);}
+  </style>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7143828779500885" crossorigin="anonymous"></script>
+</head>
+<body>
+  <nav class="back-nav"><a href="/ja/">← 健康の流れ</a> · <a href="/ja/posts/">記事一覧</a></nav>
+  <header class="hero">
+    <h1><span class="g">無料 四柱推命</span>（サジュ）</h1>
+    <p class="sub">生年月日と出生時間から、四柱・五行・日主と2027年（丁未）の流れを無料で。登録も課金もありません。</p>
+  </header>
+
+  <main class="wrap">
+    <section class="card" id="formCard">
+      <div class="field">
+        <label>性別 <small>(大運の計算に使用)</small></label>
+        <div class="seg" id="segGender">
+          <button type="button" data-v="m" class="on">男性</button>
+          <button type="button" data-v="f">女性</button>
+        </div>
+      </div>
+      <div class="field">
+        <label>生年月日 <small>(新暦／グレゴリオ暦)</small></label>
+        <div class="ymd">
+          <select id="selY" aria-label="年"></select>
+          <select id="selM" aria-label="月"></select>
+          <select id="selD" aria-label="日"></select>
+        </div>
+      </div>
+      <div class="field">
+        <label>出生時間 <small>(わからなければ「不明」)</small></label>
+        <div class="ymd" style="grid-template-columns:1fr 1fr 1fr;">
+          <select id="selH" aria-label="時"></select>
+          <select id="selMin" aria-label="分"></select>
+          <select id="selUnknown" aria-label="不明">
+            <option value="0">時間あり</option>
+            <option value="1">時間 不明</option>
+          </select>
+        </div>
+      </div>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn-go" id="goBtn" type="button">四柱を計算する</button>
+    </section>
+
+    <section id="result" class="hidden">
+      <div class="card">
+        <span class="lock-tag">無料</span>
+        <h2 class="sec">あなたの四柱（四つの柱）</h2>
+        <div class="palja"><div class="pillars" id="pillars"></div></div>
+        <p class="note" id="paljaNote"></p>
+      </div>
+      <div class="card">
+        <span class="lock-tag">無料</span>
+        <h2 class="sec">日主（にっしゅ）— 生まれ持った性質</h2>
+        <p class="note" id="dayMaster"></p>
+      </div>
+      <div class="card">
+        <span class="lock-tag">無料</span>
+        <h2 class="sec">五行バランス</h2>
+        <div id="ohengBars"></div>
+        <p class="note" id="ohengNote"></p>
+      </div>
+      <div class="card" id="daeunCard">
+        <span class="lock-tag">無料</span>
+        <h2 class="sec">大運（だいうん）— 10年ごとの流れ</h2>
+        <div class="daeun" id="daeunList"></div>
+        <p class="note" id="daeunNote"></p>
+      </div>
+      <div class="card">
+        <span class="lock-tag">無料</span>
+        <h2 class="sec">2027年（丁未）の流れ</h2>
+        <p class="note" id="yearNote"></p>
+      </div>
+      <div class="card">
+        <a class="cta" href="/ja/posts/">🔮 2027年の干支・運勢の記事を読む</a>
+        <p class="note" style="text-align:center;">※この占いは伝統的な風習に基づく娯楽・参考用です（統計や予言ではありません）。大切な決断はご自身とご専門家の判断で。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> 健康の流れ（健康흐름）· 四柱推命 · 娯楽・参考用</p>
+  </footer>
+
+  <script src="/saju/saju.js?v=2"></script>
+  <script>
+  (function(){
+    "use strict";
+    var S=window.Saju;
+    var YO_GAN={"甲":"きのえ","乙":"きのと","丙":"ひのえ","丁":"ひのと","戊":"つちのえ","己":"つちのと","庚":"かのえ","辛":"かのと","壬":"みずのえ","癸":"みずのと"};
+    var YO_JI={"子":"ね","丑":"うし","寅":"とら","卯":"う","辰":"たつ","巳":"み","午":"うま","未":"ひつじ","申":"さる","酉":"とり","戌":"いぬ","亥":"い"};
+    var DAY_DESC={
+      "甲":"大樹のような<b>陽の木</b>。まっすぐで芯が強く、目標に向かって伸びていくリーダー気質。向上心があり頼られやすい一方、融通には意識を向けると良いタイプです。",
+      "乙":"草花のような<b>陰の木</b>。柔軟で粘り強く、環境に合わせて自分を活かすのが上手。協調性と気配りがあり、しなやかに物事を進めます。",
+      "丙":"太陽のような<b>陽の火</b>。明るく情熱的で表現力が豊か。周囲を照らす華やかさがあり、オープンな人柄。熱が冷めない工夫をすると長所が活きます。",
+      "丁":"灯火のような<b>陰の火</b>。繊細で思いやりがあり、一点に集中する力が強いタイプ。静かな情熱で人を支え、細やかな気づかいが魅力です。",
+      "戊":"山のような<b>陽の土</b>。どっしりと構え、安定感と包容力がある人。信頼を集めやすく、周囲のよりどころになります。",
+      "己":"田畑のような<b>陰の土</b>。面倒見がよく、人や物を育てる力に長けたタイプ。実直で現実的、こつこつ積み上げるのが得意です。",
+      "庚":"鉱石や刀のような<b>陽の金</b>。決断力と行動力があり、正義感が強い人。はっきりした性格で、ここぞという場面に強いタイプです。",
+      "辛":"宝石のような<b>陰の金</b>。繊細で美意識が高く、こだわりと品を持つ人。細部まで磨き上げる力があり、センスが光ります。",
+      "壬":"大海のような<b>陽の水</b>。度量が広く発想が自由で、流れをつかむのが上手。好奇心旺盛で、変化を味方にできるタイプです。",
+      "癸":"雨露のような<b>陰の水</b>。柔らかく聡明で、気配り上手な人。静かに周囲を潤し、知性と柔軟さで信頼を得ます。"
+    };
+    var OH=[{n:"木",c:"var(--wood)"},{n:"火",c:"var(--fire)"},{n:"土",c:"var(--earth)"},{n:"金",c:"var(--metal)"},{n:"水",c:"var(--water)"}];
+    var OH_LACK={0:"<b>木</b>が少なめ。緑や東の方角、植物を取り入れると気分が整いやすいでしょう。",1:"<b>火</b>が少なめ。明るい色や日光、人との交流が活力につながります。",2:"<b>土</b>が少なめ。規則正しい生活や落ち着いた環境が安定を助けます。",3:"<b>金</b>が少なめ。整理整頓や白・金色の小物、けじめを意識すると良いでしょう。",4:"<b>水</b>が少なめ。休息や水分、黒・青の色、柔軟さを意識すると流れが良くなります。"};
+    var $=function(id){return document.getElementById(id);};
+    // selects
+    var now=new Date(), yNow=now.getFullYear();
+    for(var y=yNow;y>=1930;y--){var o=document.createElement("option");o.value=y;o.textContent=y+"年";$("selY").appendChild(o);}
+    for(var m=1;m<=12;m++){var o2=document.createElement("option");o2.value=m;o2.textContent=m+"月";$("selM").appendChild(o2);}
+    function fillDays(){var dsel=$("selD"),cur=dsel.value;dsel.innerHTML="";for(var d=1;d<=31;d++){var o=document.createElement("option");o.value=d;o.textContent=d+"日";dsel.appendChild(o);}if(cur)dsel.value=cur;}
+    fillDays();
+    for(var h=0;h<24;h++){var oh=document.createElement("option");oh.value=h;oh.textContent=(h<10?"0"+h:h)+"時";$("selH").appendChild(oh);}
+    for(var mi=0;mi<60;mi+=5){var om=document.createElement("option");om.value=mi;om.textContent=(mi<10?"0"+mi:mi)+"分";$("selMin").appendChild(om);}
+    $("selY").value=1990;$("selM").value=1;$("selD").value=1;$("selH").value=12;$("selMin").value=0;
+    var gender="m";
+    $("segGender").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;this.querySelectorAll("button").forEach(function(x){x.classList.remove("on");});b.classList.add("on");gender=b.dataset.v;});
+    $("year").textContent=yNow;
+
+    function gz(p){return S.GAN[p.stem]+S.JI[p.branch];}
+    function yomi(p){return YO_GAN[S.GAN[p.stem]]+"・"+YO_JI[S.JI[p.branch]];}
+
+    $("goBtn").addEventListener("click",function(){
+      $("err").textContent="";
+      var y=+$("selY").value,m=+$("selM").value,d=+$("selD").value;
+      var dim=new Date(y,m,0).getDate();
+      if(d>dim){$("err").textContent="その月に存在しない日付です。";return;}
+      var unknown=$("selUnknown").value==="1";
+      var hour=+$("selH").value,min=+$("selMin").value;
+      if(!S||!S.computeSaju){$("err").textContent="計算エンジンの読み込みに失敗しました。時間をおいて再度お試しください。";return;}
+      var r=S.computeSaju(y,m,d,hour,min,{tzHours:9,hourKnown:!unknown,gender:gender});
+      // pillars
+      var labs=[["年柱","year"],["月柱","month"],["日柱","day"],["時柱","hour"]];
+      var html="";
+      labs.forEach(function(L){
+        var p=r.pillars[L[1]];
+        if(!p){html+='<div class="pil"><div class="lab">'+L[0]+'</div><div class="gz" style="color:var(--muted);font-size:1.2rem;">?</div><div class="yo">不明</div></div>';return;}
+        html+='<div class="pil"><div class="lab">'+L[0]+'</div><div class="gz">'+gz(p)+'</div><div class="yo">'+yomi(p)+'</div></div>';
+      });
+      $("pillars").innerHTML=html;
+      var dm=S.GAN[r.dayMaster];
+      $("paljaNote").innerHTML="あなたの<b>日干</b>（日柱の上の文字）は <b>"+dm+"（"+YO_GAN[dm]+"）</b>。四柱推命ではこの日干を「あなた自身」とみなし、性質や運の流れを読みます。"+(r.hourKnown?"":"（出生時間が不明のため、時柱は除いて計算しています。）");
+      $("dayMaster").innerHTML=DAY_DESC[dm]||"";
+      // oheng
+      var tot=r.oheng.reduce(function(a,b){return a+b;},0)||1;
+      var ob="";
+      for(var i=0;i<5;i++){var pct=Math.round(r.oheng[i]/tot*100);ob+='<div class="oh-row"><div class="oh-l" style="color:'+OH[i].c+'">'+OH[i].n+'（'+["木","火","土","金","水"][i]+'）</div><div class="oh-bar"><span class="oh-f" style="width:'+pct+'%;background:'+OH[i].c+'"></span></div><div class="oh-v">'+r.oheng[i]+'</div></div>';}
+      $("ohengBars").innerHTML=ob;
+      var minIdx=0;for(var k=1;k<5;k++){if(r.oheng[k]<r.oheng[minIdx])minIdx=k;}
+      var maxIdx=0;for(var k2=1;k2<5;k2++){if(r.oheng[k2]>r.oheng[maxIdx])maxIdx=k2;}
+      $("ohengNote").innerHTML="五行は <b>木・火・土・金・水</b> の5つの気のバランスです。あなたは <b>"+["木","火","土","金","水"][maxIdx]+"</b> の気が強め。"+(r.oheng[minIdx]===0?OH_LACK[minIdx]:"大きな偏りは少なく、比較的バランスの取れた配分です。");
+      // daeun
+      if(r.daeun&&r.daeun.list){
+        var de="";
+        r.daeun.list.slice(0,8).forEach(function(x){de+='<div class="de"><div class="a">'+x.startAge+'歳〜</div><div class="g">'+S.GAN[x.stem]+S.JI[x.branch]+'</div></div>';});
+        $("daeunList").innerHTML=de;
+        $("daeunNote").innerHTML="大運は10年ごとに巡る運の時期です（"+(r.daeun.forward?"順行":"逆行")+"・"+r.daeun.num+"歳から開始）。各時期の干支が、その10年のテーマの目安になります。";
+        $("daeunCard").classList.remove("hidden");
+      }else{$("daeunCard").classList.add("hidden");}
+      // year flow
+      var yj=r.pillars.year;
+      $("yearNote").innerHTML="2027年は <b>丁未（ひのと・ひつじ）</b> の年。あなたの年柱は <b>"+gz(yj)+"</b> です。今年は全体に、新しく広げるより「整える・見直す」ことが力になりやすい年と言われます。焦らず一歩ずつ、縁を大切にして過ごすと運の流れに乗りやすいでしょう。詳しい干支別の流れは記事でご覧ください。";
+      $("result").classList.remove("hidden");
+      $("result").scrollIntoView({behavior:"smooth",block:"start"});
+    });
+  })();
+  </script>
+</body>
+</html>
