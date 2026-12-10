@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "zodiac-caution-match-horse-2027",
+    title: "말띠와 조심해야 할 띠, 잘 맞는 띠 궁합 총정리 (2027)",
+    summary: "말띠가 조심하면 좋은 띠(충·해·원진)와 잘 맞는 띠(삼합·육합)를 2027 정미년 기준으로 정리했어요. 재미로 보는 전통 띠 궁합.",
+    category: "fortune",
+    date: "2026-12-10",
+    url: "/posts/zodiac-caution-match-horse-2027.html",
+    image: "",
+  },
+  {
     id: "next-year-zodiac-fortune-snake-2027",
     title: "내년 뱀띠운세, 2027 정미년 총운·금전·애정·건강",
     summary: "내년 뱀띠운세를 2027 정미년 기준 총운·금전·애정·건강으로 정리했어요. 뱀띠가 조심할 점과 잘 맞는 띠까지. 재미로 보는 신년운세.",
