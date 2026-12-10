@@ -8,7 +8,7 @@ const vm = require("vm");
 const ROOT = path.join(__dirname, "..", "..");
 
 const N = parseInt(process.argv[2] || "3", 10);
-const OK = ["info", "food", "disease", "diet", "exercise", "fortune"]; // 영상화 적합 카테고리
+const OK = ["fortune"]; // ★운세만 고정 (건강 등 포함하려면 ["info","food","disease","diet","exercise","fortune"])
 
 // made 레지스트리
 const madePath = path.join(__dirname, "output", "made.json");
