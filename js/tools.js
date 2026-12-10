@@ -104,6 +104,10 @@
       desc: "할부원금·개월·수수료율로 매달 결제액과 총 할부수수료(체감식)를 계산합니다.", related: ["loan", "savings"], public: true, isNew: true },
     { id: "lotto-prize", slug: "lotto-prize", name: "로또 당첨금 실수령액", category: "finance", kind: "calculator", emoji: "💰",
       desc: "당첨금에서 제세금을 뺀 실수령액을 계산합니다.", related: ["savings", "salary"], public: true },
+    { id: "gold-price", slug: "gold-price", name: "금 시세 계산기", category: "finance", kind: "calculator", emoji: "🥇",
+      desc: "오늘 금 시세로 24K·18K·14K 금의 돈·그램별 살 때·팔 때 금액을 계산합니다.", related: ["silver-price", "savings", "gift-tax"], public: true, isNew: true },
+    { id: "silver-price", slug: "silver-price", name: "은 시세 계산기", category: "finance", kind: "calculator", emoji: "🥈",
+      desc: "오늘 은 시세로 순은 999·925 은의 돈·그램·kg별 살 때·팔 때 금액을 계산합니다.", related: ["gold-price", "savings", "card-installment"], public: true, isNew: true },
 
     /* ── 부동산 ── */
     { id: "mortgage", slug: "mortgage", name: "주택담보대출 계산기", category: "realestate", kind: "calculator", emoji: "🏠",
