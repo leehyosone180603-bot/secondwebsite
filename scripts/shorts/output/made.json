@@ -1,7 +1,10 @@
 {
   "slugs": [
     "stroke-warning-signs-winter-fast-check-golden-time",
-    "samjae-2027-zodiac-birth-year"
+    "samjae-2027-zodiac-birth-year",
+    "zodiac-fortune-2027",
+    "sheep-fortune-2027",
+    "horse-fortune-2027"
   ],
   "note": "쇼츠 제작 완료 slug. 트리거가 중복 방지용으로 읽고 추가함."
 }
