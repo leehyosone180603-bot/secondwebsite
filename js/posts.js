@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "newyear-fortune-order-2027",
+    title: "2027 신년운세 보는 순서, 삼재부터 방향까지 한 번에",
+    summary: "2027 신년운세를 뭐부터 봐야 할지 순서로 정리했어요. 띠·삼재→나이·방향→토정비결·별자리. 재미로 보는 전통 풍속.",
+    category: "fortune",
+    date: "2026-12-11",
+    url: "/posts/newyear-fortune-order-2027.html",
+    image: "/img/newyear-fortune-order-2027-1.jpg",
+  },
+  {
     id: "tojeong-secret-2027-how-to",
     title: "2027 토정비결 보는 법과 주의점, 사주와 뭐가 다를까",
     summary: "2027 정미년 토정비결을 보는 법, 사주와의 차이, 매년 다시 봐야 하는 이유까지 정리했어요. 재미로 보는 전통 민속.",
