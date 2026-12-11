@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "soneomneun-good-days-2027",
+    title: "2027 손없는날 총정리, 이사·결혼 길일 보는 법",
+    summary: "손없는날의 뜻과 2027년 음력 기준 손없는날, 이사·결혼에 참고하는 법을 정리했어요. 재미로 보는 전통 풍속.",
+    category: "fortune",
+    date: "2026-12-11",
+    url: "/posts/soneomneun-good-days-2027.html",
+    image: "/img/soneomneun-good-days-2027-1.jpg",
+  },
+  {
     id: "ahopsu-age-2027-truth",
     title: "2027 아홉수 나이, 꼭 조심해야 할까",
     summary: "아홉수의 뜻과 2027년 아홉수에 해당하는 나이, 속설을 어떻게 받아들이면 좋은지 정리했어요. 재미로 보는 전통 속설.",
