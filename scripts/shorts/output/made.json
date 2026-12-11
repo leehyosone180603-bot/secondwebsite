@@ -4,7 +4,10 @@
     "samjae-2027-zodiac-birth-year",
     "zodiac-fortune-2027",
     "sheep-fortune-2027",
-    "horse-fortune-2027"
+    "horse-fortune-2027",
+    "next-year-zodiac-fortune-rooster-2027",
+    "zodiac-caution-match-rooster-2027",
+    "next-year-zodiac-fortune-monkey-2027"
   ],
   "note": "쇼츠 제작 완료 slug. 트리거가 중복 방지용으로 읽고 추가함."
 }

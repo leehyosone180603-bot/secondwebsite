@@ -5,3 +5,6 @@
 | 2026-12-10 | zodiac-fortune-2027 | 2027 정미년, 좋은 띠·조심할 띠는? (12띠 한눈에) | 19.2초 | https://healthfortune.co.kr/posts/zodiac-fortune-2027.html |
 | 2026-12-10 | sheep-fortune-2027 | 2027 양띠, 내 띠 해인데 왜 삼재? (67·79·91·03년생) | 18.6초 | https://healthfortune.co.kr/posts/sheep-fortune-2027.html |
 | 2026-12-10 | horse-fortune-2027 | 2027 말띠, 정말 대박띠? 오미 육합의 해 (66·78·90·02년생) | 19.0초 | https://healthfortune.co.kr/posts/horse-fortune-2027.html |
+| 2026-12-11 | next-year-zodiac-fortune-rooster-2027 | 2027 닭띠, 꾸준함이 통하는 해 | 18.8s | https://healthfortune.co.kr/posts/next-year-zodiac-fortune-rooster-2027.html |
+| 2026-12-11 | zodiac-caution-match-rooster-2027 | 닭띠가 조심할 띠, 잘 맞는 띠 | 16.6s | https://healthfortune.co.kr/posts/zodiac-caution-match-rooster-2027.html |
+| 2026-12-11 | next-year-zodiac-fortune-monkey-2027 | 2027 원숭이띠, 실속 챙기는 해 | 18.8s | https://healthfortune.co.kr/posts/next-year-zodiac-fortune-monkey-2027.html |
