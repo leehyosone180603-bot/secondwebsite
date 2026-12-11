@@ -126,6 +126,23 @@ function buildBody(blocks, photos) {
   return out.join("\n");
 }
 
+/* 복주머니 좋아요 CTA (운세 글용) — 더블클릭/더블탭 시 반응 + 방문분석 이벤트 */
+function bokCtaHtml() {
+  return `        <div class="bok-like" style="text-align:center;margin:48px 0 8px">
+          <p style="font-size:1.25rem;font-weight:800;color:#a3121d;margin:0 0 12px">복주머니를 두번 누르고 복 받아가세요</p>
+          <img src="/assets/img/bokjumeoni.png" alt="복주머니" width="160" height="176" id="bokBtn" style="cursor:pointer;transition:transform .2s;user-select:none;-webkit-user-select:none" loading="lazy" draggable="false">
+          <p id="bokMsg" style="margin-top:8px;color:#c8901a;font-weight:800;visibility:hidden">🎉 복 받으셨어요! 🎉</p>
+        </div>
+        <script>
+        (function(){
+          var b=document.getElementById('bokBtn'),m=document.getElementById('bokMsg');if(!b)return;
+          function pop(){b.style.transform='scale(1.2) rotate(-6deg)';setTimeout(function(){b.style.transform='';},250);if(m)m.style.visibility='visible';try{localStorage.setItem('bok_'+location.pathname,'1');}catch(e){}try{if(window.hfAnalytics&&window.hfAnalytics.event)window.hfAnalytics.event('bok_like');else if(window.hfTrack)window.hfTrack('bok_like');document.dispatchEvent(new CustomEvent('bok_like'));}catch(e){}}
+          b.addEventListener('dblclick',pop);
+          var lt=0;b.addEventListener('touchend',function(e){var n=Date.now();if(n-lt<300){e.preventDefault();pop();}lt=n;},{passive:false});
+        })();
+        </script>`;
+}
+
 function pageHtml(a, photos) {
   const CATNAMES = { food: "건강음식", info: "건강정보", calc: "나이·날짜 계산기", life: "생활·정책", ent: "연예·인물", fortune: "운세·심리", exercise: "건강운동", diet: "다이어트", disease: "질환·병" };
   const catName = CATNAMES[a.category] || "건강정보";
@@ -185,6 +202,7 @@ ${ogImage ? `  <meta property="og:image" content="${ogImage}">\n` : ""}
 ${ageWidget}
       <div class="article__body">
 ${buildBody(parseBlocks(a.bodyMd), photos)}
+${a.bokLikeCTA ? bokCtaHtml() : ""}
       </div>
 
 ${ageHub}      <div class="article__nav"><a class="btn" href="/category.html?cat=${esc(a.category || "info")}">‹ ${catName} 더 보기</a></div>
