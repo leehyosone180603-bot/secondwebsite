@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "tojeong-secret-2027-how-to",
+    title: "2027 토정비결 보는 법과 주의점, 사주와 뭐가 다를까",
+    summary: "2027 정미년 토정비결을 보는 법, 사주와의 차이, 매년 다시 봐야 하는 이유까지 정리했어요. 재미로 보는 전통 민속.",
+    category: "fortune",
+    date: "2026-12-11",
+    url: "/posts/tojeong-secret-2027-how-to.html",
+    image: "/img/tojeong-secret-2027-how-to-1.jpg",
+  },
+  {
     id: "next-year-zodiac-fortune-pig-2027",
     title: "내년 돼지띠운세, 2027 정미년 총운·금전·애정·건강",
     summary: "내년 돼지띠운세를 2027 정미년 기준 총운·금전·애정·건강으로 정리했어요. 돼지띠가 조심할 점과 잘 맞는 띠까지. 재미로 보는 신년운세.",
