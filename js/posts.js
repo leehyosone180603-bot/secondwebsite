@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "star-sign-vs-zodiac-fortune",
+    title: "별자리 운세와 띠 운세 차이, 뭘 봐야 할까",
+    summary: "별자리 운세와 띠 운세의 기준 차이(양력·음력, 서양·동양)와 각각 어떻게 참고하면 좋은지 정리했어요. 재미용.",
+    category: "fortune",
+    date: "2026-12-11",
+    url: "/posts/star-sign-vs-zodiac-fortune.html",
+    image: "/img/star-sign-vs-zodiac-fortune-1.jpg",
+  },
+  {
     id: "newyear-fortune-order-2027",
     title: "2027 신년운세 보는 순서, 삼재부터 방향까지 한 번에",
     summary: "2027 신년운세를 뭐부터 봐야 할지 순서로 정리했어요. 띠·삼재→나이·방향→토정비결·별자리. 재미로 보는 전통 풍속.",
