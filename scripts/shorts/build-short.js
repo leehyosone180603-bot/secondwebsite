@@ -35,6 +35,10 @@ function bgDataUri(file){
   try { return "data:image/jpeg;base64," + fs.readFileSync(file).toString("base64"); }
   catch(e){ return null; }
 }
+function pngDataUri(file){
+  try { return "data:image/png;base64," + fs.readFileSync(file).toString("base64"); }
+  catch(e){ return null; }
+}
 
 function sceneHTML(s, idx, total, srcNote){
   const dots = Array.from({length: total},(_,i)=>`<span class="dot ${i===idx?'on':''}"></span>`).join("");
@@ -42,6 +46,7 @@ function sceneHTML(s, idx, total, srcNote){
   const accent = s.accent;
   let center = "";
   if (s.big) center += `<div class="emoji">${s.big}</div>`;
+  if (s.bok) { const bi = pngDataUri(path.join(ROOT,"assets","img","bokjumeoni.png")); if (bi) center += `<img class="bok" src="${bi}" alt="복주머니">`; }
   if (s.title) center += `<h1${s.titleSize?` style="font-size:${s.titleSize}px"`:""}>${(Array.isArray(s.title)?s.title:[s.title]).map(esc).join("<br>")}</h1>`;
   if (s.stat) center += `<div class="stat"><span class="num">${esc(s.stat)}</span><span class="statsub">${esc(s.statsub||"")}</span></div>`;
   if (s.sub) center += `<p class="sub">${esc(s.sub)}</p>`;
@@ -62,6 +67,10 @@ function sceneHTML(s, idx, total, srcNote){
   .kicker{display:inline-block;align-self:flex-start;background:${accent};color:#0b1220;font-weight:800;font-size:40px;line-height:1;padding:20px 34px;border-radius:999px;letter-spacing:-1px;box-shadow:0 10px 34px rgba(0,0,0,.5)}
   .center{flex:1;display:flex;flex-direction:column;justify-content:center;gap:40px}
   .emoji{font-size:180px;line-height:1;text-align:left;filter:drop-shadow(0 8px 24px rgba(0,0,0,.6))}
+  .bok{width:560px;height:auto;align-self:center;margin:4px auto 10px;filter:drop-shadow(0 16px 46px rgba(0,0,0,.7))}
+  body.bokscene .center{text-align:center;align-items:center}
+  body.bokscene .kicker{align-self:center}
+  body.bokscene h1{letter-spacing:-2px}
   h1{font-weight:900;font-size:118px;line-height:1.12;letter-spacing:-3px;text-shadow:0 6px 30px rgba(0,0,0,.85),0 2px 8px rgba(0,0,0,.9)}
   .sub{font-size:58px;font-weight:700;color:#f1f5f9;letter-spacing:-1.5px;line-height:1.35;text-shadow:0 3px 18px rgba(0,0,0,.9)}
   .url{font-size:60px;font-weight:900;color:#fff;letter-spacing:-1px;background:${accent};border-radius:26px;padding:28px 40px;align-self:flex-start;box-shadow:0 10px 34px rgba(0,0,0,.5)}
@@ -77,7 +86,7 @@ function sceneHTML(s, idx, total, srcNote){
   .brand{position:absolute;left:90px;bottom:80px;font-size:40px;font-weight:800;color:#e2e8f0;letter-spacing:-1px;text-shadow:0 2px 12px rgba(0,0,0,.9)}.brand b{color:#fff}
   .dots{position:absolute;right:90px;bottom:84px;display:flex;gap:16px}.dot{width:20px;height:20px;border-radius:50%;background:#ffffff55}.dot.on{background:${accent};width:52px;border-radius:12px}
   .src{position:absolute;left:90px;top:84px;font-size:34px;color:#e2e8f0;font-weight:600;text-shadow:0 2px 10px rgba(0,0,0,.9)}
-  </style></head><body>
+  </style></head><body class="${s.bok?'bokscene':''}">
   <div class="src">${esc(s.srcNote||srcNote)}</div>
   <div class="wrap"><span class="kicker">${esc(s.kicker||"")}</span><div class="center">${center}</div></div>
   <div class="brand"><b>건강흐름</b> healthfortune.co.kr</div>
