@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "ahopsu-age-2027-truth",
+    title: "2027 아홉수 나이, 꼭 조심해야 할까",
+    summary: "아홉수의 뜻과 2027년 아홉수에 해당하는 나이, 속설을 어떻게 받아들이면 좋은지 정리했어요. 재미로 보는 전통 속설.",
+    category: "fortune",
+    date: "2026-12-11",
+    url: "/posts/ahopsu-age-2027-truth.html",
+    image: "/img/ahopsu-age-2027-truth-1.jpg",
+  },
+  {
     id: "2027-health-caution-zodiac",
     title: "2027년, 몸과 마음을 더 돌보면 좋은 띠 (소·양·개·쥐)",
     summary: "2027 정미년(붉은 양), 전통 명리로 보아 유독 쉼과 자기돌봄이 필요하다는 소·양·개·쥐띠. 겁주려는 글이 아니라, 한 해를 건강하게 보내는 생활 습관을 따뜻하게 정리했습니다.",
