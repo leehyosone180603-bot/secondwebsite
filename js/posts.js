@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "night-calf-cramps-causes-relief-magnesium-when-to-see-doctor",
+    title: "자다가 종아리 쥐 나는 이유, 겨울밤 바로 푸는 법과 마그네슘 효과·병원 가야 할 신호",
+    summary: "자다가 종아리 쥐가 나는 야간 다리 경련의 원인, 쥐 났을 때 바로 푸는 법, 자기 전 예방 스트레칭, 마그네슘 효과와 병원 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-12",
+    url: "/posts/night-calf-cramps-causes-relief-magnesium-when-to-see-doctor.html",
+    image: "/img/night-calf-cramps-causes-relief-magnesium-when-to-see-doctor-1.jpg",
+  },
+  {
     id: "scaling-health-insurance-age-19-once-a-year-expires-december",
     title: "스케일링 건강보험 나이 만 19세, 연 1회 혜택 12월 31일 소멸 전 확인할 것",
     summary: "스케일링 건강보험은 만 19세 이상 연 1회, 1월 1일~12월 31일 기준으로 적용됩니다. 생일 기준 대상 계산법, 본인부담금, 올해 받았는지 확인하는 법을 정리했습니다.",

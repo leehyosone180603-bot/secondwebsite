@@ -1,6 +1,7 @@
 /* 일본어 건강 미러 글 레지스트리 (factory-publish-ja.js 가 자동 갱신) */
 (function (root) {
   var JA_POSTS = [
+    { id: "night-calf-cramps-causes-relief-magnesium-when-to-see-doctor", title: "寝ているとふくらはぎがつる理由とすぐほぐす方法、マグネシウムの効果まで", summary: "夜間の足のけいれん(こむら返り)の原因、つったときにすぐほぐす方法、寝る前の予防ストレッチ、マグネシウムの効果と受診の目安をまとめました。", category: "info", date: "2026-12-12", url: "/ja/posts/night-calf-cramps-causes-relief-magnesium-when-to-see-doctor.html", image: "/img/night-calf-cramps-causes-relief-magnesium-when-to-see-doctor-1.jpg" },
     { id: "day-master-10-types-saju", title: "日干でわかる10タイプの性質｜四柱推命の基本", summary: "四柱推命で「自分自身」を表す日干（甲乙丙丁戊己庚辛壬癸）10タイプの性質を日本語で一覧に。自分の日干は無料計算ですぐ分かります。娯楽・参考用。", category: "info", date: "2026-12-09", url: "/ja/posts/day-master-10-types-saju.html", image: "" },
     { id: "saju-what-is-vs-kyusei-kigaku", title: "四柱推命（サジュ）とは？九星気学との違いと見方", summary: "韓国でも人気の四柱推命（サジュ）とは何か、日本でなじみのある九星気学との違い、何が分かるのかを日本語でやさしく解説。無料で自分の四柱も計算できます。", category: "info", date: "2026-12-09", url: "/ja/posts/saju-what-is-vs-kyusei-kigaku.html", image: "" },
     { id: "year-2027-jeongmi-saju", title: "2027年は丁未（ひのと ひつじ）の年｜四柱推命で見る全体の流れ", summary: "2027年は丁未（ひのと・ひつじ）の年。干支の意味、五行から見た一年のテーマ、過ごし方のヒントを四柱推命の視点で日本語でまとめました。娯楽・参考用。", category: "info", date: "2026-12-09", url: "/ja/posts/year-2027-jeongmi-saju.html", image: "" },

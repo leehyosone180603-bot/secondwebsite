@@ -1,21 +1,21 @@
-# X 게시 예정 — 2026-12-09
+# X 게시 예정 — 2026-12-12
 
-_대기 222건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初回リプ)** 을 직접 달아 링크를 넣으세요._
+_대기 224건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初回リプ)** 을 직접 달아 링크를 넣으세요._
 
-## 07:30 JST · jeonripseon-good-5foods (B)
+## 09:00 JST · electric-blanket-low-temperature-burn-symptoms (B)
 
 **본문:**
 
 ```
-実は逆効果かも？前立腺によい食べ物
+実は逆効果かも？電気毛布
 
-✅ 朝の食卓に加熱したトマト
-✅ 肉中心の食事から魚と野菜の比重を少しず…
-✅ 長く座ったままの習慣を減らし
+✅ 素肌が直接当たらないよう
+✅ 寝るときはおやすみ・予約モードやタイマーを使い
+✅ 温度は「強」より「弱〜中」にし
 
 あとで見返せるように保存推奨📌
-今日からできるものを一つ選んでみてください。
-あなたはどれから試しますか？
+気になるサインが続くときは、無理せず医師にご相談ください。
+あなたはいくつ当てはまりましたか？
 
 #健康 #健康情報
 ```
@@ -24,23 +24,23 @@ _대기 222건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初�
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/jeonripseon-good-5foods.html?utm_source=x&utm_medium=social&utm_campaign=jeonripseon-good-5foods&utm_content=reply_b
+https://healthfortune.co.kr/ja/posts/electric-blanket-low-temperature-burn-symptoms.html?utm_source=x&utm_medium=social&utm_campaign=electric-blanket-low-temperature-burn-symptoms&utm_content=reply_b
 ```
 
-이미지: `social/x/jeonripseon-good-5foods/card.png` · 대체텍스트: この記事のポイント：朝の食卓に加熱したトマト、肉中心の食事から魚と野菜の比重を少しず…、長く座ったままの習慣を減らし。健康フロー。
+이미지: `social/x/electric-blanket-low-temperature-burn-symptoms/card.png` · 대체텍스트: セルフチェック：素肌が直接当たらないよう、寝るときはおやすみ・予約モードやタイマ…、温度は「強」より「弱〜中」にし、マットを折ったまま使ったり、購入・使用前に安全認証の表示を確認しま…。当てはまる数を確認。健康フロー。
 
 ---
 
-## 12:10 JST · jwijeot-causes-removal (B)
+## 12:10 JST · winter-morning-blood-pressure-high-reasons (B)
 
 **본문:**
 
 ```
-実は逆効果かも？首いぼ
+冬、知っておきたい3つのポイント
 
-✅ 皮膚の摩擦
-✅ 加齢
-✅ 遺伝的な影響
+✅ 冬の朝の血圧は、起床時の交感神経
+✅ 家で測るときは起床後1時間以内・排尿後
+✅ 家庭血圧は135/85mmHg以上を高血圧…
 
 あとで見返せるように保存推奨📌
 今日からできるものを一つ選んでみてください。
@@ -53,83 +53,80 @@ https://healthfortune.co.kr/ja/posts/jeonripseon-good-5foods.html?utm_source=x&u
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/jwijeot-causes-removal.html?utm_source=x&utm_medium=social&utm_campaign=jwijeot-causes-removal&utm_content=reply_b
+https://healthfortune.co.kr/ja/posts/winter-morning-blood-pressure-high-reasons.html?utm_source=x&utm_medium=social&utm_campaign=winter-morning-blood-pressure-high-reasons&utm_content=reply_b
 ```
 
-이미지: `social/x/jwijeot-causes-removal/card.png` · 대체텍스트: この記事のポイント：皮膚の摩擦、加齢、遺伝的な影響、肥満、ホルモンの変化／妊娠、糖尿病。健康フロー。
+이미지: `social/x/winter-morning-blood-pressure-high-reasons/card.png` · 대체텍스트: この記事のポイント：冬の朝の血圧は、起床時の交感神経、家で測るときは起床後1時間以内・排尿後、家庭血圧は135/85mmHg以上を高…。健康フロー。
 
 ---
 
-## 15:30 JST · meong-bruise-causes-remedy (B)
+## 15:30 JST · kbeauty-korean-skin-habits (A)
 
 **본문:**
 
 ```
-実は逆効果かも？あざ
+韓国人の肌はなぜきれい？毎日の生活習慣7つ
 
-✅ 運動中の強い圧迫や、重い物を持ったとき…
-✅ 年齢を重ねて皮膚と血管が弱くなったとき
-✅ ビタミンC・ビタミンKが不足していたり
+✅ [ ] 1日の中で、水やお茶などをこま…
+✅ [ ] 寝る時刻と起きる時刻がだいた…
+✅ [ ] 睡眠時間をおおむね6〜8時間ほど…
 
-あとで見返せるように保存推奨📌
-今日からできるものを一つ選んでみてください。
-あなたはどれから試しますか？
+気になるサインが続くときは、無理せず医師にご相談ください。
+あなたはいくつ当てはまりましたか？
 
-#健康 #健康情報
+#韓国コスメ #インナーケア
 ```
 
 ⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/meong-bruise-causes-remedy.html?utm_source=x&utm_medium=social&utm_campaign=meong-bruise-causes-remedy&utm_content=reply_b
+https://healthfortune.co.kr/ja/posts/kbeauty-korean-skin-habits.html?utm_source=x&utm_medium=social&utm_campaign=kbeauty-korean-skin-habits&utm_content=reply_a
 ```
 
-이미지: `social/x/meong-bruise-causes-remedy/card.png` · 대체텍스트: この記事のポイント：運動中の強い圧迫や、重い物を持ったとき…、年齢を重ねて皮膚と血管が弱くなったとき、ビタミンC・ビタミンKが不足していたり。健康フロー。
+이미지: `social/x/kbeauty-korean-skin-habits/card.png` · 대체텍스트: セルフチェック：[ ] 1日の中で、水やお茶などをこま…、[ ] 寝る時刻と起きる時刻がだいたい…、[ ] 睡眠時間をおおむね6〜8時間ほ…、[ ] 毎食、野菜を何かしら取り入れて…、[ ] 発酵食品（みそ・納豆・キムチ、[ ] 外出時は季節を問わず日焼け止め…。当てはまる数を確認。健康フロー。
 
 ---
 
-## 18:30 JST · naengbangbyeong-early-4symptoms (B)
+## 18:30 JST · kbeauty-skincare-order (A)
 
 **본문:**
 
 ```
-冷房病の初期症状4つ？
+今すぐできる韓国式スキンケア6つのチェック
 
-✅ エアコンの風が体に直接当たらないよう
-✅ 最低2時間ごとに5分ずつ換気して酸素を…
-✅ 冷たい飲み物の代わりにぬるま湯や温かい…
+✅ [ ] 洗顔後、化粧水をつけるまでに数…
+✅ [ ] クリームを塗ってから化粧水…
+✅ [ ] 化粧水をコットンでさっと一度ふ…
 
-あとで見返せるように保存推奨📌
-今日からできるものを一つ選んでみてください。
-あなたはどれから試しますか？
+気になるサインが続くときは、無理せず医師にご相談ください。
+あなたはいくつ当てはまりましたか？
 
-#健康 #健康情報
+#韓国コスメ #インナーケア
 ```
 
 ⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/naengbangbyeong-early-4symptoms.html?utm_source=x&utm_medium=social&utm_campaign=naengbangbyeong-early-4symptoms&utm_content=reply_b
+https://healthfortune.co.kr/ja/posts/kbeauty-skincare-order.html?utm_source=x&utm_medium=social&utm_campaign=kbeauty-skincare-order&utm_content=reply_a
 ```
 
-이미지: `social/x/naengbangbyeong-early-4symptoms/card.png` · 대체텍스트: この記事のポイント：エアコンの風が体に直接当たらないよう、最低2時間ごとに5分ずつ換気して酸素を…、冷たい飲み物の代わりにぬるま湯や温かい…。健康フロー。
+이미지: `social/x/kbeauty-skincare-order/card.png` · 대체텍스트: セルフチェック：[ ] 洗顔後、化粧水をつけるまでに数…、[ ] クリームを塗ってから化粧水をつ…、[ ] 化粧水をコットンでさっと一度ふ…、[ ] 乳液やクリームを省略する日が多い、[ ] 朝も夜もまったく同じアイテム、[ ] 肌がつっぱるのに。当てはまる数を確認。健康フロー。
 
 ---
 
-## 21:00 JST · national-health-checkup-year-end-missed (B)
+## 21:00 JST · late-flu-vaccine-december-effect-2026 (A)
 
 **본문:**
 
 ```
-今すぐできる国の健康診断5つのポイント
+今すぐできるインフルエンザ3つのポイント
 
-✅ 12月に予約が集中する理由と
-✅ 国の健康診断を年末までに受けられないと…
-✅ 受け損ねたら、翌年1月の「未受診者追加…
+✅ ワクチンは接種から約2週間で抗体ができるとされ
+✅ 韓国の2026-2027シーズンの国の予防接種は202…
+✅ 生後6か月〜9歳未満で初めて受ける子は2回接種が必要
 
-あとで見返せるように保存推奨📌
 今日からできるものを一つ選んでみてください。
 あなたはどれから試しますか？
 
@@ -140,10 +137,10 @@ https://healthfortune.co.kr/ja/posts/naengbangbyeong-early-4symptoms.html?utm_so
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/national-health-checkup-year-end-missed.html?utm_source=x&utm_medium=social&utm_campaign=national-health-checkup-year-end-missed&utm_content=reply_b
+https://healthfortune.co.kr/ja/posts/late-flu-vaccine-december-effect-2026.html?utm_source=x&utm_medium=social&utm_campaign=late-flu-vaccine-december-effect-2026&utm_content=reply_a
 ```
 
-이미지: `social/x/national-health-checkup-year-end-missed/card.png` · 대체텍스트: この記事のポイント：12月に予約が集中する理由と、国の健康診断を年末までに受けられないと…、受け損ねたら、翌年1月の「未受診者追加…、がん検診も繰り越せる?、検診前日の準備物と注意点。健康フロー。
+이미지: `social/x/late-flu-vaccine-december-effect-2026/card.png` · 대체텍스트: この記事のポイント：ワクチンは接種から約2週間で抗体ができ…、韓国の2026-2027シーズンの国の…、生後6か月〜9歳未満で初めて受ける子は…。健康フロー。
 
 ---
 
