@@ -8,3 +8,6 @@
 | 2026-12-11 | next-year-zodiac-fortune-rooster-2027 | 2027 닭띠, 꾸준함이 통하는 해 | 18.8s | https://healthfortune.co.kr/posts/next-year-zodiac-fortune-rooster-2027.html |
 | 2026-12-11 | zodiac-caution-match-rooster-2027 | 닭띠가 조심할 띠, 잘 맞는 띠 | 16.6s | https://healthfortune.co.kr/posts/zodiac-caution-match-rooster-2027.html |
 | 2026-12-11 | next-year-zodiac-fortune-monkey-2027 | 2027 원숭이띠, 실속 챙기는 해 | 18.8s | https://healthfortune.co.kr/posts/next-year-zodiac-fortune-monkey-2027.html |
+| 2026-12-12 | soneomneun-good-days-2027 | 이사·결혼 날짜, 손없는날이 뭐길래? (2027) | 24.6s | https://healthfortune.co.kr/posts/soneomneun-good-days-2027.html |
+| 2026-12-12 | ahopsu-age-2027-truth | 아홉수엔 조심해라, 진짜일까? (2027) | 24.6s | https://healthfortune.co.kr/posts/ahopsu-age-2027-truth.html |
+| 2026-12-12 | star-sign-vs-zodiac-fortune | 별자리 운세 vs 띠 운세, 뭐가 다를까? | 24.6s | https://healthfortune.co.kr/posts/star-sign-vs-zodiac-fortune.html |
