@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "marriage-age-18-parental-consent-until-19-by-birth-year-2027",
+    title: "결혼 가능 나이 만 18세, 부모 동의는 언제까지? 2027년 출생연도별 기준과 혼인신고 서류",
+    summary: "결혼 가능 나이는 민법상 만 18세, 만 19세 전에는 부모 동의가 필요합니다. 2026·2027년 몇 년생부터 가능한지, 혼인신고 서류·성년 증인 2명·성년의제 범위까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-12",
+    url: "/posts/marriage-age-18-parental-consent-until-19-by-birth-year-2027.html",
+    image: "/img/marriage-age-18-parental-consent-until-19-by-birth-year-2027-1.jpg",
+  },
+  {
     id: "heating-sickness-symptoms-headache-dry-eyes-prevention",
     title: "난방병 증상, 사무실만 오면 두통·눈 따가움? 원인 3가지와 온도·습도·환기 예방법",
     summary: "난방병 증상은 두통, 눈·목 따가움, 피부 건조, 나른함이며 장소를 벗어나면 줄어드는 것이 감기와 다릅니다. 원인 3가지와 실내 온도 18~20℃·습도 40~60%·환기 요령, 병원 가야 할 신호를 정리했습니다.",
