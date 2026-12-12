@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "scaling-health-insurance-age-19-once-a-year-expires-december",
+    title: "스케일링 건강보험 나이 만 19세, 연 1회 혜택 12월 31일 소멸 전 확인할 것",
+    summary: "스케일링 건강보험은 만 19세 이상 연 1회, 1월 1일~12월 31일 기준으로 적용됩니다. 생일 기준 대상 계산법, 본인부담금, 올해 받았는지 확인하는 법을 정리했습니다.",
+    category: "calc",
+    date: "2026-12-12",
+    url: "/posts/scaling-health-insurance-age-19-once-a-year-expires-december.html",
+    image: "/img/scaling-health-insurance-age-19-once-a-year-expires-december-1.jpg",
+  },
+  {
     id: "ipchun-direction-2027",
     title: "2027 입춘·대장군방·삼살방, 올해 피하면 좋은 방향",
     summary: "2027 정미년 입춘·설날 날짜와 대장군방·삼살방 방향, 이사·공사에 참고하는 법을 정리했어요. 재미로 보는 전통 풍속.",
