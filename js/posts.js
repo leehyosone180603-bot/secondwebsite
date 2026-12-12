@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "parent-benefit-age-0-1-months-by-birth-year-2027",
+    title: "부모급여 나이 기준, 만 0세·1세는 개월 수로 갈린다? 출생연도별 계산과 2027 개편",
+    summary: "부모급여 나이 기준은 생일이 아닌 개월 수로 갈립니다. 0~11개월 월 100만 원, 12~23개월 월 50만 원 구간을 출생연도별로 계산하고, 어린이집 차액·60일 신청 기한·2027 아이맞이지원금 개편까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-13",
+    url: "/posts/parent-benefit-age-0-1-months-by-birth-year-2027.html",
+    image: "/img/parent-benefit-age-0-1-months-by-birth-year-2027-1.jpg",
+  },
+  {
     id: "gout-attack-first-aid-year-end-drinking-big-toe-swelling",
     title: "통풍 발작 응급처치, 송년회 다음 날 엄지발가락이 붓는다면? 냉찜질·병원 갈 신호·재발 막는 법",
     summary: "통풍 발작은 밤사이 엄지발가락이 빨갛게 붓고 극심하게 아픈 것이 특징입니다. 연말 맥주·안주가 위험한 이유, 냉찜질·거상 등 집에서 하는 응급처치, 응급실 가야 할 신호와 요산저하제 복용 원칙을 정리했습니다.",
