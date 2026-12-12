@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "ipchun-direction-2027",
+    title: "2027 입춘·대장군방·삼살방, 올해 피하면 좋은 방향",
+    summary: "2027 정미년 입춘·설날 날짜와 대장군방·삼살방 방향, 이사·공사에 참고하는 법을 정리했어요. 재미로 보는 전통 풍속.",
+    category: "fortune",
+    date: "2026-12-12",
+    url: "/posts/ipchun-direction-2027.html",
+    image: "/img/ipchun-direction-2027-1.jpg",
+  },
+  {
     id: "soneomneun-good-days-2027",
     title: "2027 손없는날 총정리, 이사·결혼 길일 보는 법",
     summary: "손없는날의 뜻과 2027년 음력 기준 손없는날, 이사·결혼에 참고하는 법을 정리했어요. 재미로 보는 전통 풍속.",
