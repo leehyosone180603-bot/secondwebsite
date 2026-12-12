@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "sme-employee-income-tax-reduction-youth-age-34-military-2026",
+    title: "중소기업 취업자 소득세 감면 나이, 만 34세 넘어도 군 복무 빼면 가능? 2026 기준과 2027 변경",
+    summary: "중소기업 취업자 소득세 감면은 근로계약일 기준 만 15~34세, 군 복무 기간은 최대 6년 차감합니다. 90%·5년·연 200만 원 한도, 제외 대상, 경정청구, 2027년 변경 내용까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-12",
+    url: "/posts/sme-employee-income-tax-reduction-youth-age-34-military-2026.html",
+    image: "/img/sme-employee-income-tax-reduction-youth-age-34-military-2026-1.jpg",
+  },
+  {
     id: "night-calf-cramps-causes-relief-magnesium-when-to-see-doctor",
     title: "자다가 종아리 쥐 나는 이유, 겨울밤 바로 푸는 법과 마그네슘 효과·병원 가야 할 신호",
     summary: "자다가 종아리 쥐가 나는 야간 다리 경련의 원인, 쥐 났을 때 바로 푸는 법, 자기 전 예방 스트레칭, 마그네슘 효과와 병원 가야 할 신호를 정리했습니다.",
