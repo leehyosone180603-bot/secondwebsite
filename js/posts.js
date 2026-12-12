@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "heating-sickness-symptoms-headache-dry-eyes-prevention",
+    title: "난방병 증상, 사무실만 오면 두통·눈 따가움? 원인 3가지와 온도·습도·환기 예방법",
+    summary: "난방병 증상은 두통, 눈·목 따가움, 피부 건조, 나른함이며 장소를 벗어나면 줄어드는 것이 감기와 다릅니다. 원인 3가지와 실내 온도 18~20℃·습도 40~60%·환기 요령, 병원 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-12",
+    url: "/posts/heating-sickness-symptoms-headache-dry-eyes-prevention.html",
+    image: "/img/heating-sickness-symptoms-headache-dry-eyes-prevention-1.jpg",
+  },
+  {
     id: "sme-employee-income-tax-reduction-youth-age-34-military-2026",
     title: "중소기업 취업자 소득세 감면 나이, 만 34세 넘어도 군 복무 빼면 가능? 2026 기준과 2027 변경",
     summary: "중소기업 취업자 소득세 감면은 근로계약일 기준 만 15~34세, 군 복무 기간은 최대 6년 차감합니다. 90%·5년·연 200만 원 한도, 제외 대상, 경정청구, 2027년 변경 내용까지 정리했습니다.",

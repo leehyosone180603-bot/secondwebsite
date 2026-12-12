@@ -1,6 +1,7 @@
 /* 일본어 건강 미러 글 레지스트리 (factory-publish-ja.js 가 자동 갱신) */
 (function (root) {
   var JA_POSTS = [
+    { id: "heating-sickness-symptoms-headache-dry-eyes-prevention", title: "暖房病の症状、オフィスに行くと頭痛・目の乾き?原因3つと温度・湿度・換気の予防法", summary: "暖房病の症状は頭痛、目・のどの乾き、肌の乾燥、だるさで、その場所を離れると和らぐのが風邪との違いです。原因3つと室温18〜20℃・湿度40〜60%・換気のコツ、受診の目安をまとめました。", category: "info", date: "2026-12-12", url: "/ja/posts/heating-sickness-symptoms-headache-dry-eyes-prevention.html", image: "/img/heating-sickness-symptoms-headache-dry-eyes-prevention-1.jpg" },
     { id: "night-calf-cramps-causes-relief-magnesium-when-to-see-doctor", title: "寝ているとふくらはぎがつる理由とすぐほぐす方法、マグネシウムの効果まで", summary: "夜間の足のけいれん(こむら返り)の原因、つったときにすぐほぐす方法、寝る前の予防ストレッチ、マグネシウムの効果と受診の目安をまとめました。", category: "info", date: "2026-12-12", url: "/ja/posts/night-calf-cramps-causes-relief-magnesium-when-to-see-doctor.html", image: "/img/night-calf-cramps-causes-relief-magnesium-when-to-see-doctor-1.jpg" },
     { id: "day-master-10-types-saju", title: "日干でわかる10タイプの性質｜四柱推命の基本", summary: "四柱推命で「自分自身」を表す日干（甲乙丙丁戊己庚辛壬癸）10タイプの性質を日本語で一覧に。自分の日干は無料計算ですぐ分かります。娯楽・参考用。", category: "info", date: "2026-12-09", url: "/ja/posts/day-master-10-types-saju.html", image: "" },
     { id: "saju-what-is-vs-kyusei-kigaku", title: "四柱推命（サジュ）とは？九星気学との違いと見方", summary: "韓国でも人気の四柱推命（サジュ）とは何か、日本でなじみのある九星気学との違い、何が分かるのかを日本語でやさしく解説。無料で自分の四柱も計算できます。", category: "info", date: "2026-12-09", url: "/ja/posts/saju-what-is-vs-kyusei-kigaku.html", image: "" },
