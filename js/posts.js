@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "youth-culture-pass-2027-age-19-34-by-birth-year-amount",
+    title: "2027 청년문화패스 나이 19~34세로 확대, 몇 년생까지? 금액·올해 지원금 사용기한 정리",
+    summary: "2027 청년문화패스 대상 나이가 19~34세로 넓어질 예정입니다. 출생연도별 대상, 수도권 10만·비수도권 15만 원 금액, 체육 추가, 2026년 지원금 12월 31일 사용기한까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-13",
+    url: "/posts/youth-culture-pass-2027-age-19-34-by-birth-year-amount.html",
+    image: "/img/youth-culture-pass-2027-age-19-34-by-birth-year-amount-1.jpg",
+  },
+  {
     id: "yuja-tea-benefits-daily-intake-sugar-vitamin-c",
     title: "유자차 효능, 감기 예방은 오해? 하루 적정량과 당류·비타민C 현실 정리",
     summary: "유자차 효능을 사실 위주로 정리했습니다. 감기 예방 근거는 부족하고, 차로 마시면 비타민C는 크게 줄어듭니다. 유자청 당류를 고려한 하루 1~2잔 적정량과 건강하게 마시는 법, 주의할 사람까지 확인하세요.",
