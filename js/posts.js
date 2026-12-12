@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "yuja-tea-benefits-daily-intake-sugar-vitamin-c",
+    title: "유자차 효능, 감기 예방은 오해? 하루 적정량과 당류·비타민C 현실 정리",
+    summary: "유자차 효능을 사실 위주로 정리했습니다. 감기 예방 근거는 부족하고, 차로 마시면 비타민C는 크게 줄어듭니다. 유자청 당류를 고려한 하루 1~2잔 적정량과 건강하게 마시는 법, 주의할 사람까지 확인하세요.",
+    category: "food",
+    date: "2026-12-13",
+    url: "/posts/yuja-tea-benefits-daily-intake-sugar-vitamin-c.html",
+    image: "/img/yuja-tea-benefits-daily-intake-sugar-vitamin-c-1.jpg",
+  },
+  {
     id: "marriage-age-18-parental-consent-until-19-by-birth-year-2027",
     title: "결혼 가능 나이 만 18세, 부모 동의는 언제까지? 2027년 출생연도별 기준과 혼인신고 서류",
     summary: "결혼 가능 나이는 민법상 만 18세, 만 19세 전에는 부모 동의가 필요합니다. 2026·2027년 몇 년생부터 가능한지, 혼인신고 서류·성년 증인 2명·성년의제 범위까지 정리했습니다.",
