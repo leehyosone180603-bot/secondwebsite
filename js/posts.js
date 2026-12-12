@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "gout-attack-first-aid-year-end-drinking-big-toe-swelling",
+    title: "통풍 발작 응급처치, 송년회 다음 날 엄지발가락이 붓는다면? 냉찜질·병원 갈 신호·재발 막는 법",
+    summary: "통풍 발작은 밤사이 엄지발가락이 빨갛게 붓고 극심하게 아픈 것이 특징입니다. 연말 맥주·안주가 위험한 이유, 냉찜질·거상 등 집에서 하는 응급처치, 응급실 가야 할 신호와 요산저하제 복용 원칙을 정리했습니다.",
+    category: "info",
+    date: "2026-12-13",
+    url: "/posts/gout-attack-first-aid-year-end-drinking-big-toe-swelling.html",
+    image: "/img/gout-attack-first-aid-year-end-drinking-big-toe-swelling-1.jpg",
+  },
+  {
     id: "youth-culture-pass-2027-age-19-34-by-birth-year-amount",
     title: "2027 청년문화패스 나이 19~34세로 확대, 몇 년생까지? 금액·올해 지원금 사용기한 정리",
     summary: "2027 청년문화패스 대상 나이가 19~34세로 넓어질 예정입니다. 출생연도별 대상, 수도권 10만·비수도권 15만 원 금액, 체육 추가, 2026년 지원금 12월 31일 사용기한까지 정리했습니다.",
