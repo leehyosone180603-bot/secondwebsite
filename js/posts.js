@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "youth-future-savings-age-criteria-military-deduction-2027-by-birth-year",
+    title: "청년미래적금 나이 기준, 만 34세 넘어도 가입될까? 계좌 개설일 계산과 군 복무 6년 차감·2027 출생연도별 정리",
+    summary: "청년미래적금 나이는 계좌 개설일 기준 만 19~34세이며 병역 기간을 최대 6년 빼 줍니다. 2027년 1992년생·2008년생 가입 가능 여부와 소득 조건까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-13",
+    url: "/posts/youth-future-savings-age-criteria-military-deduction-2027-by-birth-year.html",
+    image: "/img/youth-future-savings-age-criteria-military-deduction-2027-by-birth-year-1.jpg",
+  },
+  {
     id: "public-health-center-smoking-cessation-clinic-how-to-apply-free",
     title: "보건소 금연클리닉 신청 방법, 무료 상담·보조제와 병의원 금연치료 차이",
     summary: "보건소 금연클리닉 신청 방법을 3단계로 정리했습니다. 6개월 무료 1:1 상담과 금연보조제, 건강보험 병의원 금연치료의 본인부담·환급 구조, 금연상담전화 1544-9030 이용법까지 확인하세요.",
