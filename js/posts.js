@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "ktx-child-fare-age-6-13-infant-free-2027-by-birth-year",
+    title: "KTX 어린이 요금 나이, 만 6세·만 13세 기준과 유아 무료 조건 (2027 출생연도별 정리)",
+    summary: "KTX 어린이 요금은 만 6세 이상 13세 미만 50% 할인, 만 6세 미만 유아는 좌석 지정 시 75% 할인이고 좌석 없이 타면 보호자 1명당 1명 무료입니다. 2027년 출생연도별 구분과 경로 할인 조건을 정리했습니다.",
+    category: "calc",
+    date: "2026-12-14",
+    url: "/posts/ktx-child-fare-age-6-13-infant-free-2027-by-birth-year.html",
+    image: "/img/ktx-child-fare-age-6-13-infant-free-2027-by-birth-year-1.jpg",
+  },
+  {
     id: "sinusitis-vs-cold-difference-10-days-yellow-mucus-when-to-see-doctor",
     title: "축농증 감기 차이, 콧물 색보다 중요한 3가지 구별법과 병원 갈 신호",
     summary: "감기가 10일 넘게 낫지 않거나 좋아지다 다시 나빠진다면 축농증(부비동염)일 수 있습니다. 콧물 색의 오해, 알레르기 비염과의 차이, 병원 가야 할 신호와 코 세척 등 집에서 하는 관리법을 정리했습니다.",
