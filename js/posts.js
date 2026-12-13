@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "hpv-free-vaccine-age-2027-9-valent-women-12-26-boys-12-13-by-birth-year",
+    title: "HPV 무료접종 나이 2027 총정리: 9가 전환, 12~26세 여성·12~13세 남아 출생연도별 기준",
+    summary: "HPV 무료접종 나이를 출생연도로 정리했습니다. 2026년 2008~2014년생 여아·2014년생 남아·저소득 여성 기준과, 2027년 9가 전환·12~26세 전체 여성·12~13세 남아 확대 내용, 접종 횟수와 연말 마감 대상을 확인하세요.",
+    category: "calc",
+    date: "2026-12-14",
+    url: "/posts/hpv-free-vaccine-age-2027-9-valent-women-12-26-boys-12-13-by-birth-year.html",
+    image: "/img/hpv-free-vaccine-age-2027-9-valent-women-12-26-boys-12-13-by-birth-year-1.jpg",
+  },
+  {
     id: "cracked-heels-causes-winter-care-keratolytic-athletes-foot",
     title: "발뒤꿈치 갈라짐 원인, 겨울에 피 나는 이유와 각질 밀면 안 되는 까닭 (무좀 구별법)",
     summary: "겨울 발뒤꿈치 갈라짐 원인 3가지와 집에서 하는 보습 순서, 요소크림·바셀린 사용법, 각화형 무좀 구별법과 병원 가야 할 신호를 정리했습니다.",
