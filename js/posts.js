@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "sinusitis-vs-cold-difference-10-days-yellow-mucus-when-to-see-doctor",
+    title: "축농증 감기 차이, 콧물 색보다 중요한 3가지 구별법과 병원 갈 신호",
+    summary: "감기가 10일 넘게 낫지 않거나 좋아지다 다시 나빠진다면 축농증(부비동염)일 수 있습니다. 콧물 색의 오해, 알레르기 비염과의 차이, 병원 가야 할 신호와 코 세척 등 집에서 하는 관리법을 정리했습니다.",
+    category: "info",
+    date: "2026-12-14",
+    url: "/posts/sinusitis-vs-cold-difference-10-days-yellow-mucus-when-to-see-doctor.html",
+    image: "/img/sinusitis-vs-cold-difference-10-days-yellow-mucus-when-to-see-doctor-1.jpg",
+  },
+  {
     id: "sealant-health-insurance-age-18-molar-10-percent",
     title: "치아 홈메우기 나이 만 18세 이하, 2008년생은 언제까지? 건강보험 10%·대상 치아와 적기 정리",
     summary: "치아 홈메우기(실란트) 건강보험은 만 18세 이하, 충치 없는 영구치 큰어금니 최대 8개에 적용되고 본인부담은 10%입니다. 출생연도별 기한과 받기 좋은 시기, 관리법을 정리했습니다.",
