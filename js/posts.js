@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "hot-water-mat-vs-electric-blanket-electricity-cost-monthly-calculation",
+    title: "온수매트 전기장판 전기요금 비교, 한 달 얼마? 라벨 W 값으로 계산하는 법과 누진 구간",
+    summary: "온수매트와 전기장판 전기요금을 소비전력(W)×사용 시간으로 직접 계산하는 법, 누진 구간 영향, 요금 줄이는 사용 습관과 저온화상 주의점까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-13",
+    url: "/posts/hot-water-mat-vs-electric-blanket-electricity-cost-monthly-calculation.html",
+    image: "/img/hot-water-mat-vs-electric-blanket-electricity-cost-monthly-calculation-1.jpg",
+  },
+  {
     id: "youth-future-savings-age-criteria-military-deduction-2027-by-birth-year",
     title: "청년미래적금 나이 기준, 만 34세 넘어도 가입될까? 계좌 개설일 계산과 군 복무 6년 차감·2027 출생연도별 정리",
     summary: "청년미래적금 나이는 계좌 개설일 기준 만 19~34세이며 병역 기간을 최대 6년 빼 줍니다. 2027년 1992년생·2008년생 가입 가능 여부와 소득 조건까지 정리했습니다.",
