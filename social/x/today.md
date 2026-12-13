@@ -1,19 +1,18 @@
-# X 게시 예정 — 2026-12-12
+# X 게시 예정 — 2026-12-13
 
-_대기 230건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初回リプ)** 을 직접 달아 링크를 넣으세요._
+_대기 232건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初回リプ)** 을 직접 달아 링크를 넣으세요._
 
-## 09:00 JST · electric-blanket-low-temperature-burn-symptoms (B)
+## 09:00 JST · winter-ventilation-how-often-how-long (A)
 
 **본문:**
 
 ```
-実は逆効果かも？電気毛布
+実は逆効果かも？冬
 
-✅ 素肌が直接当たらないよう
-✅ 寝るときはおやすみ・予約モードやタイマーを使い
-✅ 温度は「強」より「弱〜中」にし
+✅ 換気のあいだは、赤ちゃんや高齢の方を別の部屋に移すか上…
+✅ 風邪・インフルエンザの方がいる家は
+✅ ガスコンロ・ストーブを使う家は
 
-あとで見返せるように保存推奨📌
 気になるサインが続くときは、無理せず医師にご相談ください。
 あなたはいくつ当てはまりましたか？
 
@@ -24,52 +23,23 @@ _대기 230건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初�
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/electric-blanket-low-temperature-burn-symptoms.html?utm_source=x&utm_medium=social&utm_campaign=electric-blanket-low-temperature-burn-symptoms&utm_content=reply_b
+https://healthfortune.co.kr/ja/posts/winter-ventilation-how-often-how-long.html?utm_source=x&utm_medium=social&utm_campaign=winter-ventilation-how-often-how-long&utm_content=reply_a
 ```
 
-이미지: `social/x/electric-blanket-low-temperature-burn-symptoms/card.png` · 대체텍스트: セルフチェック：素肌が直接当たらないよう、寝るときはおやすみ・予約モードやタイマ…、温度は「強」より「弱〜中」にし、マットを折ったまま使ったり、購入・使用前に安全認証の表示を確認しま…。当てはまる数を確認。健康フロー。
+이미지: `social/x/winter-ventilation-how-often-how-long/card.png` · 대체텍스트: セルフチェック：換気のあいだは、赤ちゃんや高齢の方を別…、風邪・インフルエンザの方がいる家は、ガスコンロ・ストーブを使う家は。当てはまる数を確認。健康フロー。
 
 ---
 
-## 12:10 JST · winter-morning-blood-pressure-high-reasons (B)
+## 12:10 JST · kbeauty-cica-centella (A)
 
 **본문:**
 
 ```
-冬、知っておきたい3つのポイント
+今すぐできるシカ6つのチェック
 
-✅ 冬の朝の血圧は、起床時の交感神経
-✅ 家で測るときは起床後1時間以内・排尿後
-✅ 家庭血圧は135/85mmHg以上を高血圧…
-
-あとで見返せるように保存推奨📌
-今日からできるものを一つ選んでみてください。
-あなたはどれから試しますか？
-
-#健康 #健康情報
-```
-
-⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
-
-```
-詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/winter-morning-blood-pressure-high-reasons.html?utm_source=x&utm_medium=social&utm_campaign=winter-morning-blood-pressure-high-reasons&utm_content=reply_b
-```
-
-이미지: `social/x/winter-morning-blood-pressure-high-reasons/card.png` · 대체텍스트: この記事のポイント：冬の朝の血圧は、起床時の交感神経、家で測るときは起床後1時間以内・排尿後、家庭血圧は135/85mmHg以上を高…。健康フロー。
-
----
-
-## 15:30 JST · kbeauty-korean-skin-habits (A)
-
-**본문:**
-
-```
-韓国人の肌はなぜきれい？毎日の生活習慣7つ
-
-✅ [ ] 1日の中で、水やお茶などをこま…
-✅ [ ] 寝る時刻と起きる時刻がだいた…
-✅ [ ] 睡眠時間をおおむね6〜8時間ほど…
+✅ 今、肌に赤み・ひどい乾燥・かゆみなど気になる状態が続い…
+✅ 植物由来の成分でかぶれた経験がないか
+✅ 使っている他のスキンケアや
 
 気になるサインが続くときは、無理せず医師にご相談ください。
 あなたはいくつ当てはまりましたか？
@@ -81,23 +51,23 @@ https://healthfortune.co.kr/ja/posts/winter-morning-blood-pressure-high-reasons.
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/kbeauty-korean-skin-habits.html?utm_source=x&utm_medium=social&utm_campaign=kbeauty-korean-skin-habits&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/kbeauty-cica-centella.html?utm_source=x&utm_medium=social&utm_campaign=kbeauty-cica-centella&utm_content=reply_a
 ```
 
-이미지: `social/x/kbeauty-korean-skin-habits/card.png` · 대체텍스트: セルフチェック：[ ] 1日の中で、水やお茶などをこま…、[ ] 寝る時刻と起きる時刻がだいたい…、[ ] 睡眠時間をおおむね6〜8時間ほ…、[ ] 毎食、野菜を何かしら取り入れて…、[ ] 発酵食品（みそ・納豆・キムチ、[ ] 外出時は季節を問わず日焼け止め…。当てはまる数を確認。健康フロー。
+이미지: `social/x/kbeauty-cica-centella/card.png` · 대체텍스트: セルフチェック：今、肌に赤み・ひどい乾燥、植物由来の成分でかぶれた経験がないか、使っている他のスキンケアや、オールインワンなのか、化粧水・美容液、テクスチャーや香りの好み、まずは少量・短期間から試す前提で選んで…。当てはまる数を確認。健康フロー。
 
 ---
 
-## 18:30 JST · kbeauty-skincare-order (A)
+## 15:30 JST · kbeauty-niacinamide (A)
 
 **본문:**
 
 ```
-今すぐできる韓国式スキンケア6つのチェック
+今すぐできるナイアシンアミド5つのチェック
 
-✅ [ ] 洗顔後、化粧水をつけるまでに数…
-✅ [ ] クリームを塗ってから化粧水…
-✅ [ ] 化粧水をコットンでさっと一度ふ…
+✅ これまでにビタミンB群由来の…
+✅ 現在、ピーリング系の成分や
+✅ 乾燥や赤みなど、肌が敏感に傾いているタイミングでは…
 
 気になるサインが続くときは、無理せず医師にご相談ください。
 あなたはいくつ当てはまりましたか？
@@ -109,23 +79,23 @@ https://healthfortune.co.kr/ja/posts/kbeauty-korean-skin-habits.html?utm_source=
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/kbeauty-skincare-order.html?utm_source=x&utm_medium=social&utm_campaign=kbeauty-skincare-order&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/kbeauty-niacinamide.html?utm_source=x&utm_medium=social&utm_campaign=kbeauty-niacinamide&utm_content=reply_a
 ```
 
-이미지: `social/x/kbeauty-skincare-order/card.png` · 대체텍스트: セルフチェック：[ ] 洗顔後、化粧水をつけるまでに数…、[ ] クリームを塗ってから化粧水をつ…、[ ] 化粧水をコットンでさっと一度ふ…、[ ] 乳液やクリームを省略する日が多い、[ ] 朝も夜もまったく同じアイテム、[ ] 肌がつっぱるのに。当てはまる数を確認。健康フロー。
+이미지: `social/x/kbeauty-niacinamide/card.png` · 대체텍스트: セルフチェック：これまでにビタミンB群由来の成分で、現在、ピーリング系の成分や、乾燥や赤みなど、肌が敏感に傾いているタ…、新しいアイテムを顔全体に使う前に、皮膚科などで治療を受けている場合。当てはまる数を確認。健康フロー。
 
 ---
 
-## 21:00 JST · late-flu-vaccine-december-effect-2026 (A)
+## 18:30 JST · kimjang-kimchi-storage-temperature (A)
 
 **본문:**
 
 ```
-今すぐできるインフルエンザ3つのポイント
+キムジャン(越冬)キムチの保存温度は何度？
 
-✅ ワクチンは接種から約2週間で抗体ができるとされ
-✅ 韓国の2026-2027シーズンの国の予防接種は202…
-✅ 生後6か月〜9歳未満で初めて受ける子は2回接種が必要
+✅ 長く食べる越冬キムチの保存温度は
+✅ 冬じゅう食べるなら最初から保存モード
+✅ 容器は7〜8分目まで
 
 今日からできるものを一つ選んでみてください。
 あなたはどれから試しますか？
@@ -137,10 +107,38 @@ https://healthfortune.co.kr/ja/posts/kbeauty-skincare-order.html?utm_source=x&ut
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/late-flu-vaccine-december-effect-2026.html?utm_source=x&utm_medium=social&utm_campaign=late-flu-vaccine-december-effect-2026&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/kimjang-kimchi-storage-temperature.html?utm_source=x&utm_medium=social&utm_campaign=kimjang-kimchi-storage-temperature&utm_content=reply_a
 ```
 
-이미지: `social/x/late-flu-vaccine-december-effect-2026/card.png` · 대체텍스트: この記事のポイント：ワクチンは接種から約2週間で抗体ができ…、韓国の2026-2027シーズンの国の…、生後6か月〜9歳未満で初めて受ける子は…。健康フロー。
+이미지: `social/x/kimjang-kimchi-storage-temperature/card.png` · 대체텍스트: この記事のポイント：長く食べる越冬キムチの保存温度は、冬じゅう食べるなら最初から保存モード、容器は7〜8分目まで。健康フロー。
+
+---
+
+## 21:00 JST · hypothermia-early-symptoms-first-aid (A)
+
+**본문:**
+
+```
+今すぐできる低体温症5つのポイント
+
+✅ 止まらない体の震え、歯がガチガチと鳴る
+✅ 手がこわばり、ボタン留めやスマホ操作が…
+✅ ろれつが回らなくなり、返事が遅くなる
+
+今日からできるものを一つ選んでみてください。
+あなたはどれから試しますか？
+
+#健康 #健康情報
+```
+
+⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
+
+```
+詳しい原因と対処法はこちら👇
+https://healthfortune.co.kr/ja/posts/hypothermia-early-symptoms-first-aid.html?utm_source=x&utm_medium=social&utm_campaign=hypothermia-early-symptoms-first-aid&utm_content=reply_a
+```
+
+이미지: `social/x/hypothermia-early-symptoms-first-aid/card.png` · 대체텍스트: この記事のポイント：止まらない体の震え、歯がガチガチと鳴る、手がこわばり、ボタン留めやスマホ操作が…、ろれつが回らなくなり、返事が遅くなる、ふらつく歩き方、いつもと違ういら立ちや…、皮膚が青白く冷たい。健康フロー。
 
 ---
 

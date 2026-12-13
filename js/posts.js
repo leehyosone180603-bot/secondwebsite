@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "public-health-center-smoking-cessation-clinic-how-to-apply-free",
+    title: "보건소 금연클리닉 신청 방법, 무료 상담·보조제와 병의원 금연치료 차이",
+    summary: "보건소 금연클리닉 신청 방법을 3단계로 정리했습니다. 6개월 무료 1:1 상담과 금연보조제, 건강보험 병의원 금연치료의 본인부담·환급 구조, 금연상담전화 1544-9030 이용법까지 확인하세요.",
+    category: "info",
+    date: "2026-12-13",
+    url: "/posts/public-health-center-smoking-cessation-clinic-how-to-apply-free.html",
+    image: "/img/public-health-center-smoking-cessation-clinic-how-to-apply-free-1.jpg",
+  },
+  {
     id: "parent-benefit-age-0-1-months-by-birth-year-2027",
     title: "부모급여 나이 기준, 만 0세·1세는 개월 수로 갈린다? 출생연도별 계산과 2027 개편",
     summary: "부모급여 나이 기준은 생일이 아닌 개월 수로 갈립니다. 0~11개월 월 100만 원, 12~23개월 월 50만 원 구간을 출생연도별로 계산하고, 어린이집 차액·60일 신청 기한·2027 아이맞이지원금 개편까지 정리했습니다.",
