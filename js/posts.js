@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "cracked-heels-causes-winter-care-keratolytic-athletes-foot",
+    title: "발뒤꿈치 갈라짐 원인, 겨울에 피 나는 이유와 각질 밀면 안 되는 까닭 (무좀 구별법)",
+    summary: "겨울 발뒤꿈치 갈라짐 원인 3가지와 집에서 하는 보습 순서, 요소크림·바셀린 사용법, 각화형 무좀 구별법과 병원 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-14",
+    url: "/posts/cracked-heels-causes-winter-care-keratolytic-athletes-foot.html",
+    image: "/img/cracked-heels-causes-winter-care-keratolytic-athletes-foot-1.jpg",
+  },
+  {
     id: "ktx-child-fare-age-6-13-infant-free-2027-by-birth-year",
     title: "KTX 어린이 요금 나이, 만 6세·만 13세 기준과 유아 무료 조건 (2027 출생연도별 정리)",
     summary: "KTX 어린이 요금은 만 6세 이상 13세 미만 50% 할인, 만 6세 미만 유아는 좌석 지정 시 75% 할인이고 좌석 없이 타면 보호자 1명당 1명 무료입니다. 2027년 출생연도별 구분과 경로 할인 조건을 정리했습니다.",
