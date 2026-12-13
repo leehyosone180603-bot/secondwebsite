@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "sealant-health-insurance-age-18-molar-10-percent",
+    title: "치아 홈메우기 나이 만 18세 이하, 2008년생은 언제까지? 건강보험 10%·대상 치아와 적기 정리",
+    summary: "치아 홈메우기(실란트) 건강보험은 만 18세 이하, 충치 없는 영구치 큰어금니 최대 8개에 적용되고 본인부담은 10%입니다. 출생연도별 기한과 받기 좋은 시기, 관리법을 정리했습니다.",
+    category: "calc",
+    date: "2026-12-13",
+    url: "/posts/sealant-health-insurance-age-18-molar-10-percent.html",
+    image: "/img/sealant-health-insurance-age-18-molar-10-percent-1.jpg",
+  },
+  {
     id: "seomcho-winter-spinach-benefits-blanching-time-oxalate-kidney-stone",
     title: "섬초 효능과 데치는 시간, 일반 시금치와 차이는? 결석 걱정 줄이는 먹는 법",
     summary: "겨울 섬초 효능과 일반 시금치와의 차이, 30초~1분 데치는 법, 수산(옥살산)과 결석 걱정 줄이는 방법, 와파린 복용자 주의점과 보관법까지 정리했습니다.",
