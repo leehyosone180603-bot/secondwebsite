@@ -11,3 +11,6 @@
 | 2026-12-12 | soneomneun-good-days-2027 | 이사·결혼 날짜, 손없는날이 뭐길래? (2027) | 24.6s | https://healthfortune.co.kr/posts/soneomneun-good-days-2027.html |
 | 2026-12-12 | ahopsu-age-2027-truth | 아홉수엔 조심해라, 진짜일까? (2027) | 24.6s | https://healthfortune.co.kr/posts/ahopsu-age-2027-truth.html |
 | 2026-12-12 | star-sign-vs-zodiac-fortune | 별자리 운세 vs 띠 운세, 뭐가 다를까? | 24.6s | https://healthfortune.co.kr/posts/star-sign-vs-zodiac-fortune.html |
+| 2026-12-13 | ipchun-direction-2027 | 2027 이사·공사, 피하면 좋은 방향은? (대장군방·삼살방) | 24.0s | https://healthfortune.co.kr/posts/ipchun-direction-2027.html |
+| 2026-12-13 | newyear-fortune-order-2027 | 2027 신년운세, 뭐부터 봐야 할까? 보는 순서 | 24.2s | https://healthfortune.co.kr/posts/newyear-fortune-order-2027.html |
+| 2026-12-13 | tojeong-secret-2027-how-to | 토정비결 vs 사주, 뭐가 다를까? (2027) | 24.0s | https://healthfortune.co.kr/posts/tojeong-secret-2027-how-to.html |
