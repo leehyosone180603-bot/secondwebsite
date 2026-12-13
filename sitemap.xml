@@ -422,6 +422,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://healthfortune.co.kr/posts/seomcho-winter-spinach-benefits-blanching-time-oxalate-kidney-stone.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://healthfortune.co.kr/posts/parental-leave-child-age-criteria-grade2-civil-servant-grade6-2027-by-birth-year.html</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -1857,6 +1863,12 @@
   <url>
     <loc>https://healthfortune.co.kr/ja/posts/korea-health-guide.html</loc>
     <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://healthfortune.co.kr/ja/posts/seomcho-winter-spinach-benefits-blanching-time-oxalate-kidney-stone.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>

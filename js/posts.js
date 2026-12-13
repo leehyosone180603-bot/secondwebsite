@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "seomcho-winter-spinach-benefits-blanching-time-oxalate-kidney-stone",
+    title: "섬초 효능과 데치는 시간, 일반 시금치와 차이는? 결석 걱정 줄이는 먹는 법",
+    summary: "겨울 섬초 효능과 일반 시금치와의 차이, 30초~1분 데치는 법, 수산(옥살산)과 결석 걱정 줄이는 방법, 와파린 복용자 주의점과 보관법까지 정리했습니다.",
+    category: "food",
+    date: "2026-12-13",
+    url: "/posts/seomcho-winter-spinach-benefits-blanching-time-oxalate-kidney-stone.html",
+    image: "/img/seomcho-winter-spinach-benefits-blanching-time-oxalate-kidney-stone-1.jpg",
+  },
+  {
     id: "parental-leave-child-age-criteria-grade2-civil-servant-grade6-2027-by-birth-year",
     title: "육아휴직 자녀 나이 기준, 초2까지? 공무원은 초6 확대·2027 출생연도별 계산과 근로시간 단축",
     summary: "육아휴직 자녀 나이 기준은 민간 근로자 만 8세·초2 이하, 공무원은 2026년 6월부터 만 12세·초6 이하입니다. 2027년 몇 년생까지 가능한지와 근로시간 단축 대안을 정리했습니다.",
