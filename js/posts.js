@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "parental-leave-child-age-criteria-grade2-civil-servant-grade6-2027-by-birth-year",
+    title: "육아휴직 자녀 나이 기준, 초2까지? 공무원은 초6 확대·2027 출생연도별 계산과 근로시간 단축",
+    summary: "육아휴직 자녀 나이 기준은 민간 근로자 만 8세·초2 이하, 공무원은 2026년 6월부터 만 12세·초6 이하입니다. 2027년 몇 년생까지 가능한지와 근로시간 단축 대안을 정리했습니다.",
+    category: "calc",
+    date: "2026-12-13",
+    url: "/posts/parental-leave-child-age-criteria-grade2-civil-servant-grade6-2027-by-birth-year.html",
+    image: "/img/parental-leave-child-age-criteria-grade2-civil-servant-grade6-2027-by-birth-year-1.jpg",
+  },
+  {
     id: "hot-water-mat-vs-electric-blanket-electricity-cost-monthly-calculation",
     title: "온수매트 전기장판 전기요금 비교, 한 달 얼마? 라벨 W 값으로 계산하는 법과 누진 구간",
     summary: "온수매트와 전기장판 전기요금을 소비전력(W)×사용 시간으로 직접 계산하는 법, 누진 구간 영향, 요금 줄이는 사용 습관과 저온화상 주의점까지 정리했습니다.",
