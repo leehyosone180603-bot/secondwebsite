@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "mycoplasma-pneumonia-symptoms-vs-cold-antibiotic-resistance-kids",
+    title: "마이코플라스마 폐렴 증상, 감기와 다른 신호 4가지와 항생제 안 들을 때 대처법",
+    summary: "마이코플라스마 폐렴 증상은 초반 감기와 비슷하지만 기침이 2주 가까이 심해지는 게 특징입니다. 감기와 구별법, 병원 가야 할 신호, 항생제 내성 시 대처, 등원 기준까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-14",
+    url: "/posts/mycoplasma-pneumonia-symptoms-vs-cold-antibiotic-resistance-kids.html",
+    image: "/img/mycoplasma-pneumonia-symptoms-vs-cold-antibiotic-resistance-kids-1.jpg",
+  },
+  {
     id: "youth-housing-dream-savings-account-age-34-military-6-years-2027-by-birth-year",
     title: "청년 주택드림 청약통장 나이, 만 34세 넘어도 될까? 군필 6년 차감과 2027 출생연도별 계산",
     summary: "청년 주택드림 청약통장 나이는 가입일 기준 만 19~34세, 군필자는 병역 기간을 최대 6년까지 빼고 계산합니다. 2027년 1992·1993년생 가입 시점, 소득 5천만 원 기준, 소득공제·비과세 조건과 연계 대출까지 정리했습니다.",
