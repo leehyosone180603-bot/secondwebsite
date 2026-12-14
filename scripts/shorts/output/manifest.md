@@ -14,3 +14,7 @@
 | 2026-12-13 | ipchun-direction-2027 | 2027 이사·공사, 피하면 좋은 방향은? (대장군방·삼살방) | 24.0s | https://healthfortune.co.kr/posts/ipchun-direction-2027.html |
 | 2026-12-13 | newyear-fortune-order-2027 | 2027 신년운세, 뭐부터 봐야 할까? 보는 순서 | 24.2s | https://healthfortune.co.kr/posts/newyear-fortune-order-2027.html |
 | 2026-12-13 | tojeong-secret-2027-how-to | 토정비결 vs 사주, 뭐가 다를까? (2027) | 24.0s | https://healthfortune.co.kr/posts/tojeong-secret-2027-how-to.html |
+
+- [2026-12-14] 2027 돼지띠, 뿌린 씨앗이 돌아오는 해 — `next-year-zodiac-fortune-pig-2027` (16.2초)
+- [2026-12-14] 2027 돼지띠, 조심할 띠와 잘 맞는 띠 — `zodiac-caution-match-pig-2027` (16.2초)
+- [2026-12-14] 2027 개띠, 꾸준함이 보약인 해 — `next-year-zodiac-fortune-dog-2027` (16.2초)
