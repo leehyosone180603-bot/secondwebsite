@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "winter-dandruff-causes-dry-scalp-vs-seborrheic-shampoo-guide",
+    title: "겨울 비듬 원인, 건조 각질인지 지루성인지 구별법과 유형별 샴푸 쓰는 법",
+    summary: "겨울 비듬 원인은 두피 건조와 피지·효모균 불균형 두 가지입니다. 마른 각질과 비듬을 구별하는 법, 케토코나졸 샴푸 사용 주기, 생활 습관, 피부과 가야 할 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-14",
+    url: "/posts/winter-dandruff-causes-dry-scalp-vs-seborrheic-shampoo-guide.html",
+    image: "/img/winter-dandruff-causes-dry-scalp-vs-seborrheic-shampoo-guide-1.jpg",
+  },
+  {
     id: "kindergarten-entrance-age-2027-by-birth-year-2023-age3-free-education",
     title: "2027 유치원 입학 나이 출생연도별 정리: 2023년생 3세반, 추가모집·무상교육까지",
     summary: "2027학년도 유치원은 2023년생 만 3세반, 2022년생 4세반, 2021년생 5세반입니다. 12월생 반 배정, 추가모집 일정, 2027년 만 3~5세 무상교육 확대 내용을 출생연도별로 정리했습니다.",
