@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "youth-housing-dream-savings-account-age-34-military-6-years-2027-by-birth-year",
+    title: "청년 주택드림 청약통장 나이, 만 34세 넘어도 될까? 군필 6년 차감과 2027 출생연도별 계산",
+    summary: "청년 주택드림 청약통장 나이는 가입일 기준 만 19~34세, 군필자는 병역 기간을 최대 6년까지 빼고 계산합니다. 2027년 1992·1993년생 가입 시점, 소득 5천만 원 기준, 소득공제·비과세 조건과 연계 대출까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-14",
+    url: "/posts/youth-housing-dream-savings-account-age-34-military-6-years-2027-by-birth-year.html",
+    image: "/img/youth-housing-dream-savings-account-age-34-military-6-years-2027-by-birth-year-1.jpg",
+  },
+  {
     id: "sore-throat-salt-water-gargle",
     title: "인후통 소금물 가글 농도, 물 한 컵에 소금 얼마나? 하루 횟수와 병원 가야 할 신호",
     summary: "목 아플 때 소금물 가글, 물 한 컵에 소금 1/4~1/2 티스푼이 기준입니다. 하는 법, 하루 2~4회 횟수, 아이·고혈압 주의점과 병원 가야 할 신호까지 정리했습니다.",
