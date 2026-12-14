@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "voting-age-18-2028-election-born-2010",
+    title: "투표 가능 나이 만 18세, 2028 총선 첫 투표는 몇 년생까지? 출마 나이까지 정리",
+    summary: "투표 가능 나이는 선거일 기준 만 18세입니다. 2028년 총선에 투표할 수 있는 출생일, 국회의원·대통령 출마 나이, 정당 가입 나이, 첫 투표 준비물까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-14",
+    url: "/posts/voting-age-18-2028-election-born-2010.html",
+    image: "/img/voting-age-18-2028-election-born-2010-1.jpg",
+  },
+  {
     id: "winter-dandruff-causes-dry-scalp-vs-seborrheic-shampoo-guide",
     title: "겨울 비듬 원인, 건조 각질인지 지루성인지 구별법과 유형별 샴푸 쓰는 법",
     summary: "겨울 비듬 원인은 두피 건조와 피지·효모균 불균형 두 가지입니다. 마른 각질과 비듬을 구별하는 법, 케토코나졸 샴푸 사용 주기, 생활 습관, 피부과 가야 할 신호까지 정리했습니다.",
