@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "kindergarten-entrance-age-2027-by-birth-year-2023-age3-free-education",
+    title: "2027 유치원 입학 나이 출생연도별 정리: 2023년생 3세반, 추가모집·무상교육까지",
+    summary: "2027학년도 유치원은 2023년생 만 3세반, 2022년생 4세반, 2021년생 5세반입니다. 12월생 반 배정, 추가모집 일정, 2027년 만 3~5세 무상교육 확대 내용을 출생연도별로 정리했습니다.",
+    category: "calc",
+    date: "2026-12-14",
+    url: "/posts/kindergarten-entrance-age-2027-by-birth-year-2023-age3-free-education.html",
+    image: "/img/kindergarten-entrance-age-2027-by-birth-year-2023-age3-free-education-1.jpg",
+  },
+  {
     id: "mycoplasma-pneumonia-symptoms-vs-cold-antibiotic-resistance-kids",
     title: "마이코플라스마 폐렴 증상, 감기와 다른 신호 4가지와 항생제 안 들을 때 대처법",
     summary: "마이코플라스마 폐렴 증상은 초반 감기와 비슷하지만 기침이 2주 가까이 심해지는 게 특징입니다. 감기와 구별법, 병원 가야 할 신호, 항생제 내성 시 대처, 등원 기준까지 정리했습니다.",
