@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "sore-throat-salt-water-gargle",
+    title: "인후통 소금물 가글 농도, 물 한 컵에 소금 얼마나? 하루 횟수와 병원 가야 할 신호",
+    summary: "목 아플 때 소금물 가글, 물 한 컵에 소금 1/4~1/2 티스푼이 기준입니다. 하는 법, 하루 2~4회 횟수, 아이·고혈압 주의점과 병원 가야 할 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-14",
+    url: "/posts/sore-throat-salt-water-gargle.html",
+    image: "/img/sore-throat-salt-water-gargle-1.jpg",
+  },
+  {
     id: "hpv-free-vaccine-age-2027-9-valent-women-12-26-boys-12-13-by-birth-year",
     title: "HPV 무료접종 나이 2027 총정리: 9가 전환, 12~26세 여성·12~13세 남아 출생연도별 기준",
     summary: "HPV 무료접종 나이를 출생연도로 정리했습니다. 2026년 2008~2014년생 여아·2014년생 남아·저소득 여성 기준과, 2027년 9가 전환·12~26세 전체 여성·12~13세 남아 확대 내용, 접종 횟수와 연말 마감 대상을 확인하세요.",

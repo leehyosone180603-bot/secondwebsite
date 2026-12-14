@@ -1,0 +1,102 @@
+{
+  "slug": "sore-throat-salt-water-gargle",
+  "series": "info",
+  "title": "のどの痛みに塩水うがいの濃度、コップ1杯に塩はどれくらい？1日の回数と受診のサイン",
+  "url": "/ja/posts/sore-throat-salt-water-gargle.html",
+  "keyword": "のど",
+  "hooks": [
+    "今すぐできるのど4つのポイント",
+    "実は逆効果かも？のど"
+  ],
+  "hookTypes": [
+    "number",
+    "myth"
+  ],
+  "hashtags": [
+    "#健康",
+    "#健康情報"
+  ],
+  "image": "social/x/sore-throat-salt-water-gargle/card.png",
+  "posts": {
+    "a": {
+      "body": "今すぐできるのど4つのポイント\n\n✅ 塩水うがいは痛みを和らげる方法で\n✅ 温かい水120〜240mL(半分〜1杯)に塩4分の1〜…\n✅ 1日2〜4回で十分。多すぎると粘膜が乾くことがあります。\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "text": "今すぐできるのど4つのポイント\n\n✅ 塩水うがいは痛みを和らげる方法で\n✅ 温かい水120〜240mL(半分〜1杯)に塩4分の1〜…\n✅ 1日2〜4回で十分。多すぎると粘膜が乾くことがあります。\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/sore-throat-salt-water-gargle.html?utm_source=x&utm_medium=social&utm_campaign=sore-throat-salt-water-gargle&utm_content=reply_a",
+      "hookType": "number",
+      "link": "https://healthfortune.co.kr/ja/posts/sore-throat-salt-water-gargle.html?utm_source=x&utm_medium=social&utm_campaign=sore-throat-salt-water-gargle&utm_content=reply_a",
+      "weighted": 258,
+      "charCount": 147,
+      "ok": true
+    },
+    "b": {
+      "body": "実は逆効果かも？のど\n\n✅ 塩水うがいは痛みを和らげる方法で\n✅ 温かい水120〜240mL(半分〜1杯)に塩4分の1〜…\n✅ 1日2〜4回で十分。多すぎると粘膜が乾くことがあります。\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "text": "実は逆効果かも？のど\n\n✅ 塩水うがいは痛みを和らげる方法で\n✅ 温かい水120〜240mL(半分〜1杯)に塩4分の1〜…\n✅ 1日2〜4回で十分。多すぎると粘膜が乾くことがあります。\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/sore-throat-salt-water-gargle.html?utm_source=x&utm_medium=social&utm_campaign=sore-throat-salt-water-gargle&utm_content=reply_b",
+      "hookType": "myth",
+      "link": "https://healthfortune.co.kr/ja/posts/sore-throat-salt-water-gargle.html?utm_source=x&utm_medium=social&utm_campaign=sore-throat-salt-water-gargle&utm_content=reply_b",
+      "weighted": 279,
+      "charCount": 158,
+      "ok": true
+    }
+  },
+  "variants": [
+    {
+      "variant": "a",
+      "hookType": "number",
+      "body": "今すぐできるのど4つのポイント\n\n✅ 塩水うがいは痛みを和らげる方法で\n✅ 温かい水120〜240mL(半分〜1杯)に塩4分の1〜…\n✅ 1日2〜4回で十分。多すぎると粘膜が乾くことがあります。\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/sore-throat-salt-water-gargle.html?utm_source=x&utm_medium=social&utm_campaign=sore-throat-salt-water-gargle&utm_content=reply_a",
+      "charCount": 147,
+      "image": "social/x/sore-throat-salt-water-gargle/card.png"
+    },
+    {
+      "variant": "b",
+      "hookType": "myth",
+      "body": "実は逆効果かも？のど\n\n✅ 塩水うがいは痛みを和らげる方法で\n✅ 温かい水120〜240mL(半分〜1杯)に塩4分の1〜…\n✅ 1日2〜4回で十分。多すぎると粘膜が乾くことがあります。\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/sore-throat-salt-water-gargle.html?utm_source=x&utm_medium=social&utm_campaign=sore-throat-salt-water-gargle&utm_content=reply_b",
+      "charCount": 158,
+      "image": "social/x/sore-throat-salt-water-gargle/card.png"
+    }
+  ],
+  "checklist": [
+    "塩水うがいは痛みを和らげる方法で",
+    "温かい水120〜240mL",
+    "1日2〜4回で十分。多すぎると粘膜が乾…",
+    "6歳未満の子どもや、ナトリウムを制限中…"
+  ],
+  "points": [
+    "塩水うがいは痛みを和らげる方法で",
+    "温かい水120〜240mL(半分〜1杯)に塩4分の1〜…",
+    "1日2〜4回で十分。多すぎると粘膜が乾くことがあります。"
+  ],
+  "card": {
+    "vertical": "card.png",
+    "og": "card_og.png",
+    "alt": "この記事のポイント：塩水うがいは痛みを和らげる方法で、温かい水120〜240mL、1日2〜4回で十分。多すぎると粘膜が乾…、6歳未満の子どもや、ナトリウムを制限中…。健康フロー。"
+  },
+  "cardResults": [
+    {
+      "file": "card.png",
+      "path": "/home/user/secondwebsite/social/x/sore-throat-salt-water-gargle/card.png",
+      "w": 1080,
+      "h": 1350,
+      "overflow": false,
+      "bytes": 395263,
+      "over1mb": false
+    },
+    {
+      "file": "card_og.png",
+      "path": "/home/user/secondwebsite/social/x/sore-throat-salt-water-gargle/card_og.png",
+      "w": 1200,
+      "h": 675,
+      "overflow": false,
+      "bytes": 242885,
+      "over1mb": false
+    }
+  ],
+  "forbidden": {
+    "a": [],
+    "b": [],
+    "hooks": []
+  },
+  "generatedAt": "2026-12-14T01:56:29.058Z"
+}

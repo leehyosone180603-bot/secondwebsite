@@ -1,45 +1,17 @@
-# X 게시 예정 — 2026-12-13
+# X 게시 예정 — 2026-12-14
 
-_대기 240건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初回リプ)** 을 직접 달아 링크를 넣으세요._
+_대기 242건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初回リプ)** 을 직접 달아 링크를 넣으세요._
 
-## 09:00 JST · winter-ventilation-how-often-how-long (A)
-
-**본문:**
-
-```
-実は逆効果かも？冬
-
-✅ 換気のあいだは、赤ちゃんや高齢の方を別の部屋に移すか上…
-✅ 風邪・インフルエンザの方がいる家は
-✅ ガスコンロ・ストーブを使う家は
-
-気になるサインが続くときは、無理せず医師にご相談ください。
-あなたはいくつ当てはまりましたか？
-
-#健康 #健康情報
-```
-
-⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
-
-```
-詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/winter-ventilation-how-often-how-long.html?utm_source=x&utm_medium=social&utm_campaign=winter-ventilation-how-often-how-long&utm_content=reply_a
-```
-
-이미지: `social/x/winter-ventilation-how-often-how-long/card.png` · 대체텍스트: セルフチェック：換気のあいだは、赤ちゃんや高齢の方を別…、風邪・インフルエンザの方がいる家は、ガスコンロ・ストーブを使う家は。当てはまる数を確認。健康フロー。
-
----
-
-## 12:10 JST · kbeauty-cica-centella (A)
+## 07:30 JST · kbeauty-inner-care-foods (A)
 
 **본문:**
 
 ```
-今すぐできるシカ6つのチェック
+今すぐできるインナーケア6つのチェック
 
-✅ 今、肌に赤み・ひどい乾燥・かゆみなど気になる状態が続い…
-✅ 植物由来の成分でかぶれた経験がないか
-✅ 使っている他のスキンケアや
+✅ 朝食を抜くことが多い
+✅ 麺類・パンなど主食だけで食事を済ませがち
+✅ 野菜は1日に両手一杯（約350g）に届いていない
 
 気になるサインが続くときは、無理せず医師にご相談ください。
 あなたはいくつ当てはまりましたか？
@@ -51,23 +23,23 @@ https://healthfortune.co.kr/ja/posts/winter-ventilation-how-often-how-long.html?
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/kbeauty-cica-centella.html?utm_source=x&utm_medium=social&utm_campaign=kbeauty-cica-centella&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/kbeauty-inner-care-foods.html?utm_source=x&utm_medium=social&utm_campaign=kbeauty-inner-care-foods&utm_content=reply_a
 ```
 
-이미지: `social/x/kbeauty-cica-centella/card.png` · 대체텍스트: セルフチェック：今、肌に赤み・ひどい乾燥、植物由来の成分でかぶれた経験がないか、使っている他のスキンケアや、オールインワンなのか、化粧水・美容液、テクスチャーや香りの好み、まずは少量・短期間から試す前提で選んで…。当てはまる数を確認。健康フロー。
+이미지: `social/x/kbeauty-inner-care-foods/card.png` · 대체텍스트: セルフチェック：朝食を抜くことが多い、麺類・パンなど主食だけで食事を済ませがち、野菜は1日に両手一杯、魚・卵・大豆製品など、水分は甘い飲み物やコーヒー中心、発酵食品（ヨーグルト・納豆。当てはまる数を確認。健康フロー。
 
 ---
 
-## 15:30 JST · kbeauty-niacinamide (A)
+## 12:10 JST · kbeauty-beauty-tea (A)
 
 **본문:**
 
 ```
-今すぐできるナイアシンアミド5つのチェック
+今すぐできる韓国5つのチェック
 
-✅ これまでにビタミンB群由来の…
-✅ 現在、ピーリング系の成分や
-✅ 乾燥や赤みなど、肌が敏感に傾いているタイミングでは…
+✅ 毎日、甘いジュースや加糖コーヒーをよ…
+✅ 水をあまり飲まず、水分が足りていない気…
+✅ 夕方以降もカフェイン飲料を飲んでいて
 
 気になるサインが続くときは、無理せず医師にご相談ください。
 あなたはいくつ当てはまりましたか？
@@ -79,23 +51,23 @@ https://healthfortune.co.kr/ja/posts/kbeauty-cica-centella.html?utm_source=x&utm
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/kbeauty-niacinamide.html?utm_source=x&utm_medium=social&utm_campaign=kbeauty-niacinamide&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/kbeauty-beauty-tea.html?utm_source=x&utm_medium=social&utm_campaign=kbeauty-beauty-tea&utm_content=reply_a
 ```
 
-이미지: `social/x/kbeauty-niacinamide/card.png` · 대체텍스트: セルフチェック：これまでにビタミンB群由来の成分で、現在、ピーリング系の成分や、乾燥や赤みなど、肌が敏感に傾いているタ…、新しいアイテムを顔全体に使う前に、皮膚科などで治療を受けている場合。当てはまる数を確認。健康フロー。
+이미지: `social/x/kbeauty-beauty-tea/card.png` · 대체텍스트: セルフチェック：毎日、甘いジュースや加糖コーヒーをよく…、水をあまり飲まず、水分が足りていない気…、夕方以降もカフェイン飲料を飲んでいて、冷たい飲み物ばかりで体が冷えやすい、食事の脂っこさが気になり。当てはまる数を確認。健康フロー。
 
 ---
 
-## 18:30 JST · kimjang-kimchi-storage-temperature (A)
+## 15:30 JST · water-meter-freeze-prevention-guide (A)
 
 **본문:**
 
 ```
-キムジャン(越冬)キムチの保存温度は何度？
+今すぐできる水道メーター3つのポイント
 
-✅ 長く食べる越冬キムチの保存温度は
-✅ 冬じゅう食べるなら最初から保存モード
-✅ 容器は7〜8分目まで
+✅ メーター内の水が凍ると膨張してガラスや本体が割れ
+✅ いちばん効果が大きいのはメーターボックスの保温
+✅ 氷点下が続く夜や長期不在時は
 
 今日からできるものを一つ選んでみてください。
 あなたはどれから試しますか？
@@ -107,26 +79,26 @@ https://healthfortune.co.kr/ja/posts/kbeauty-niacinamide.html?utm_source=x&utm_m
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/kimjang-kimchi-storage-temperature.html?utm_source=x&utm_medium=social&utm_campaign=kimjang-kimchi-storage-temperature&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/water-meter-freeze-prevention-guide.html?utm_source=x&utm_medium=social&utm_campaign=water-meter-freeze-prevention-guide&utm_content=reply_a
 ```
 
-이미지: `social/x/kimjang-kimchi-storage-temperature/card.png` · 대체텍스트: この記事のポイント：長く食べる越冬キムチの保存温度は、冬じゅう食べるなら最初から保存モード、容器は7〜8分目まで。健康フロー。
+이미지: `social/x/water-meter-freeze-prevention-guide/card.png` · 대체텍스트: この記事のポイント：メーター内の水が凍ると膨張してガラスや…、いちばん効果が大きいのはメーターボック…、氷点下が続く夜や長期不在時は。健康フロー。
 
 ---
 
-## 21:00 JST · hypothermia-early-symptoms-first-aid (A)
+## 18:30 JST · winter-heart-attack-warning-signs (A)
 
 **본문:**
 
 ```
-今すぐできる低体温症5つのポイント
+今すぐできる心筋梗塞4つのチェック
 
-✅ 止まらない体の震え、歯がガチガチと鳴る
-✅ 手がこわばり、ボタン留めやスマホ操作が…
-✅ ろれつが回らなくなり、返事が遅くなる
+✅ 突然の胸痛：締めつけられる
+✅ 痛みの広がり：左腕・肩・首・あご
+✅ 冷や汗と呼吸困難：じっとしていても息が切れ
 
-今日からできるものを一つ選んでみてください。
-あなたはどれから試しますか？
+気になるサインが続くときは、無理せず医師にご相談ください。
+あなたはいくつ当てはまりましたか？
 
 #健康 #健康情報
 ```
@@ -135,10 +107,38 @@ https://healthfortune.co.kr/ja/posts/kimjang-kimchi-storage-temperature.html?utm
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/hypothermia-early-symptoms-first-aid.html?utm_source=x&utm_medium=social&utm_campaign=hypothermia-early-symptoms-first-aid&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/winter-heart-attack-warning-signs.html?utm_source=x&utm_medium=social&utm_campaign=winter-heart-attack-warning-signs&utm_content=reply_a
 ```
 
-이미지: `social/x/hypothermia-early-symptoms-first-aid/card.png` · 대체텍스트: この記事のポイント：止まらない体の震え、歯がガチガチと鳴る、手がこわばり、ボタン留めやスマホ操作が…、ろれつが回らなくなり、返事が遅くなる、ふらつく歩き方、いつもと違ういら立ちや…、皮膚が青白く冷たい。健康フロー。
+이미지: `social/x/winter-heart-attack-warning-signs/card.png` · 대체텍스트: セルフチェック：突然の胸痛：締めつけられる、痛みの広がり：左腕・肩・首・あご、冷や汗と呼吸困難：じっとしていても息が…、嘔吐・吐き気、めまい。当てはまる数を確認。健康フロー。
+
+---
+
+## 21:00 JST · winter-depression-seasonal-affective-disorder-symptoms (A)
+
+**본문:**
+
+```
+実は逆効果かも？冬うつ
+
+✅ ここ2週間以上、ほぼ毎日気分が沈むか興味が減った
+✅ 昨年、一昨年の冬にも同じ時期に同じ変化があった
+✅ 春・夏にはこうした症状がほとんどなかった
+
+気になるサインが続くときは、無理せず医師にご相談ください。
+あなたはいくつ当てはまりましたか？
+
+#健康 #健康情報
+```
+
+⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
+
+```
+詳しい原因と対処法はこちら👇
+https://healthfortune.co.kr/ja/posts/winter-depression-seasonal-affective-disorder-symptoms.html?utm_source=x&utm_medium=social&utm_campaign=winter-depression-seasonal-affective-disorder-symptoms&utm_content=reply_a
+```
+
+이미지: `social/x/winter-depression-seasonal-affective-disorder-symptoms/card.png` · 대체텍스트: セルフチェック：ここ2週間以上、ほぼ毎日気分が沈むか興…、昨年、一昨年の冬にも同じ時期に同じ変化…、春・夏にはこうした症状がほとんどなかった、睡眠と食欲が増え、仕事・学業に支障が出た。当てはまる数を確認。健康フロー。
 
 ---
 
