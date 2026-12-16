@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "national-learning-card-age-limit-15-75-eligibility-2026",
+    title: "국민내일배움카드 나이 제한 만 75세 미만, 대학생·은퇴자 가능 여부와 제외 대상 정리",
+    summary: "국민내일배움카드 나이 제한은 만 15세 이상 75세 미만입니다. 대학생·고3·은퇴자 가능 여부, 대기업 만 45세 기준 등 제외 대상, 300만+200만 원 지원 한도와 신청 방법을 정리했습니다.",
+    category: "calc",
+    date: "2026-12-17",
+    url: "/posts/national-learning-card-age-limit-15-75-eligibility-2026.html",
+    image: "/img/national-learning-card-age-limit-15-75-eligibility-2026-1.jpg",
+  },
+  {
     id: "bells-palsy-early-symptoms-72-hours-golden-time-vs-stroke",
     title: "구안와사 초기증상, 입 돌아감 전 신호와 72시간 골든타임·뇌졸중 구별법",
     summary: "구안와사 초기증상인 입꼬리 처짐, 눈 감김 이상, 이마 주름 소실과 귀 뒤 통증을 정리했습니다. 뇌졸중과 구별하는 법, 찬바람보다 중요한 원인, 72시간 골든타임과 진료과, 치료 중 눈 보호법까지 확인하세요.",
