@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "electric-scooter-age-limit-16-moped-license-fine-by-birth-year-2026",
+    title: "전동킥보드 나이 제한 만 16세? 출생연도별 가능 나이와 면허·범칙금 정리(2026)",
+    summary: "전동킥보드는 만 16세 이상, 원동기장치자전거면허 이상이 있어야 탈 수 있습니다. 2026·2027년 출생연도별 가능 나이, 무면허·안전모·2인 탑승 범칙금, 보호자 과태료, 공유 킥보드 대여 기준과 PM법 논의까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-17",
+    url: "/posts/electric-scooter-age-limit-16-moped-license-fine-by-birth-year-2026.html",
+    image: "/img/electric-scooter-age-limit-16-moped-license-fine-by-birth-year-2026-1.jpg",
+  },
+  {
     id: "flu-test-negative-but-symptoms-false-negative-retest-pcr-timing",
     title: "독감 검사 음성인데 독감일까? 위음성 이유와 재검·PCR 시기, 타미플루 처방",
     summary: "독감 검사 음성이 나왔는데 고열이 계속된다면 신속항원검사의 위음성을 의심해 볼 수 있습니다. 너무 이른 검사 시점, 재검과 PCR 검사, 증상만으로 처방하는 경우, 음성일 때 출근·등교 기준과 다시 병원에 가야 할 신호를 정리했습니다.",
