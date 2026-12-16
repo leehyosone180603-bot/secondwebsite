@@ -18,3 +18,6 @@
 - [2026-12-14] 2027 돼지띠, 뿌린 씨앗이 돌아오는 해 — `next-year-zodiac-fortune-pig-2027` (16.2초)
 - [2026-12-14] 2027 돼지띠, 조심할 띠와 잘 맞는 띠 — `zodiac-caution-match-pig-2027` (16.2초)
 - [2026-12-14] 2027 개띠, 꾸준함이 보약인 해 — `next-year-zodiac-fortune-dog-2027` (16.2초)
+- [2026-12-16] 2027 개띠, 조심할 띠와 잘 맞는 띠 — `zodiac-caution-match-dog-2027` (19.6초)
+- [2026-12-16] 2027 원숭이띠, 조심할 띠와 잘 맞는 띠 — `zodiac-caution-match-monkey-2027` (19.6초)
+- [2026-12-16] 2027 양띠 내년 운세 — `next-year-zodiac-fortune-sheep-2027` (19.6초)
