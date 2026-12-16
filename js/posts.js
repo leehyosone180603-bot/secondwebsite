@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "flu-test-negative-but-symptoms-false-negative-retest-pcr-timing",
+    title: "독감 검사 음성인데 독감일까? 위음성 이유와 재검·PCR 시기, 타미플루 처방",
+    summary: "독감 검사 음성이 나왔는데 고열이 계속된다면 신속항원검사의 위음성을 의심해 볼 수 있습니다. 너무 이른 검사 시점, 재검과 PCR 검사, 증상만으로 처방하는 경우, 음성일 때 출근·등교 기준과 다시 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-17",
+    url: "/posts/flu-test-negative-but-symptoms-false-negative-retest-pcr-timing.html",
+    image: "/img/flu-test-negative-but-symptoms-false-negative-retest-pcr-timing-1.jpg",
+  },
+  {
     id: "national-learning-card-age-limit-15-75-eligibility-2026",
     title: "국민내일배움카드 나이 제한 만 75세 미만, 대학생·은퇴자 가능 여부와 제외 대상 정리",
     summary: "국민내일배움카드 나이 제한은 만 15세 이상 75세 미만입니다. 대학생·고3·은퇴자 가능 여부, 대기업 만 45세 기준 등 제외 대상, 300만+200만 원 지원 한도와 신청 방법을 정리했습니다.",
