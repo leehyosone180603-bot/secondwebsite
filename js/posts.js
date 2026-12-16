@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "ginger-tea-benefits-daily-intake-side-effects-who-should-avoid",
+    title: "생강차 효능 하루 적정량, 몇 잔까지 괜찮을까? 부작용·주의할 사람 정리",
+    summary: "생강차 효능을 근거 수준별로 정리했습니다. 메스꺼움 완화는 연구가 많지만 감기 예방은 근거가 약합니다. 하루 1~2잔 적정량, 공복·밤 섭취 부작용, 항응고제·임신·담석 등 주의할 사람과 끓이는 법까지 확인하세요.",
+    category: "food",
+    date: "2026-12-16",
+    url: "/posts/ginger-tea-benefits-daily-intake-side-effects-who-should-avoid.html",
+    image: "/img/ginger-tea-benefits-daily-intake-side-effects-who-should-avoid-1.jpg",
+  },
+  {
     id: "voting-age-18-2028-election-born-2010",
     title: "투표 가능 나이 만 18세, 2028 총선 첫 투표는 몇 년생까지? 출마 나이까지 정리",
     summary: "투표 가능 나이는 선거일 기준 만 18세입니다. 2028년 총선에 투표할 수 있는 출생일, 국회의원·대통령 출마 나이, 정당 가입 나이, 첫 투표 준비물까지 정리했습니다.",
