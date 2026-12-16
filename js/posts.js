@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "housing-pension-eligibility-age-55-by-birth-year-2027",
+    title: "주택연금 가입 나이 만 55세, 부부 중 누구 기준? 2027년 1972년생부터와 월지급금 계산법",
+    summary: "주택연금 가입 나이는 부부 중 1명만 만 55세 이상이면 됩니다. 2026·2027년 출생연도별 가입 시점, 공시가격 12억·실거주 요건, 연소자 기준 월지급금 예시와 2026년 인상·보증료 인하 내용을 정리했습니다.",
+    category: "calc",
+    date: "2026-12-16",
+    url: "/posts/housing-pension-eligibility-age-55-by-birth-year-2027.html",
+    image: "/img/housing-pension-eligibility-age-55-by-birth-year-2027-1.jpg",
+  },
+  {
     id: "ginger-tea-benefits-daily-intake-side-effects-who-should-avoid",
     title: "생강차 효능 하루 적정량, 몇 잔까지 괜찮을까? 부작용·주의할 사람 정리",
     summary: "생강차 효능을 근거 수준별로 정리했습니다. 메스꺼움 완화는 연구가 많지만 감기 예방은 근거가 약합니다. 하루 1~2잔 적정량, 공복·밤 섭취 부작용, 항응고제·임신·담석 등 주의할 사람과 끓이는 법까지 확인하세요.",
