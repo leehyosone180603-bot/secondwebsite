@@ -18,19 +18,19 @@
 })(this, function () {
   "use strict";
   return {
-    asOf: "2026-12-14",          // 기준일 (YYYY-MM-DD)
+    asOf: "2026-12-16",          // 기준일 (YYYY-MM-DD)
     DON_G: 3.75,                 // 1돈 = 3.75g
     gold: {
-      perDonBuy: 698000,         // 순금 24K 1돈 살 때(부가세 포함)
-      perDonSell: 608000,        // 순금 24K 1돈 팔 때
+      perDonBuy: 706000,         // 순금 24K 1돈 살 때(부가세 포함)
+      perDonSell: 606000,        // 순금 24K 1돈 팔 때
       baseFineness: 0.999,       // 기준 순도(24K)
-      source: "한국금거래소 고시(12/14, 살 때 부가세 포함)"
+      source: "한국금거래소 고시(12/16, 살 때 부가세 포함)"
     },
     silver: {
-      perDonBuy: 7810,           // 순은 999 1돈 살 때
-      perDonSell: 6670,          // 순은 999 1돈 팔 때
+      perDonBuy: 7750,           // 순은 999 1돈 살 때
+      perDonSell: 6620,          // 순은 999 1돈 팔 때
       baseFineness: 0.999,       // 기준 순도(999)
-      source: "한국금거래소 고시(12/14)"
+      source: "한국금거래소 고시(12/16)"
     },
     // 순도별 함량 비율(기준 순도 대비가 아니라 '순물질 함량')
     fineness: {
