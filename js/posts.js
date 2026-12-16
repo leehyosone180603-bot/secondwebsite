@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "bells-palsy-early-symptoms-72-hours-golden-time-vs-stroke",
+    title: "구안와사 초기증상, 입 돌아감 전 신호와 72시간 골든타임·뇌졸중 구별법",
+    summary: "구안와사 초기증상인 입꼬리 처짐, 눈 감김 이상, 이마 주름 소실과 귀 뒤 통증을 정리했습니다. 뇌졸중과 구별하는 법, 찬바람보다 중요한 원인, 72시간 골든타임과 진료과, 치료 중 눈 보호법까지 확인하세요.",
+    category: "info",
+    date: "2026-12-17",
+    url: "/posts/bells-palsy-early-symptoms-72-hours-golden-time-vs-stroke.html",
+    image: "/img/bells-palsy-early-symptoms-72-hours-golden-time-vs-stroke-1.jpg",
+  },
+  {
     id: "housing-pension-eligibility-age-55-by-birth-year-2027",
     title: "주택연금 가입 나이 만 55세, 부부 중 누구 기준? 2027년 1972년생부터와 월지급금 계산법",
     summary: "주택연금 가입 나이는 부부 중 1명만 만 55세 이상이면 됩니다. 2026·2027년 출생연도별 가입 시점, 공시가격 12억·실거주 요건, 연소자 기준 월지급금 예시와 2026년 인상·보증료 인하 내용을 정리했습니다.",
