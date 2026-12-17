@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "middle-school-entrance-age-2027-born-2014-by-birth-year-assignment-schedule",
+    title: "2027 중학교 입학 나이, 2014년생이 대상일까? 출생연도별 입학 연도와 배정 일정 정리",
+    summary: "2027 중학교 입학 나이를 출생연도로 정리했습니다. 2014년생이 2027년 3월 입학 대상이며, 입학 시 만 나이, 조기입학·유예 시 기준, 중학교 배정 원서·결과 발표 일정까지 확인하세요.",
+    category: "calc",
+    date: "2026-12-17",
+    url: "/posts/middle-school-entrance-age-2027-born-2014-by-birth-year-assignment-schedule.html",
+    image: "/img/middle-school-entrance-age-2027-born-2014-by-birth-year-assignment-schedule-1.jpg",
+  },
+  {
     id: "gastroenteritis-what-to-eat-porridge-banana-stage-diet",
     title: "장염 먹어도 되는 음식, 죽·바나나는 언제부터? 단계별 식사법과 피해야 할 음식",
     summary: "장염 때 먹어도 되는 음식을 첫날·회복기·일반식 단계별로 정리했습니다. 경구수액제와 이온음료 차이, 피해야 할 음식, 병원에 가야 할 신호까지 확인하세요.",
