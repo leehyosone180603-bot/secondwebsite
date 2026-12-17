@@ -163,6 +163,14 @@ ${ogImage ? `  <meta property="og:image" content="${ogImage}">\n` : ""}  <meta n
   <script type="application/ld+json">
   ${JSON.stringify(articleLd, null, 2).split("\n").join("\n  ")}
   </script>${faqLd(a.faq)}
+  <!-- Google tag (gtag.js) - GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JMGXSV1PJ2"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JMGXSV1PJ2');
+  </script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7143828779500885" crossorigin="anonymous"></script>
 </head>
 <body data-cat="${esc(a.category || "info")}">

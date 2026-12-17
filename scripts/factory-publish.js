@@ -66,8 +66,14 @@ function figureHtml(ph, idx) {
   return `        <figure class="article__figure">\n          <img src="${esc(ph.file)}" alt="${alt}" loading="${idx === 0 ? "eager" : "lazy"}">${cap}\n        </figure>`;
 }
 
+const AD_TOP = "3265568294", AD_MID = "1082258087";
+function adUnit(slot) {
+  return '        <div class="ad-container" aria-label="광고" style="text-align:center;margin:20px 0"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7143828779500885" data-ad-slot="' + slot + '" data-ad-format="auto" data-full-width-responsive="true"></ins></div>';
+}
+
 function buildBody(blocks, photos) {
   const out = [];
+  let h2seen = 0;
   const hero = photos[0];
   const extra = photos.slice(1);
   // 히어로: 본문 맨 앞
@@ -89,6 +95,8 @@ function buildBody(blocks, photos) {
   }
   blocks.forEach((b, i) => {
     if (b.t === "h2") {
+      h2seen++;
+      if (h2seen === 2) out.push(adUnit(AD_TOP)); // 첫 섹션 뒤 인아티클 광고
       out.push(`        <h2>${inlineMd(b.text)}</h2>`);
       if (place[i]) out.push(figureHtml(place[i], 1));
     } else if (b.t === "h3") {
@@ -123,6 +131,7 @@ function buildBody(blocks, photos) {
       else out.push(`        <p>${inlineMd(b.text)}</p>`);
     }
   });
+  out.push(adUnit(AD_MID)); // 본문 끝 인아티클 광고
   return out.join("\n");
 }
 
@@ -187,6 +196,14 @@ ${ogImage ? `  <meta property="og:image" content="${ogImage}">\n` : ""}
   <script type="application/ld+json">
   ${JSON.stringify(ld, null, 2).split("\n").join("\n  ")}
   </script>
+  <!-- Google tag (gtag.js) - GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JMGXSV1PJ2"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JMGXSV1PJ2');
+  </script>
   <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7143828779500885"
           crossorigin="anonymous"></script>
@@ -214,6 +231,7 @@ ${ageHub}      <div class="article__nav"><a class="btn" href="/category.html?cat
   <script src="/js/posts.js"></script>
   <script src="/js/site.js"></script>
 ${ageScript}  <script defer src="/js/analytics.js"></script>
+  <script>try{(adsbygoogle=window.adsbygoogle||[]).push({});(adsbygoogle=window.adsbygoogle||[]).push({});}catch(e){}</script>
 </body>
 </html>
 `;
