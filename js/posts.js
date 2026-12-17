@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "gastroenteritis-what-to-eat-porridge-banana-stage-diet",
+    title: "장염 먹어도 되는 음식, 죽·바나나는 언제부터? 단계별 식사법과 피해야 할 음식",
+    summary: "장염 때 먹어도 되는 음식을 첫날·회복기·일반식 단계별로 정리했습니다. 경구수액제와 이온음료 차이, 피해야 할 음식, 병원에 가야 할 신호까지 확인하세요.",
+    category: "info",
+    date: "2026-12-17",
+    url: "/posts/gastroenteritis-what-to-eat-porridge-banana-stage-diet.html",
+    image: "/img/gastroenteritis-what-to-eat-porridge-banana-stage-diet-1.jpg",
+  },
+  {
     id: "student-loan-age-limit-icl-35-graduate-40-general-55-by-birth-year-2027",
     title: "학자금대출 나이 제한, 몇 년생까지? 취업 후 상환 만 35세·대학원 만 40세 2027 출생연도별 정리",
     summary: "학자금대출 나이 제한을 대출 종류별로 정리했습니다. 취업 후 상환 학부 만 35세·대학원 만 40세, 일반 상환 만 55세 기준과 2027년 출생연도별 신청 가능 여부, 만 나이 계산 기준일까지 확인하세요.",
