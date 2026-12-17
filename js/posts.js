@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "bedding-washing-frequency-dust-mite",
+    title: "이불 세탁 주기 1~2주? 겨울 이불 진드기 없애는 온도와 집에서 빠는 순서",
+    summary: "이불 세탁 주기는 베갯잇·커버 1~2주, 알레르기 가족은 주 1회가 기본입니다. 60도 세탁이 필요한 이유, 고온 세탁이 안 되는 소재 관리법, 집에서 겨울 이불 빨고 말리는 순서를 정리했습니다.",
+    category: "info",
+    date: "2026-12-17",
+    url: "/posts/bedding-washing-frequency-dust-mite.html",
+    image: "/img/bedding-washing-frequency-dust-mite-1.jpg",
+  },
+  {
     id: "electric-scooter-age-limit-16-moped-license-fine-by-birth-year-2026",
     title: "전동킥보드 나이 제한 만 16세? 출생연도별 가능 나이와 면허·범칙금 정리(2026)",
     summary: "전동킥보드는 만 16세 이상, 원동기장치자전거면허 이상이 있어야 탈 수 있습니다. 2026·2027년 출생연도별 가능 나이, 무면허·안전모·2인 탑승 범칙금, 보호자 과태료, 공유 킥보드 대여 기준과 PM법 논의까지 정리했습니다.",
