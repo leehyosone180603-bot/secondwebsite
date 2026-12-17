@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "voice-loss-hoarseness-fast-recovery-whisper-2-weeks-ent",
+    title: "목소리 안 나올 때 빨리 낫는 법, 속삭이면 안 되는 이유와 2주 넘으면 병원 가야 할 신호",
+    summary: "송년회·감기 뒤 목소리 안 나올 때 빨리 낫는 법. 속삭이면 안 되는 이유, 수분·습도 관리, 피해야 할 습관, 회복 기간과 2주 이상이면 이비인후과에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-17",
+    url: "/posts/voice-loss-hoarseness-fast-recovery-whisper-2-weeks-ent.html",
+    image: "/img/voice-loss-hoarseness-fast-recovery-whisper-2-weeks-ent-1.jpg",
+  },
+  {
     id: "k-pass-age-criteria-youth-19-34-senior-65-by-birth-year-2027",
     title: "K패스 나이 기준 총정리: 청년 만 19~34세·어르신 65세, 2027 출생연도별 환급",
     summary: "K-패스 청년은 만 19~34세, 어르신은 만 65세 이상이면 환급률 30%입니다. 2026·2027년 출생연도별 해당 여부, 모두의카드 기준금액 차이, 만 35세·65세가 되는 해에 챙길 점을 정리했습니다.",
