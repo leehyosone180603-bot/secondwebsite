@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "winter-health-guide-hub-2026-2027",
+    title: "겨울 건강관리 총정리 2026~2027: 감기·한랭질환·심뇌혈관·건조·난방 안전 한눈에",
+    summary: "겨울철 건강관리를 한 페이지에 모았습니다. 감기·독감 등 호흡기 감염, 한랭질환, 겨울 심뇌혈관 위험, 피부 건조, 난방·실내환경 안전까지 주제별로 핵심 글을 연결해 바로 찾아볼 수 있습니다.",
+    category: "info",
+    date: "2026-12-17",
+    url: "/posts/winter-health-guide-hub-2026-2027.html",
+    image: "",
+  },
+  {
     id: "indigestion-chehaesseul-ttae-headache-cold-sweat-relief-warning-signs",
     title: "체했을 때 빨리 내리는 법: 두통·식은땀 대처와 손 따기 효과, 병원 가야 할 신호",
     summary: "체했을 때 명치 답답함·두통·식은땀이 생기는 이유와 집에서 할 수 있는 대처법, 손 따기·탄산음료의 실제 효과, 심장 문제 등 병원에 가야 할 위험 신호까지 정리했습니다.",
