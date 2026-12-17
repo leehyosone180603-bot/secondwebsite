@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "indigestion-chehaesseul-ttae-headache-cold-sweat-relief-warning-signs",
+    title: "체했을 때 빨리 내리는 법: 두통·식은땀 대처와 손 따기 효과, 병원 가야 할 신호",
+    summary: "체했을 때 명치 답답함·두통·식은땀이 생기는 이유와 집에서 할 수 있는 대처법, 손 따기·탄산음료의 실제 효과, 심장 문제 등 병원에 가야 할 위험 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-17",
+    url: "/posts/indigestion-chehaesseul-ttae-headache-cold-sweat-relief-warning-signs.html",
+    image: "/img/indigestion-chehaesseul-ttae-headache-cold-sweat-relief-warning-signs-1.jpg",
+  },
+  {
     id: "flu-free-vaccine-age-2026-2027-14-years-born-1961-pregnant",
     title: "독감 무료접종 나이 2026~2027: 14세 확대, 1961년생 이전 어르신·임신부 출생연도별 대상 정리",
     summary: "2026~2027절기 독감 무료접종 나이는 생후 6개월~14세(2012.1.1~2026.8.31 출생), 임신부, 1961년 이전 출생 어르신입니다. 1회·2회 접종 기준, 접종기간, 준비물까지 정리했습니다.",
