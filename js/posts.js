@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "flu-free-vaccine-age-2026-2027-14-years-born-1961-pregnant",
+    title: "독감 무료접종 나이 2026~2027: 14세 확대, 1961년생 이전 어르신·임신부 출생연도별 대상 정리",
+    summary: "2026~2027절기 독감 무료접종 나이는 생후 6개월~14세(2012.1.1~2026.8.31 출생), 임신부, 1961년 이전 출생 어르신입니다. 1회·2회 접종 기준, 접종기간, 준비물까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-17",
+    url: "/posts/flu-free-vaccine-age-2026-2027-14-years-born-1961-pregnant.html",
+    image: "/img/flu-free-vaccine-age-2026-2027-14-years-born-1961-pregnant-1.jpg",
+  },
+  {
     id: "voice-loss-hoarseness-fast-recovery-whisper-2-weeks-ent",
     title: "목소리 안 나올 때 빨리 낫는 법, 속삭이면 안 되는 이유와 2주 넘으면 병원 가야 할 신호",
     summary: "송년회·감기 뒤 목소리 안 나올 때 빨리 낫는 법. 속삭이면 안 되는 이유, 수분·습도 관리, 피해야 할 습관, 회복 기간과 2주 이상이면 이비인후과에 가야 할 신호를 정리했습니다.",
