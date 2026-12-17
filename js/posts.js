@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "high-risk-pregnancy-age-35-by-birth-year-medical-support-2027",
+    title: "고위험 산모 나이 기준 | 만 35세 계산법·출생연도별 대상·의료비 지원 2가지",
+    summary: "고위험 산모 나이 기준은 보통 분만 시 만 35세 이상입니다. 질환 기준 전국 의료비 지원(최대 300만 원)과 서울시 35세 이상 외래비 지원(최대 50만 원)의 차이, 출생연도별 계산법, 신청 서류를 정리했습니다.",
+    category: "calc",
+    date: "2026-12-18",
+    url: "/posts/high-risk-pregnancy-age-35-by-birth-year-medical-support-2027.html",
+    image: "/img/high-risk-pregnancy-age-35-by-birth-year-medical-support-2027-1.jpg",
+  },
+  {
     id: "cold-medicine-with-tylenol-acetaminophen-overlap-daily-max-4000mg",
     title: "종합감기약 타이레놀 같이 먹어도 될까? 아세트아미노펜 중복 확인법과 하루 최대량",
     summary: "종합감기약과 타이레놀을 함께 먹으면 아세트아미노펜이 겹칠 수 있습니다. 하루 최대량 계산법, 성분표 확인 3가지, 열이 안 내릴 때 대안과 FAQ를 정리했습니다.",
