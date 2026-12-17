@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "student-loan-age-limit-icl-35-graduate-40-general-55-by-birth-year-2027",
+    title: "학자금대출 나이 제한, 몇 년생까지? 취업 후 상환 만 35세·대학원 만 40세 2027 출생연도별 정리",
+    summary: "학자금대출 나이 제한을 대출 종류별로 정리했습니다. 취업 후 상환 학부 만 35세·대학원 만 40세, 일반 상환 만 55세 기준과 2027년 출생연도별 신청 가능 여부, 만 나이 계산 기준일까지 확인하세요.",
+    category: "calc",
+    date: "2026-12-17",
+    url: "/posts/student-loan-age-limit-icl-35-graduate-40-general-55-by-birth-year-2027.html",
+    image: "/img/student-loan-age-limit-icl-35-graduate-40-general-55-by-birth-year-2027-1.jpg",
+  },
+  {
     id: "winter-health-guide-hub-2026-2027",
     title: "겨울 건강관리 총정리 2026~2027: 감기·한랭질환·심뇌혈관·건조·난방 안전 한눈에",
     summary: "겨울철 건강관리를 한 페이지에 모았습니다. 감기·독감 등 호흡기 감염, 한랭질환, 겨울 심뇌혈관 위험, 피부 건조, 난방·실내환경 안전까지 주제별로 핵심 글을 연결해 바로 찾아볼 수 있습니다.",
