@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "cold-medicine-with-tylenol-acetaminophen-overlap-daily-max-4000mg",
+    title: "종합감기약 타이레놀 같이 먹어도 될까? 아세트아미노펜 중복 확인법과 하루 최대량",
+    summary: "종합감기약과 타이레놀을 함께 먹으면 아세트아미노펜이 겹칠 수 있습니다. 하루 최대량 계산법, 성분표 확인 3가지, 열이 안 내릴 때 대안과 FAQ를 정리했습니다.",
+    category: "info",
+    date: "2026-12-18",
+    url: "/posts/cold-medicine-with-tylenol-acetaminophen-overlap-daily-max-4000mg.html",
+    image: "/img/cold-medicine-with-tylenol-acetaminophen-overlap-daily-max-4000mg-1.jpg",
+  },
+  {
     id: "middle-school-entrance-age-2027-born-2014-by-birth-year-assignment-schedule",
     title: "2027 중학교 입학 나이, 2014년생이 대상일까? 출생연도별 입학 연도와 배정 일정 정리",
     summary: "2027 중학교 입학 나이를 출생연도로 정리했습니다. 2014년생이 2027년 3월 입학 대상이며, 입학 시 만 나이, 조기입학·유예 시 기준, 중학교 배정 원서·결과 발표 일정까지 확인하세요.",
