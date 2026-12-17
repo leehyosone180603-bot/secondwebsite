@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "k-pass-age-criteria-youth-19-34-senior-65-by-birth-year-2027",
+    title: "K패스 나이 기준 총정리: 청년 만 19~34세·어르신 65세, 2027 출생연도별 환급",
+    summary: "K-패스 청년은 만 19~34세, 어르신은 만 65세 이상이면 환급률 30%입니다. 2026·2027년 출생연도별 해당 여부, 모두의카드 기준금액 차이, 만 35세·65세가 되는 해에 챙길 점을 정리했습니다.",
+    category: "calc",
+    date: "2026-12-17",
+    url: "/posts/k-pass-age-criteria-youth-19-34-senior-65-by-birth-year-2027.html",
+    image: "/img/k-pass-age-criteria-youth-19-34-senior-65-by-birth-year-2027-1.jpg",
+  },
+  {
     id: "bedding-washing-frequency-dust-mite",
     title: "이불 세탁 주기 1~2주? 겨울 이불 진드기 없애는 온도와 집에서 빠는 순서",
     summary: "이불 세탁 주기는 베갯잇·커버 1~2주, 알레르기 가족은 주 1회가 기본입니다. 60도 세탁이 필요한 이유, 고온 세탁이 안 되는 소재 관리법, 집에서 겨울 이불 빨고 말리는 순서를 정리했습니다.",
