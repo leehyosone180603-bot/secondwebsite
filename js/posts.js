@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "denture-health-insurance-age-65-born-1962-2027-copay-30-every-7-years",
+    title: "틀니 건강보험 나이 만 65세, 2027년 1962년생은 생일부터? 본인부담 30%·7년 1회 정리",
+    summary: "틀니 건강보험 나이는 만 65세, 생일이 지난 날부터 적용됩니다. 2027년 1962년생 적용 시기, 보험 되는 틀니 종류, 본인부담 30%와 예상 비용, 한 턱당 7년 1회·재제작 예외, 치과 등록 절차를 정리했습니다.",
+    category: "calc",
+    date: "2026-12-19",
+    url: "/posts/denture-health-insurance-age-65-born-1962-2027-copay-30-every-7-years.html",
+    image: "/img/denture-health-insurance-age-65-born-1962-2027-copay-30-every-7-years-1.jpg",
+  },
+  {
     id: "cold-wind-headache-causes-temple-pain-warning-signs",
     title: "찬바람 두통 원인, 관자놀이 지끈거릴 때 위치별 구분과 병원 가야 할 신호",
     summary: "찬바람만 쐬면 관자놀이·이마가 아픈 이유를 혈관 수축, 근육 긴장, 온도 차, 기압 변화로 나눠 정리하고, 생활 속 예방법과 바로 진료가 필요한 위험 신호를 알려드립니다.",
