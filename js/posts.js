@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "bppv-otolith-vertigo-symptoms-vs-stroke-repositioning-recurrence",
+    title: "이석증 증상, 돌아누울 때 빙글 도는 어지럼? 뇌졸중 구별 신호와 이석치환술·재발 관리",
+    summary: "누울 때·일어날 때 1분 안쪽으로 빙글 도는 어지럼, 이석증 증상일 수 있습니다. 뇌졸중·메니에르병과 구별할 신호, 이비인후과 이석치환술, 재발을 줄이는 생활 습관을 정리했습니다.",
+    category: "info",
+    date: "2026-12-18",
+    url: "/posts/bppv-otolith-vertigo-symptoms-vs-stroke-repositioning-recurrence.html",
+    image: "/img/bppv-otolith-vertigo-symptoms-vs-stroke-repositioning-recurrence-1.jpg",
+  },
+  {
     id: "minor-lodging-age-2027-born-2009-mixed-gender-stay-ban-parental-consent",
     title: "미성년자 숙박 나이 2027 | 2009년생부터 청소년·혼숙 금지와 보호자 동의서 정리",
     summary: "미성년자 숙박 나이를 청소년보호법 연 나이 기준으로 정리했습니다. 2027년엔 2009년생부터 청소년이며, 혼숙 금지 범위, 동성 친구 숙박, 보호자 동의서 인정 여부, 예약 전 체크리스트를 확인하세요.",
