@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "childcare-service-idolbom-age-criteria-under-12-by-birth-year-2027",
+    title: "아이돌봄서비스 나이 기준, 만 12세 이하 출생연도별 정리와 정부지원 소득·시간 조건(2026)",
+    summary: "아이돌봄서비스 나이 기준은 시간제 만 3개월~만 12세, 영아종일제 만 36개월 이하입니다. 2027년 출생연도별 대상, 중위소득 250% 정부지원 조건, 연 960시간·요금과 신청 방법을 정리했습니다.",
+    category: "calc",
+    date: "2026-12-18",
+    url: "/posts/childcare-service-idolbom-age-criteria-under-12-by-birth-year-2027.html",
+    image: "/img/childcare-service-idolbom-age-criteria-under-12-by-birth-year-2027-1.jpg",
+  },
+  {
     id: "bppv-otolith-vertigo-symptoms-vs-stroke-repositioning-recurrence",
     title: "이석증 증상, 돌아누울 때 빙글 도는 어지럼? 뇌졸중 구별 신호와 이석치환술·재발 관리",
     summary: "누울 때·일어날 때 1분 안쪽으로 빙글 도는 어지럼, 이석증 증상일 수 있습니다. 뇌졸중·메니에르병과 구별할 신호, 이비인후과 이석치환술, 재발을 줄이는 생활 습관을 정리했습니다.",
