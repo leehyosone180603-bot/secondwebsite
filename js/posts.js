@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "mouth-ulcer-fast-healing-ointment-patch-when-to-see-doctor",
+    title: "구내염 빨리 낫는 법, 연고·패치·가글 중 뭘 쓸까? 재발 원인과 2주 넘으면 병원 가야 할 신호",
+    summary: "구내염 빨리 낫는 법을 정리했습니다. 아프타성 구내염 구별법, 약국 연고·패치·가글 고르는 기준, 회복을 늦추는 습관, 재발 시 확인할 결핍, 2주 넘으면 병원 가야 할 신호까지.",
+    category: "info",
+    date: "2026-12-18",
+    url: "/posts/mouth-ulcer-fast-healing-ointment-patch-when-to-see-doctor.html",
+    image: "/img/mouth-ulcer-fast-healing-ointment-patch-when-to-see-doctor-1.jpg",
+  },
+  {
     id: "high-risk-pregnancy-age-35-by-birth-year-medical-support-2027",
     title: "고위험 산모 나이 기준 | 만 35세 계산법·출생연도별 대상·의료비 지원 2가지",
     summary: "고위험 산모 나이 기준은 보통 분만 시 만 35세 이상입니다. 질환 기준 전국 의료비 지원(최대 300만 원)과 서울시 35세 이상 외래비 지원(최대 50만 원)의 차이, 출생연도별 계산법, 신청 서류를 정리했습니다.",
