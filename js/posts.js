@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "winter-knee-pain-causes-warm-vs-cold-compress-arthritis-signs",
+    title: "겨울 무릎 통증 원인, 추우면 더 아픈 이유와 온찜질·냉찜질 구분법·병원 가야 할 신호",
+    summary: "겨울만 되면 무릎이 뻣뻣하고 더 아픈 이유는 근육·인대 경직과 혈류 감소 때문입니다. 퇴행성·류마티스 관절염 구별 단서, 온찜질과 냉찜질 기준, 생활 관리법과 병원 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-18",
+    url: "/posts/winter-knee-pain-causes-warm-vs-cold-compress-arthritis-signs.html",
+    image: "/img/winter-knee-pain-causes-warm-vs-cold-compress-arthritis-signs-1.jpg",
+  },
+  {
     id: "childcare-service-idolbom-age-criteria-under-12-by-birth-year-2027",
     title: "아이돌봄서비스 나이 기준, 만 12세 이하 출생연도별 정리와 정부지원 소득·시간 조건(2026)",
     summary: "아이돌봄서비스 나이 기준은 시간제 만 3개월~만 12세, 영아종일제 만 36개월 이하입니다. 2027년 출생연도별 대상, 중위소득 250% 정부지원 조건, 연 960시간·요금과 신청 방법을 정리했습니다.",
