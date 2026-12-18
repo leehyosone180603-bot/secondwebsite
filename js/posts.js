@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "minor-lodging-age-2027-born-2009-mixed-gender-stay-ban-parental-consent",
+    title: "미성년자 숙박 나이 2027 | 2009년생부터 청소년·혼숙 금지와 보호자 동의서 정리",
+    summary: "미성년자 숙박 나이를 청소년보호법 연 나이 기준으로 정리했습니다. 2027년엔 2009년생부터 청소년이며, 혼숙 금지 범위, 동성 친구 숙박, 보호자 동의서 인정 여부, 예약 전 체크리스트를 확인하세요.",
+    category: "calc",
+    date: "2026-12-18",
+    url: "/posts/minor-lodging-age-2027-born-2009-mixed-gender-stay-ban-parental-consent.html",
+    image: "/img/minor-lodging-age-2027-born-2009-mixed-gender-stay-ban-parental-consent-1.jpg",
+  },
+  {
     id: "mouth-ulcer-fast-healing-ointment-patch-when-to-see-doctor",
     title: "구내염 빨리 낫는 법, 연고·패치·가글 중 뭘 쓸까? 재발 원인과 2주 넘으면 병원 가야 할 신호",
     summary: "구내염 빨리 낫는 법을 정리했습니다. 아프타성 구내염 구별법, 약국 연고·패치·가글 고르는 기준, 회복을 늦추는 습관, 재발 시 확인할 결핍, 2주 넘으면 병원 가야 할 신호까지.",
