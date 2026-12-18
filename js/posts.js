@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "cold-wind-headache-causes-temple-pain-warning-signs",
+    title: "찬바람 두통 원인, 관자놀이 지끈거릴 때 위치별 구분과 병원 가야 할 신호",
+    summary: "찬바람만 쐬면 관자놀이·이마가 아픈 이유를 혈관 수축, 근육 긴장, 온도 차, 기압 변화로 나눠 정리하고, 생활 속 예방법과 바로 진료가 필요한 위험 신호를 알려드립니다.",
+    category: "info",
+    date: "2026-12-19",
+    url: "/posts/cold-wind-headache-causes-temple-pain-warning-signs.html",
+    image: "/img/cold-wind-headache-causes-temple-pain-warning-signs-1.jpg",
+  },
+  {
     id: "long-term-care-grade-application-age-65-under-geriatric-disease-2027-by-birth-year",
     title: "장기요양등급 신청 나이, 65세 미만도 가능한 조건과 2027 출생연도별 정리",
     summary: "장기요양등급 신청 나이는 만 65세 이상, 또는 치매·뇌혈관질환·파킨슨병 등 노인성 질병이 있는 65세 미만입니다. 2027년 출생연도별 신청 가능 여부, 등급 점수 기준, 서류, 본인부담률(2026년 기준)을 정리했습니다.",
