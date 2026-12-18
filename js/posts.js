@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "long-term-care-grade-application-age-65-under-geriatric-disease-2027-by-birth-year",
+    title: "장기요양등급 신청 나이, 65세 미만도 가능한 조건과 2027 출생연도별 정리",
+    summary: "장기요양등급 신청 나이는 만 65세 이상, 또는 치매·뇌혈관질환·파킨슨병 등 노인성 질병이 있는 65세 미만입니다. 2027년 출생연도별 신청 가능 여부, 등급 점수 기준, 서류, 본인부담률(2026년 기준)을 정리했습니다.",
+    category: "calc",
+    date: "2026-12-18",
+    url: "/posts/long-term-care-grade-application-age-65-under-geriatric-disease-2027-by-birth-year.html",
+    image: "/img/long-term-care-grade-application-age-65-under-geriatric-disease-2027-by-birth-year-1.jpg",
+  },
+  {
     id: "winter-knee-pain-causes-warm-vs-cold-compress-arthritis-signs",
     title: "겨울 무릎 통증 원인, 추우면 더 아픈 이유와 온찜질·냉찜질 구분법·병원 가야 할 신호",
     summary: "겨울만 되면 무릎이 뻣뻣하고 더 아픈 이유는 근육·인대 경직과 혈류 감소 때문입니다. 퇴행성·류마티스 관절염 구별 단서, 온찜질과 냉찜질 기준, 생활 관리법과 병원 가야 할 신호를 정리했습니다.",
