@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "winter-constipation-causes",
+    title: "겨울 변비 원인 4가지, 물 덜 마시고 덜 움직이면 장도 멈춘다",
+    summary: "겨울 변비 원인은 수분 부족, 활동량 감소, 채소 줄어든 식단, 배변 미루는 습관입니다. 물 마시는 법, 식이섬유 늘리는 요령, 병원 가야 할 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-19",
+    url: "/posts/winter-constipation-causes.html",
+    image: "/img/winter-constipation-causes-1.jpg",
+  },
+  {
     id: "denture-health-insurance-age-65-born-1962-2027-copay-30-every-7-years",
     title: "틀니 건강보험 나이 만 65세, 2027년 1962년생은 생일부터? 본인부담 30%·7년 1회 정리",
     summary: "틀니 건강보험 나이는 만 65세, 생일이 지난 날부터 적용됩니다. 2027년 1962년생 적용 시기, 보험 되는 틀니 종류, 본인부담 30%와 예상 비용, 한 턱당 7년 1회·재제작 예외, 치과 등록 절차를 정리했습니다.",

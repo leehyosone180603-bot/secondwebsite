@@ -1,0 +1,101 @@
+{
+  "slug": "winter-constipation-causes",
+  "series": "info",
+  "title": "冬の便秘の原因4つ、水分不足と運動不足で腸も止まる",
+  "url": "/ja/posts/winter-constipation-causes.html",
+  "keyword": "冬",
+  "hooks": [
+    "冬の便秘の原因4つ？",
+    "冬、知っておきたい3つのポイント"
+  ],
+  "hookTypes": [
+    "myth",
+    "number"
+  ],
+  "hashtags": [
+    "#健康",
+    "#健康情報"
+  ],
+  "image": "social/x/winter-constipation-causes/card.png",
+  "posts": {
+    "a": {
+      "body": "冬の便秘の原因4つ？\n\n✅ のどの渇きを感じにくい高齢の方は\n✅ コーヒー・緑茶を水の代わりに飲む習慣も\n✅ 年末の飲み会が続くと\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "text": "冬の便秘の原因4つ？\n\n✅ のどの渇きを感じにくい高齢の方は\n✅ コーヒー・緑茶を水の代わりに飲む習慣も\n✅ 年末の飲み会が続くと\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/winter-constipation-causes.html?utm_source=x&utm_medium=social&utm_campaign=winter-constipation-causes&utm_content=reply_a",
+      "hookType": "myth",
+      "link": "https://healthfortune.co.kr/ja/posts/winter-constipation-causes.html?utm_source=x&utm_medium=social&utm_campaign=winter-constipation-causes&utm_content=reply_a",
+      "weighted": 211,
+      "charCount": 115,
+      "ok": true
+    },
+    "b": {
+      "body": "冬、知っておきたい3つのポイント\n\n✅ のどの渇きを感じにくい高齢の方は\n✅ コーヒー・緑茶を水の代わりに飲む習慣も\n✅ 年末の飲み会が続くと\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "text": "冬、知っておきたい3つのポイント\n\n✅ のどの渇きを感じにくい高齢の方は\n✅ コーヒー・緑茶を水の代わりに飲む習慣も\n✅ 年末の飲み会が続くと\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/winter-constipation-causes.html?utm_source=x&utm_medium=social&utm_campaign=winter-constipation-causes&utm_content=reply_b",
+      "hookType": "number",
+      "link": "https://healthfortune.co.kr/ja/posts/winter-constipation-causes.html?utm_source=x&utm_medium=social&utm_campaign=winter-constipation-causes&utm_content=reply_b",
+      "weighted": 253,
+      "charCount": 137,
+      "ok": true
+    }
+  },
+  "variants": [
+    {
+      "variant": "a",
+      "hookType": "myth",
+      "body": "冬の便秘の原因4つ？\n\n✅ のどの渇きを感じにくい高齢の方は\n✅ コーヒー・緑茶を水の代わりに飲む習慣も\n✅ 年末の飲み会が続くと\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/winter-constipation-causes.html?utm_source=x&utm_medium=social&utm_campaign=winter-constipation-causes&utm_content=reply_a",
+      "charCount": 115,
+      "image": "social/x/winter-constipation-causes/card.png"
+    },
+    {
+      "variant": "b",
+      "hookType": "number",
+      "body": "冬、知っておきたい3つのポイント\n\n✅ のどの渇きを感じにくい高齢の方は\n✅ コーヒー・緑茶を水の代わりに飲む習慣も\n✅ 年末の飲み会が続くと\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/winter-constipation-causes.html?utm_source=x&utm_medium=social&utm_campaign=winter-constipation-causes&utm_content=reply_b",
+      "charCount": 137,
+      "image": "social/x/winter-constipation-causes/card.png"
+    }
+  ],
+  "checklist": [
+    "のどの渇きを感じにくい高齢の方は",
+    "コーヒー・緑茶を水の代わりに飲む習慣も",
+    "年末の飲み会が続くと"
+  ],
+  "points": [
+    "のどの渇きを感じにくい高齢の方は",
+    "コーヒー・緑茶を水の代わりに飲む習慣も",
+    "年末の飲み会が続くと"
+  ],
+  "card": {
+    "vertical": "card.png",
+    "og": "card_og.png",
+    "alt": "この記事のポイント：のどの渇きを感じにくい高齢の方は、コーヒー・緑茶を水の代わりに飲む習慣も、年末の飲み会が続くと。健康フロー。"
+  },
+  "cardResults": [
+    {
+      "file": "card.png",
+      "path": "/home/user/secondwebsite/social/x/winter-constipation-causes/card.png",
+      "w": 1080,
+      "h": 1350,
+      "overflow": false,
+      "bytes": 375364,
+      "over1mb": false
+    },
+    {
+      "file": "card_og.png",
+      "path": "/home/user/secondwebsite/social/x/winter-constipation-causes/card_og.png",
+      "w": 1200,
+      "h": 675,
+      "overflow": false,
+      "bytes": 224919,
+      "over1mb": false
+    }
+  ],
+  "forbidden": {
+    "a": [],
+    "b": [],
+    "hooks": []
+  },
+  "generatedAt": "2026-12-18T21:12:48.892Z"
+}
