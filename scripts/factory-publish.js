@@ -93,10 +93,16 @@ function buildBody(blocks, photos) {
     let hp = h2Positions.length - 1;
     while (pi < extra.length && hp >= 0) { if (!place[h2Positions[hp]]) place[h2Positions[hp]] = extra[pi++]; hp--; }
   }
+  // AD_MID: 본문 끝(스크롤 도달률·CTR 0)이 아니라 중간 H2 앞에 배치 → 노출·클릭률 개선
+  const totalH2 = h2Positions.length;
+  let midTargetH2 = totalH2 >= 3 ? Math.min(totalH2 - 1, Math.ceil(totalH2 * 0.6)) : 0;
+  if (midTargetH2 === 2) midTargetH2 = 3; // AD_TOP(2번째 H2)와 중복 방지
+  let midPlaced = false;
   blocks.forEach((b, i) => {
     if (b.t === "h2") {
       h2seen++;
       if (h2seen === 2) out.push(adUnit(AD_TOP)); // 첫 섹션 뒤 인아티클 광고
+      if (midTargetH2 && h2seen === midTargetH2) { out.push(adUnit(AD_MID)); midPlaced = true; } // 중간 인아티클 광고
       out.push(`        <h2>${inlineMd(b.text)}</h2>`);
       if (place[i]) out.push(figureHtml(place[i], 1));
     } else if (b.t === "h3") {
@@ -131,7 +137,7 @@ function buildBody(blocks, photos) {
       else out.push(`        <p>${inlineMd(b.text)}</p>`);
     }
   });
-  out.push(adUnit(AD_MID)); // 본문 끝 인아티클 광고
+  if (!midPlaced) out.push(adUnit(AD_MID)); // 짧은 글 폴백(H2 3개 미만)
   return out.join("\n");
 }
 
