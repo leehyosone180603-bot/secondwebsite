@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "knee-replacement-surgery-support-age-60-low-income-2027-by-birth-year",
+    title: "무릎 인공관절 수술 지원 나이 만 60세, 2027년 출생연도별 대상과 120만 원 신청법",
+    summary: "무릎 인공관절 수술비 지원 나이는 만 60세 이상입니다. 2027년 기준 1966·1967년생 대상 여부, 수급자·차상위 소득 조건, 한쪽 120만 원 지원 범위, 보건소 신청 서류와 수술 전 신청 주의사항을 정리했습니다.",
+    category: "calc",
+    date: "2026-12-19",
+    url: "/posts/knee-replacement-surgery-support-age-60-low-income-2027-by-birth-year.html",
+    image: "/img/knee-replacement-surgery-support-age-60-low-income-2027-by-birth-year-1.jpg",
+  },
+  {
     id: "phlegm-color-meaning-yellow-green-blood",
     title: "가래 색깔 의미 총정리, 노란 가래·초록 가래·피 섞인 가래 병원 가야 할 때",
     summary: "가래 색깔 의미를 색별로 정리했습니다. 노란 가래·초록 가래는 색만으로 세균 감염을 단정할 수 없는 이유, 피 섞인 가래와 분홍 거품 가래의 위험 신호, 3주 이상 기침 등 병원에 가야 할 기준과 집에서 관리하는 법까지 담았습니다.",
