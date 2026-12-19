@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "phlegm-color-meaning-yellow-green-blood",
+    title: "가래 색깔 의미 총정리, 노란 가래·초록 가래·피 섞인 가래 병원 가야 할 때",
+    summary: "가래 색깔 의미를 색별로 정리했습니다. 노란 가래·초록 가래는 색만으로 세균 감염을 단정할 수 없는 이유, 피 섞인 가래와 분홍 거품 가래의 위험 신호, 3주 이상 기침 등 병원에 가야 할 기준과 집에서 관리하는 법까지 담았습니다.",
+    category: "info",
+    date: "2026-12-19",
+    url: "/posts/phlegm-color-meaning-yellow-green-blood.html",
+    image: "/img/phlegm-color-meaning-yellow-green-blood-1.jpg",
+  },
+  {
     id: "car-insurance-driver-age-limit-rider-21-26-30-by-birth-year-2027",
     title: "자동차보험 연령특약 나이, 만 21·26·30세 몇 년생부터? 2027 출생연도별 기준과 보상 제외 주의",
     summary: "자동차보험 연령특약 나이는 가장 어린 운전자의 주민등록상 만 나이로 정합니다. 2027년 출생연도별 만 21·24·26·30·35세 충족 시점, 기준 미달 사고 시 대인배상Ⅰ만 보상되는 이유, 자녀 면허 취득 후 점검 순서를 정리했습니다.",
