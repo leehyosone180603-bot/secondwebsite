@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "neck-stiffness-dam-relief-cold-warm-compress-when-to-see-doctor",
+    title: "목 담 걸렸을 때 푸는 법: 냉찜질·온찜질 순서와 병원 가야 할 신호",
+    summary: "자고 일어나 목이 안 돌아갈 때 집에서 할 수 있는 냉·온찜질 순서와 스트레칭, 피해야 할 행동, 팔 저림·발열 등 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-19",
+    url: "/posts/neck-stiffness-dam-relief-cold-warm-compress-when-to-see-doctor.html",
+    image: "/img/neck-stiffness-dam-relief-cold-warm-compress-when-to-see-doctor-1.jpg",
+  },
+  {
     id: "knee-replacement-surgery-support-age-60-low-income-2027-by-birth-year",
     title: "무릎 인공관절 수술 지원 나이 만 60세, 2027년 출생연도별 대상과 120만 원 신청법",
     summary: "무릎 인공관절 수술비 지원 나이는 만 60세 이상입니다. 2027년 기준 1966·1967년생 대상 여부, 수급자·차상위 소득 조건, 한쪽 120만 원 지원 범위, 보건소 신청 서류와 수술 전 신청 주의사항을 정리했습니다.",
