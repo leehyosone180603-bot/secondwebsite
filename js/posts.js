@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "child-tax-credit-age-criteria-under-18-2027-by-birth-year",
+    title: "자녀장려금 나이 기준 18세 미만, 2027년 신청 몇 년생까지? 출생연도별 정리",
+    summary: "자녀장려금 나이 기준은 과세연도 말 만 18세 미만입니다. 2027년 신청 시 2009년 이후 출생은 해당, 2008년생은 확인 필요. 중증장애인 예외, 소득 7천만 원·재산 2억 4천만 원 요건과 지급액을 정리했습니다.",
+    category: "calc",
+    date: "2026-12-19",
+    url: "/posts/child-tax-credit-age-criteria-under-18-2027-by-birth-year.html",
+    image: "/img/child-tax-credit-age-criteria-under-18-2027-by-birth-year-1.jpg",
+  },
+  {
     id: "neck-stiffness-dam-relief-cold-warm-compress-when-to-see-doctor",
     title: "목 담 걸렸을 때 푸는 법: 냉찜질·온찜질 순서와 병원 가야 할 신호",
     summary: "자고 일어나 목이 안 돌아갈 때 집에서 할 수 있는 냉·온찜질 순서와 스트레칭, 피해야 할 행동, 팔 저림·발열 등 병원에 가야 할 신호를 정리했습니다.",
