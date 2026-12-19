@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "car-insurance-driver-age-limit-rider-21-26-30-by-birth-year-2027",
+    title: "자동차보험 연령특약 나이, 만 21·26·30세 몇 년생부터? 2027 출생연도별 기준과 보상 제외 주의",
+    summary: "자동차보험 연령특약 나이는 가장 어린 운전자의 주민등록상 만 나이로 정합니다. 2027년 출생연도별 만 21·24·26·30·35세 충족 시점, 기준 미달 사고 시 대인배상Ⅰ만 보상되는 이유, 자녀 면허 취득 후 점검 순서를 정리했습니다.",
+    category: "calc",
+    date: "2026-12-19",
+    url: "/posts/car-insurance-driver-age-limit-rider-21-26-30-by-birth-year-2027.html",
+    image: "/img/car-insurance-driver-age-limit-rider-21-26-30-by-birth-year-2027-1.jpg",
+  },
+  {
     id: "child-allowance-age-8-amount-monthly",
     title: "아동수당 나이 만 8세 미만, 월 10만 원 언제까지? 신청·부모급여 중복 정리",
     summary: "아동수당은 만 8세 미만(0~95개월) 모든 아동에게 월 10만 원을 소득과 무관하게 지급합니다. 몇 년생까지 받는지, 신청 방법, 부모급여와 중복 수령까지 정리했습니다.",
