@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "shingles-early-symptoms-one-sided-pain-before-rash-72-hours",
+    title: "대상포진 초기증상, 물집 전 한쪽 통증이 신호? 골든타임 72시간과 구별법",
+    summary: "대상포진 초기증상은 물집보다 한쪽 띠 모양 통증이 먼저 오는 경우가 많습니다. 감기몸살·담 결림과 구별법, 발진 후 72시간 골든타임, 얼굴·눈·귀 대상포진 주의점, 전염 여부와 집에서 관리법을 정리했습니다.",
+    category: "info",
+    date: "2026-12-19",
+    url: "/posts/shingles-early-symptoms-one-sided-pain-before-rash-72-hours.html",
+    image: "/img/shingles-early-symptoms-one-sided-pain-before-rash-72-hours-1.jpg",
+  },
+  {
     id: "unemployment-benefit-age-limit-65-hired-before-after-born-1962-2027",
     title: "실업급여 나이 제한 만 65세, 2027년 1962년생은? 65세 전·후 입사 차이와 수급 조건",
     summary: "실업급여 나이 제한은 만 65세 이후 새로 입사했는지가 기준입니다. 2027년 1962년생 적용 시기, 65세 전·후 입사 사례, 180일 수급 조건, 50세 이상 소정급여일수와 2026년 상·하한액, 개정 논의 현황을 정리했습니다.",

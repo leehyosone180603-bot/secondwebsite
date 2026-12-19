@@ -1,19 +1,18 @@
-# X 게시 예정 — 2026-12-18
+# X 게시 예정 — 2026-12-19
 
-_대기 272건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初回リプ)** 을 직접 달아 링크를 넣으세요._
+_대기 274건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初回リプ)** 을 직접 달아 링크를 넣으세요._
 
-## 07:30 JST · kbeauty-fermented-food-skin (B)
+## 09:00 JST · kbeauty-korea-dermatology-tips (A)
 
 **본문:**
 
 ```
-実は逆効果かも？発酵食品
+今すぐできる韓国6つのチェック
 
-✅ 発酵食品を食べる習慣がほとん…
-✅ 野菜・海藻・豆類などの食物繊維が不足…
-✅ 外食や加工食品が多く
+✅ 受診したい医療機関が
+✅ 日本語または英語での通訳・対応があるか確認した
+✅ 費用の目安と、現金・カードなど支払い方法を確認した
 
-あとで見返せるように保存推奨📌
 気になるサインが続くときは、無理せず医師にご相談ください。
 あなたはいくつ当てはまりましたか？
 
@@ -24,55 +23,26 @@ _대기 272건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初�
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/kbeauty-fermented-food-skin.html?utm_source=x&utm_medium=social&utm_campaign=kbeauty-fermented-food-skin&utm_content=reply_b
+https://healthfortune.co.kr/ja/posts/kbeauty-korea-dermatology-tips.html?utm_source=x&utm_medium=social&utm_campaign=kbeauty-korea-dermatology-tips&utm_content=reply_a
 ```
 
-이미지: `social/x/kbeauty-fermented-food-skin/card.png` · 대체텍스트: セルフチェック：発酵食品を食べる習慣がほとんどない、野菜・海藻・豆類などの食物繊維が不足し…、外食や加工食品が多く、塩分が多くなりがち、水分をあまりとらない、食事の時間が不規則な日が続いている、睡眠不足やストレスが重なっている。当てはまる数を確認。健康フロー。
+이미지: `social/x/kbeauty-korea-dermatology-tips/card.png` · 대체텍스트: セルフチェック：受診したい医療機関が、日本語または英語での通訳、費用の目安と、現金・カードなど支払い方…、受けたい内容について、帰国後に経過を相談できる日本の皮膚科を…、自分のアレルギーや持病。当てはまる数を確認。健康フロー。
 
 ---
 
-## 12:10 JST · kbeauty-beauty-sleep (B)
+## 12:10 JST · winter-frequent-nosebleeds-causes-first-aid (A)
 
 **본문:**
 
 ```
-実は逆効果かも？肌
+実は逆効果かも？冬
 
-✅ 朝、目覚めても「休めた感じ」が乏しい
-✅ 寝つくまでに30分以上かかる日が多い
-✅ 夜中に何度も目が覚める
+✅ 鼻を強くかむ、片方ずつ力を入れてかむ習慣
+✅ 指で鼻のかさぶたをはがす行動
+✅ かぜ・鼻炎で鼻を頻繁にかむ時期
 
-あとで見返せるように保存推奨📌
-気になるサインが続くときは、無理せず医師にご相談ください。
-あなたはいくつ当てはまりましたか？
-
-#韓国コスメ #インナーケア
-```
-
-⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
-
-```
-詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/kbeauty-beauty-sleep.html?utm_source=x&utm_medium=social&utm_campaign=kbeauty-beauty-sleep&utm_content=reply_b
-```
-
-이미지: `social/x/kbeauty-beauty-sleep/card.png` · 대체텍스트: セルフチェック：朝、目覚めても「休めた感じ」が乏しい、寝つくまでに30分以上かかる日が多い、夜中に何度も目が覚める、休日に平日より2時間以上長く寝てしまう、日中に強い眠気で生活に支障が出る、就寝直前までスマホの画面を見ている。当てはまる数を確認。健康フロー。
-
----
-
-## 15:30 JST · icy-road-fall-prevention-hip-fracture-signs (A)
-
-**본문:**
-
-```
-今すぐできる凍結路4つのチェック
-
-✅ 靴：靴底の溝が深いゴム底を選ぶ。革靴や…
-✅ 両手を空ける：ポケットに手を入れると転…
-✅ 時間の調整：気温が最も低い早朝と日没後…
-
-気になるサインが続くときは、無理せず医師にご相談ください。
-あなたはいくつ当てはまりましたか？
+今日からできるものを一つ選んでみてください。
+あなたはどれから試しますか？
 
 #健康 #健康情報
 ```
@@ -81,66 +51,94 @@ https://healthfortune.co.kr/ja/posts/kbeauty-beauty-sleep.html?utm_source=x&utm_
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/icy-road-fall-prevention-hip-fracture-signs.html?utm_source=x&utm_medium=social&utm_campaign=icy-road-fall-prevention-hip-fracture-signs&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/winter-frequent-nosebleeds-causes-first-aid.html?utm_source=x&utm_medium=social&utm_campaign=winter-frequent-nosebleeds-causes-first-aid&utm_content=reply_a
 ```
 
-이미지: `social/x/icy-road-fall-prevention-hip-fracture-signs/card.png` · 대체텍스트: セルフチェック：靴：靴底の溝が深いゴム底を選ぶ。革靴や…、両手を空ける：ポケットに手を入れると転…、時間の調整：気温が最も低い早朝と日没後…、杖：普段杖を使うなら。当てはまる数を確認。健康フロー。
+이미지: `social/x/winter-frequent-nosebleeds-causes-first-aid/card.png` · 대체텍스트: この記事のポイント：鼻を強くかむ、片方ずつ力を入れてかむ習慣、指で鼻のかさぶたをはがす行動、かぜ・鼻炎で鼻を頻繁にかむ時期、ヒーターや温風を顔のほうへ直接あてる環境。健康フロー。
 
 ---
 
-## 18:30 JST · gwamegi-calories-benefits-gout-storage (A)
+## 15:30 JST · cold-urticaria-symptoms-causes-prevention (A)
 
 **본문:**
 
 ```
-今すぐできるクァメギ5つのポイント
+今すぐできる寒冷じんましん3つのポイント
 
-✅ クァメギのカロリー、100gでどれくらい
-✅ 栄養と、期待してよい部分
-✅ 食べるときに注意したい人
+✅ 露出する肌を減らす:手袋・マフラー
+✅ 洗顔・シャワーはぬるま湯で:冷たい水で…
+✅ 室内の湿度管理:乾燥するとかゆみが強く…
 
 今日からできるものを一つ選んでみてください。
 あなたはどれから試しますか？
 
-#健康 #食事
+#健康 #健康情報
 ```
 
 ⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/gwamegi-calories-benefits-gout-storage.html?utm_source=x&utm_medium=social&utm_campaign=gwamegi-calories-benefits-gout-storage&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/cold-urticaria-symptoms-causes-prevention.html?utm_source=x&utm_medium=social&utm_campaign=cold-urticaria-symptoms-causes-prevention&utm_content=reply_a
 ```
 
-이미지: `social/x/gwamegi-calories-benefits-gout-storage/card.png` · 대체텍스트: この記事のポイント：クァメギのカロリー、100gでどれくらい、栄養と、期待してよい部分、食べるときに注意したい人、保存法、残ったときはこうする、負担を減らして食べるコツ。健康フロー。
+이미지: `social/x/cold-urticaria-symptoms-causes-prevention/card.png` · 대체텍스트: この記事のポイント：露出する肌を減らす:手袋・マフラー、洗顔・シャワーはぬるま湯で:冷たい水で…、室内の湿度管理:乾燥するとかゆみが強く…。健康フロー。
 
 ---
 
-## 21:00 JST · kbeauty-winter-dry-skin (A)
+## 18:30 JST · korea-yuzu-tea (A)
 
 **본문:**
 
 ```
-実は逆効果かも？冬
+今すぐできるゆず茶5つのチェック
 
-✅ 入浴後や洗顔後、5分もたたないうちに肌がつっぱる
-✅ ほお・口まわり・すねなどが白く粉をふく
-✅ 下着や衣類がこすれるとチクチク・ムズムズする
+✅ 夜に温かい飲み物がほしいが
+✅ コーヒーや紅茶の味に飽きて
+✅ 柑橘の香りでリラックスした気分にな…
 
 気になるサインが続くときは、無理せず医師にご相談ください。
 あなたはいくつ当てはまりましたか？
 
-#韓国コスメ #インナーケア
+#韓国 #健康習慣
 ```
 
 ⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/kbeauty-winter-dry-skin.html?utm_source=x&utm_medium=social&utm_campaign=kbeauty-winter-dry-skin&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/korea-yuzu-tea.html?utm_source=x&utm_medium=social&utm_campaign=korea-yuzu-tea&utm_content=reply_a
 ```
 
-이미지: `social/x/kbeauty-winter-dry-skin/card.png` · 대체텍스트: セルフチェック：入浴後や洗顔後、5分もたたないうちに肌…、ほお・口まわり・すねなどが白く粉をふく、下着や衣類がこすれるとチクチク、夜、布団に入ると体がかゆくなる、化粧ノリが悪く、ファンデーションが浮く、目じりや口角が小さく切れて痛むことがある。当てはまる数を確認。健康フロー。
+이미지: `social/x/korea-yuzu-tea/card.png` · 대체텍스트: セルフチェック：夜に温かい飲み物がほしいが、コーヒーや紅茶の味に飽きて、柑橘の香りでリラックスした気分になりたい、旬のゆずをもらったが、使い道に困っている、来客時に、手作りの温かい一杯を出したい。当てはまる数を確認。健康フロー。
+
+---
+
+## 21:00 JST · korea-jujube-tea (A)
+
+**본문:**
+
+```
+今すぐできるなつめ茶5つのチェック
+
+✅ カフェインを含まない、温かい飲み物を探している
+✅ 砂糖を足さなくても、ほんのり甘い飲み物が好き
+✅ 就寝前にほっとする一杯がほしい
+
+気になるサインが続くときは、無理せず医師にご相談ください。
+あなたはいくつ当てはまりましたか？
+
+#韓国 #健康習慣
+```
+
+⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
+
+```
+詳しい原因と対処法はこちら👇
+https://healthfortune.co.kr/ja/posts/korea-jujube-tea.html?utm_source=x&utm_medium=social&utm_campaign=korea-jujube-tea&utm_content=reply_a
+```
+
+이미지: `social/x/korea-jujube-tea/card.png` · 대체텍스트: セルフチェック：カフェインを含まない、砂糖を足さなくても、ほんのり甘い飲み物…、就寝前にほっとする一杯がほしい、乾燥なつめを買ったが使い切れていない、生姜やはちみつと組み合わせた温かい飲み…。当てはまる数を確認。健康フロー。
 
 ---
 
