@@ -43,6 +43,33 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "child-allowance-age-8-amount-monthly",
+    title: "아동수당 나이 만 8세 미만, 월 10만 원 언제까지? 신청·부모급여 중복 정리",
+    summary: "아동수당은 만 8세 미만(0~95개월) 모든 아동에게 월 10만 원을 소득과 무관하게 지급합니다. 몇 년생까지 받는지, 신청 방법, 부모급여와 중복 수령까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-19",
+    url: "/posts/child-allowance-age-8-amount-monthly.html",
+    image: "/img/child-allowance-age-8-amount-monthly-1.jpg",
+  },
+  {
+    id: "parental-benefit-2026-age-0-1-amount-monthly",
+    title: "부모급여 2026 금액, 0세 월 100만 원·1세 50만 원 언제까지? 신청·지급일 정리",
+    summary: "2026년 부모급여는 0세 월 100만 원, 1세 월 50만 원이며 2세부터 종료됩니다. 개월 수 기준, 매월 25일 지급, 60일 이내 신청 소급과 아동수당 중복까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-19",
+    url: "/posts/parental-benefit-2026-age-0-1-amount-monthly.html",
+    image: "/img/parental-benefit-2026-age-0-1-amount-monthly-1.jpg",
+  },
+  {
+    id: "minimum-wage-2027-take-home-pay",
+    title: "2027 최저임금 실수령액, 시급 1만 700원 월급은 얼마? 4대보험 공제 후 정리",
+    summary: "2027년 최저임금 시급 10,700원, 월 환산 223만 6,300원입니다. 4대보험·세금을 뺀 실수령액은 대략 202만 원 안팎이며, 주휴수당·수습 감액 기준까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-19",
+    url: "/posts/minimum-wage-2027-take-home-pay.html",
+    image: "/img/minimum-wage-2027-take-home-pay-1.jpg",
+  },
+  {
     id: "shingles-early-symptoms-one-sided-pain-before-rash-72-hours",
     title: "대상포진 초기증상, 물집 전 한쪽 통증이 신호? 골든타임 72시간과 구별법",
     summary: "대상포진 초기증상은 물집보다 한쪽 띠 모양 통증이 먼저 오는 경우가 많습니다. 감기몸살·담 결림과 구별법, 발진 후 72시간 골든타임, 얼굴·눈·귀 대상포진 주의점, 전염 여부와 집에서 관리법을 정리했습니다.",
