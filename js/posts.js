@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "lung-cancer-screening-age-54-74-30-pack-years-by-birth-year-2027",
+    title: "폐암 검진 나이 만 54~74세, 2027년 몇 년생? 30갑년 계산법과 본인부담 정리",
+    summary: "국가 폐암 검진 나이 만 54~74세를 2027년 출생연도(1953~1973년생)로 정리하고, 30갑년 계산법, 금연 15년 이내 기준, 본인부담과 2028년 기준 완화 검토 내용을 담았습니다.",
+    category: "calc",
+    date: "2026-12-20",
+    url: "/posts/lung-cancer-screening-age-54-74-30-pack-years-by-birth-year-2027.html",
+    image: "/img/lung-cancer-screening-age-54-74-30-pack-years-by-birth-year-2027-1.jpg",
+  },
+  {
     id: "nasal-rinse-boiled-water-tap-water-amoeba-saline-guide",
     title: "코세척 끓인 물 써야 하는 이유, 수돗물 아메바 주의와 식염수 농도·기구 관리법",
     summary: "코세척에 수돗물을 그대로 쓰면 안 되는 이유와 끓인 물·멸균수 사용법, 0.9% 식염수 농도, 세척 순서, 기구 관리와 병원 가야 할 신호를 정리했습니다.",
