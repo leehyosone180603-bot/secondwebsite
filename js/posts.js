@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "shower-with-flu-fever-safe-bathing-kids",
+    title: "독감 걸렸을 때 샤워 해도 될까? 열 있을 때 씻는 법과 아이 목욕 기준",
+    summary: "독감 걸렸을 때 샤워해도 되는지, 열이 있을 때 물 온도·시간·머리 말리기 요령, 아이 목욕과 미온수 마사지 기준, 샤워 중 멈춰야 할 신호까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-20",
+    url: "/posts/shower-with-flu-fever-safe-bathing-kids.html",
+    image: "/img/shower-with-flu-fever-safe-bathing-kids-1.jpg",
+  },
+  {
     id: "lung-cancer-screening-age-54-74-30-pack-years-by-birth-year-2027",
     title: "폐암 검진 나이 만 54~74세, 2027년 몇 년생? 30갑년 계산법과 본인부담 정리",
     summary: "국가 폐암 검진 나이 만 54~74세를 2027년 출생연도(1953~1973년생)로 정리하고, 30갑년 계산법, 금연 15년 이내 기준, 본인부담과 2028년 기준 완화 검토 내용을 담았습니다.",
