@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "nasal-rinse-boiled-water-tap-water-amoeba-saline-guide",
+    title: "코세척 끓인 물 써야 하는 이유, 수돗물 아메바 주의와 식염수 농도·기구 관리법",
+    summary: "코세척에 수돗물을 그대로 쓰면 안 되는 이유와 끓인 물·멸균수 사용법, 0.9% 식염수 농도, 세척 순서, 기구 관리와 병원 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-20",
+    url: "/posts/nasal-rinse-boiled-water-tap-water-amoeba-saline-guide.html",
+    image: "/img/nasal-rinse-boiled-water-tap-water-amoeba-saline-guide-1.jpg",
+  },
+  {
     id: "child-tax-credit-age-criteria-under-18-2027-by-birth-year",
     title: "자녀장려금 나이 기준 18세 미만, 2027년 신청 몇 년생까지? 출생연도별 정리",
     summary: "자녀장려금 나이 기준은 과세연도 말 만 18세 미만입니다. 2027년 신청 시 2009년 이후 출생은 해당, 2008년생은 확인 필요. 중증장애인 예외, 소득 7천만 원·재산 2억 4천만 원 요건과 지급액을 정리했습니다.",
