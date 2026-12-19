@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "unemployment-benefit-age-limit-65-hired-before-after-born-1962-2027",
+    title: "실업급여 나이 제한 만 65세, 2027년 1962년생은? 65세 전·후 입사 차이와 수급 조건",
+    summary: "실업급여 나이 제한은 만 65세 이후 새로 입사했는지가 기준입니다. 2027년 1962년생 적용 시기, 65세 전·후 입사 사례, 180일 수급 조건, 50세 이상 소정급여일수와 2026년 상·하한액, 개정 논의 현황을 정리했습니다.",
+    category: "calc",
+    date: "2026-12-19",
+    url: "/posts/unemployment-benefit-age-limit-65-hired-before-after-born-1962-2027.html",
+    image: "/img/unemployment-benefit-age-limit-65-hired-before-after-born-1962-2027-1.jpg",
+  },
+  {
     id: "winter-constipation-causes",
     title: "겨울 변비 원인 4가지, 물 덜 마시고 덜 움직이면 장도 멈춘다",
     summary: "겨울 변비 원인은 수분 부족, 활동량 감소, 채소 줄어든 식단, 배변 미루는 습관입니다. 물 마시는 법, 식이섬유 늘리는 요령, 병원 가야 할 신호까지 정리했습니다.",
