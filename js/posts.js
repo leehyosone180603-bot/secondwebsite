@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "breast-cancer-screening-age-40-every-2-years-odd-birth-year-2027-dense-breast",
+    title: "유방암 검진 나이 2027 출생연도별 대상 | 홀수년생·본인부담·치밀유방 결과 보는 법",
+    summary: "국가 유방암 검진 나이 만 40세 이상 여성, 2027년 홀수년생 대상(1987년생부터)을 출생연도로 정리하고 본인부담, 2026년 미수검자 기한, 치밀유방·판정 범주 읽는 법을 담았습니다.",
+    category: "calc",
+    date: "2026-12-20",
+    url: "/posts/breast-cancer-screening-age-40-every-2-years-odd-birth-year-2027-dense-breast.html",
+    image: "/img/breast-cancer-screening-age-40-every-2-years-odd-birth-year-2027-dense-breast-1.jpg",
+  },
+  {
     id: "high-liver-enzymes-ast-alt-ggt-normal-range-retest-alcohol-abstinence",
     title: "간수치 높게 나왔을 때 재검 전 해야 할 일 (AST·ALT·감마GT 기준과 금주 기간)",
     summary: "건강검진에서 간수치가 높게 나왔다면? AST·ALT·감마GT 참고 범위, 일시적으로 오르는 원인, 재검 전 금주 기간과 바로 진료받아야 할 증상을 정리했습니다.",
