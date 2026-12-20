@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "severance-pay-calculation-average-wage-30-days-tax",
+    title: "퇴직금 계산법 총정리: 평균임금 ×30일, 내 퇴직금 직접 계산하기",
+    summary: "퇴직금은 1일 평균임금에 30일과 재직일수를 곱해 계산합니다. 평균임금에 들어가는 상여금·연차수당, 예시 계산, 퇴직소득세, 퇴직연금(DB·DC) 차이까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-20",
+    url: "/posts/severance-pay-calculation-average-wage-30-days-tax.html",
+    image: "/img/severance-pay-calculation-average-wage-30-days-tax-1.jpg",
+  },
+  {
     id: "earned-income-tax-credit-age-limit-single-household-20s",
     title: "근로장려금 나이 제한 없다? 20대 1인 가구도 받는 기준 총정리",
     summary: "근로장려금은 2018년 개정으로 단독가구 연령요건이 폐지돼 신청자 나이 제한이 없습니다. 18세 미만 자녀·70세 이상 부모에 따른 가구 유형, 2026년 소득·재산 기준과 세제개편 변경점을 정리했습니다.",

@@ -6,7 +6,15 @@
   <atom:link href="https://healthfortune.co.kr/rss.xml" rel="self" type="application/rss+xml"/>
   <description>건강음식·건강정보와 나이·날짜 계산기 — 건강흐름</description>
   <language>ko</language>
-  <lastBuildDate>Sun, 20 Dec 2026 00:00:59 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 01:26:58 +0000</lastBuildDate>
+  <item>
+    <title>퇴직금 계산법 총정리: 평균임금 ×30일, 내 퇴직금 직접 계산하기</title>
+    <link>https://healthfortune.co.kr/posts/severance-pay-calculation-average-wage-30-days-tax.html</link>
+    <guid isPermaLink="true">https://healthfortune.co.kr/posts/severance-pay-calculation-average-wage-30-days-tax.html</guid>
+    <description>퇴직금은 1일 평균임금에 30일과 재직일수를 곱해 계산합니다. 평균임금에 들어가는 상여금·연차수당, 예시 계산, 퇴직소득세, 퇴직연금(DB·DC) 차이까지 정리했습니다.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <category>나이·날짜 계산기</category>
+  </item>
   <item>
     <title>근로장려금 나이 제한 없다? 20대 1인 가구도 받는 기준 총정리</title>
     <link>https://healthfortune.co.kr/posts/earned-income-tax-credit-age-limit-single-household-20s.html</link>
