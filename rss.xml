@@ -6,7 +6,15 @@
   <atom:link href="https://healthfortune.co.kr/rss.xml" rel="self" type="application/rss+xml"/>
   <description>건강음식·건강정보와 나이·날짜 계산기 — 건강흐름</description>
   <language>ko</language>
-  <lastBuildDate>Sun, 20 Dec 2026 01:26:58 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 02:29:32 +0000</lastBuildDate>
+  <item>
+    <title>간수치 높게 나왔을 때 재검 전 해야 할 일 (AST·ALT·감마GT 기준과 금주 기간)</title>
+    <link>https://healthfortune.co.kr/posts/high-liver-enzymes-ast-alt-ggt-normal-range-retest-alcohol-abstinence.html</link>
+    <guid isPermaLink="true">https://healthfortune.co.kr/posts/high-liver-enzymes-ast-alt-ggt-normal-range-retest-alcohol-abstinence.html</guid>
+    <description>건강검진에서 간수치가 높게 나왔다면? AST·ALT·감마GT 참고 범위, 일시적으로 오르는 원인, 재검 전 금주 기간과 바로 진료받아야 할 증상을 정리했습니다.</description>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    <category>건강정보</category>
+  </item>
   <item>
     <title>퇴직금 계산법 총정리: 평균임금 ×30일, 내 퇴직금 직접 계산하기</title>
     <link>https://healthfortune.co.kr/posts/severance-pay-calculation-average-wage-30-days-tax.html</link>

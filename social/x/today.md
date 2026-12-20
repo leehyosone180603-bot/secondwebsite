@@ -1,45 +1,45 @@
-# X 게시 예정 — 2026-12-19
+# X 게시 예정 — 2026-12-20
 
-_대기 282건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初回リプ)** 을 직접 달아 링크를 넣으세요._
+_대기 284건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初回リプ)** 을 직접 달아 링크를 넣으세요._
 
-## 09:00 JST · kbeauty-korea-dermatology-tips (A)
+## 09:00 JST · camping-carbon-monoxide-poisoning-symptoms-prevention (A)
 
 **본문:**
 
 ```
-今すぐできる韓国6つのチェック
+今すぐできるキャンプ5つのチェック
 
-✅ 受診したい医療機関が
-✅ 日本語または英語での通訳・対応があるか確認した
-✅ 費用の目安と、現金・カードなど支払い方法を確認した
+✅ 暖は体に直接:冬用の寝袋
+✅ 火はテントの外で:炭・練炭・火鉢は
+✅ 警報器は天井近くに:携帯用の一酸化炭素警報器をテントの…
 
 気になるサインが続くときは、無理せず医師にご相談ください。
 あなたはいくつ当てはまりましたか？
 
-#韓国コスメ #インナーケア
+#健康 #健康情報
 ```
 
 ⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/kbeauty-korea-dermatology-tips.html?utm_source=x&utm_medium=social&utm_campaign=kbeauty-korea-dermatology-tips&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/camping-carbon-monoxide-poisoning-symptoms-prevention.html?utm_source=x&utm_medium=social&utm_campaign=camping-carbon-monoxide-poisoning-symptoms-prevention&utm_content=reply_a
 ```
 
-이미지: `social/x/kbeauty-korea-dermatology-tips/card.png` · 대체텍스트: セルフチェック：受診したい医療機関が、日本語または英語での通訳、費用の目安と、現金・カードなど支払い方…、受けたい内容について、帰国後に経過を相談できる日本の皮膚科を…、自分のアレルギーや持病。当てはまる数を確認。健康フロー。
+이미지: `social/x/camping-carbon-monoxide-poisoning-symptoms-prevention/card.png` · 대체텍스트: セルフチェック：暖は体に直接:冬用の寝袋、マット、火はテントの外で:炭・練炭・火鉢は、警報器は天井近くに:携帯用の一酸化炭素…、換気口は常に開けておく:暖房機を使うな…、車中泊はエンジンを切って:アイドリング…。当てはまる数を確認。健康フロー。
 
 ---
 
-## 12:10 JST · winter-frequent-nosebleeds-causes-first-aid (A)
+## 12:10 JST · winter-window-condensation-mold-removal (A)
 
 **본문:**
 
 ```
 実は逆効果かも？冬
 
-✅ 鼻を強くかむ、片方ずつ力を入れてかむ習慣
-✅ 指で鼻のかさぶたをはがす行動
-✅ かぜ・鼻炎で鼻を頻繁にかむ時期
+✅ 冬の窓の結露カビは、なぜ生えるのか
+✅ 窓枠・シリコンのカビを落とす手順
+✅ 結露カビの再発を防ぐ生活の習慣
 
 今日からできるものを一つ選んでみてください。
 あなたはどれから試しますか？
@@ -51,51 +51,51 @@ https://healthfortune.co.kr/ja/posts/kbeauty-korea-dermatology-tips.html?utm_sou
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/winter-frequent-nosebleeds-causes-first-aid.html?utm_source=x&utm_medium=social&utm_campaign=winter-frequent-nosebleeds-causes-first-aid&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/winter-window-condensation-mold-removal.html?utm_source=x&utm_medium=social&utm_campaign=winter-window-condensation-mold-removal&utm_content=reply_a
 ```
 
-이미지: `social/x/winter-frequent-nosebleeds-causes-first-aid/card.png` · 대체텍스트: この記事のポイント：鼻を強くかむ、片方ずつ力を入れてかむ習慣、指で鼻のかさぶたをはがす行動、かぜ・鼻炎で鼻を頻繁にかむ時期、ヒーターや温風を顔のほうへ直接あてる環境。健康フロー。
+이미지: `social/x/winter-window-condensation-mold-removal/card.png` · 대체텍스트: この記事のポイント：冬の窓の結露カビは、なぜ生えるのか、窓枠・シリコンのカビを落とす手順、結露カビの再発を防ぐ生活の習慣、カビが健康に与える影響。健康フロー。
 
 ---
 
-## 15:30 JST · cold-urticaria-symptoms-causes-prevention (A)
+## 15:30 JST · how-to-wash-strawberries-vinegar-baking-soda-storage (A)
 
 **본문:**
 
 ```
-今すぐできる寒冷じんましん3つのポイント
+今すぐできるいちご4つのポイント
 
-✅ 露出する肌を減らす:手袋・マフラー
-✅ 洗顔・シャワーはぬるま湯で:冷たい水で…
-✅ 室内の湿度管理:乾燥するとかゆみが強く…
+✅ いちごの洗い方、まず知っておきたい3つ
+✅ 手順ごとのいちごの洗い方
+✅ お酢・重曹・塩水は、使うべき?
 
 今日からできるものを一つ選んでみてください。
 あなたはどれから試しますか？
 
-#健康 #健康情報
+#健康 #食事
 ```
 
 ⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/cold-urticaria-symptoms-causes-prevention.html?utm_source=x&utm_medium=social&utm_campaign=cold-urticaria-symptoms-causes-prevention&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/how-to-wash-strawberries-vinegar-baking-soda-storage.html?utm_source=x&utm_medium=social&utm_campaign=how-to-wash-strawberries-vinegar-baking-soda-storage&utm_content=reply_a
 ```
 
-이미지: `social/x/cold-urticaria-symptoms-causes-prevention/card.png` · 대체텍스트: この記事のポイント：露出する肌を減らす:手袋・マフラー、洗顔・シャワーはぬるま湯で:冷たい水で…、室内の湿度管理:乾燥するとかゆみが強く…。健康フロー。
+이미지: `social/x/how-to-wash-strawberries-vinegar-baking-soda-storage/card.png` · 대체텍스트: この記事のポイント：いちごの洗い方、まず知っておきたい3つ、手順ごとのいちごの洗い方、お酢・重曹・塩水は、使うべき?、洗ったいちご・洗っていないいちごの保存。健康フロー。
 
 ---
 
-## 18:30 JST · korea-yuzu-tea (A)
+## 18:30 JST · korea-corn-silk-tea (A)
 
 **본문:**
 
 ```
-今すぐできるゆず茶5つのチェック
+今すぐできるとうもろこしのひげ茶5つのチェック
 
-✅ 夜に温かい飲み物がほしいが
-✅ コーヒーや紅茶の味に飽きて
-✅ 柑橘の香りでリラックスした気分にな…
+✅ カフェインを含まない、香ばしい飲み物を探し…
+✅ 食事のときの水やお茶を
+✅ 甘い飲み物を控えたいが
 
 気になるサインが続くときは、無理せず医師にご相談ください。
 あなたはいくつ当てはまりましたか？
@@ -107,23 +107,23 @@ https://healthfortune.co.kr/ja/posts/cold-urticaria-symptoms-causes-prevention.h
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/korea-yuzu-tea.html?utm_source=x&utm_medium=social&utm_campaign=korea-yuzu-tea&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/korea-corn-silk-tea.html?utm_source=x&utm_medium=social&utm_campaign=korea-corn-silk-tea&utm_content=reply_a
 ```
 
-이미지: `social/x/korea-yuzu-tea/card.png` · 대체텍스트: セルフチェック：夜に温かい飲み物がほしいが、コーヒーや紅茶の味に飽きて、柑橘の香りでリラックスした気分になりたい、旬のゆずをもらったが、使い道に困っている、来客時に、手作りの温かい一杯を出したい。当てはまる数を確認。健康フロー。
+이미지: `social/x/korea-corn-silk-tea/card.png` · 대체텍스트: セルフチェック：カフェインを含まない、食事のときの水やお茶を、甘い飲み物を控えたいが、夏は冷やして、冬は温めて、子どもや家族みんなで同じ飲み物を楽しみ…。当てはまる数を確認。健康フロー。
 
 ---
 
-## 21:00 JST · korea-jujube-tea (A)
+## 21:00 JST · korea-samgyetang (A)
 
 **본문:**
 
 ```
-今すぐできるなつめ茶5つのチェック
+今すぐできるサムゲタン5つのチェック
 
-✅ カフェインを含まない、温かい飲み物を探している
-✅ 砂糖を足さなくても、ほんのり甘い飲み物が好き
-✅ 就寝前にほっとする一杯がほしい
+✅ 温かくて食べごたえのある汁物を
+✅ 鶏肉と穀物を一緒に
+✅ 来客やお祝いの席に、見栄えのする料理を出…
 
 気になるサインが続くときは、無理せず医師にご相談ください。
 あなたはいくつ当てはまりましたか？
@@ -135,10 +135,10 @@ https://healthfortune.co.kr/ja/posts/korea-yuzu-tea.html?utm_source=x&utm_medium
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/korea-jujube-tea.html?utm_source=x&utm_medium=social&utm_campaign=korea-jujube-tea&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/korea-samgyetang.html?utm_source=x&utm_medium=social&utm_campaign=korea-samgyetang&utm_content=reply_a
 ```
 
-이미지: `social/x/korea-jujube-tea/card.png` · 대체텍스트: セルフチェック：カフェインを含まない、砂糖を足さなくても、ほんのり甘い飲み物…、就寝前にほっとする一杯がほしい、乾燥なつめを買ったが使い切れていない、生姜やはちみつと組み合わせた温かい飲み…。当てはまる数を確認。健康フロー。
+이미지: `social/x/korea-samgyetang/card.png` · 대체텍스트: セルフチェック：温かくて食べごたえのある汁物を、鶏肉と穀物を一緒に、やさしい味で食べたい、来客やお祝いの席に、見栄えのする料理を…、辛くない、くせのない韓国料理を試してみ…、夏バテ気味で、さっぱりした温かい料理が…。当てはまる数を確認。健康フロー。
 
 ---
 

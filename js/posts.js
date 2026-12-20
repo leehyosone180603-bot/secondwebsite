@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "high-liver-enzymes-ast-alt-ggt-normal-range-retest-alcohol-abstinence",
+    title: "간수치 높게 나왔을 때 재검 전 해야 할 일 (AST·ALT·감마GT 기준과 금주 기간)",
+    summary: "건강검진에서 간수치가 높게 나왔다면? AST·ALT·감마GT 참고 범위, 일시적으로 오르는 원인, 재검 전 금주 기간과 바로 진료받아야 할 증상을 정리했습니다.",
+    category: "info",
+    date: "2026-12-20",
+    url: "/posts/high-liver-enzymes-ast-alt-ggt-normal-range-retest-alcohol-abstinence.html",
+    image: "/img/high-liver-enzymes-ast-alt-ggt-normal-range-retest-alcohol-abstinence-1.jpg",
+  },
+  {
     id: "severance-pay-calculation-average-wage-30-days-tax",
     title: "퇴직금 계산법 총정리: 평균임금 ×30일, 내 퇴직금 직접 계산하기",
     summary: "퇴직금은 1일 평균임금에 30일과 재직일수를 곱해 계산합니다. 평균임금에 들어가는 상여금·연차수당, 예시 계산, 퇴직소득세, 퇴직연금(DB·DC) 차이까지 정리했습니다.",
