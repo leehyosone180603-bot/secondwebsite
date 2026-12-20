@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "dried-persimmon-constipation-tannin-daily-intake-how-to-eat",
+    title: "곶감 변비 생기는 이유, 하루 몇 개까지 괜찮을까? 탄닌 원리와 변비 덜 생기게 먹는 법",
+    summary: "곶감 먹고 변비가 생기는 이유를 탄닌 원리로 정리했습니다. 1개 칼로리, 하루 1~2개 적정량, 식후·물과 함께 먹는 요령, 위 수술 이력자 위석 주의 신호까지 확인하세요.",
+    category: "info",
+    date: "2026-12-20",
+    url: "/posts/dried-persimmon-constipation-tannin-daily-intake-how-to-eat.html",
+    image: "/img/dried-persimmon-constipation-tannin-daily-intake-how-to-eat-1.jpg",
+  },
+  {
     id: "colorectal-cancer-screening-age-50-annual-fit-born-1977-2027",
     title: "대장암 검진 나이 만 50세, 2027년 몇 년생부터? 매년 무료 기준과 채변 요령·내시경 비용",
     summary: "국가 대장암 검진 나이 만 50세 이상 남녀, 2027년 1977년생부터 매년 분변잠혈검사 대상입니다. 본인부담 없는 범위와 수면·용종 제거 비용, 채변 요령, 2028년 대장내시경 도입 논의까지 정리했습니다.",
