@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "sensitive-teeth-causes-cold-air-dentin-hypersensitivity-vs-cavity-toothpaste",
+    title: "시린 이 원인, 찬바람에 찌릿한 이유와 충치 구분법·시린이 치약 쓰는 법",
+    summary: "시린 이 원인은 대부분 상아질 노출입니다. 칫솔질·잇몸 내려앉음·이갈이 등 원인 5가지, 충치·금 간 치아와 구분하는 법, 시린이 치약 쓰는 요령과 치과 치료를 정리했습니다.",
+    category: "info",
+    date: "2026-12-21",
+    url: "/posts/sensitive-teeth-causes-cold-air-dentin-hypersensitivity-vs-cavity-toothpaste.html",
+    image: "/img/sensitive-teeth-causes-cold-air-dentin-hypersensitivity-vs-cavity-toothpaste-1.jpg",
+  },
+  {
     id: "cervical-cancer-screening-age-20-every-2-years-odd-birth-year-2027",
     title: "자궁경부암 검진 나이 만 20세, 2027년은 홀수년생 무료? 2년 주기·검사 전 준비 정리",
     summary: "자궁경부암 검진 나이는 만 20세 이상 여성, 2년 주기 본인부담 없음. 2027년 홀수년생 대상 출생연도, 놓쳤을 때 확인법, 생리·성경험 등 검사 전 준비와 결과 대처를 정리했습니다.",
