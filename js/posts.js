@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "christmas-cake-storage-leftover-fresh-cream-fridge-freezer-how-long",
+    title: "크리스마스 케이크 보관법, 남은 생크림 케이크 냉장·냉동 기간과 버려야 할 신호",
+    summary: "크리스마스 케이크 보관은 5도 이하 냉장이 기본입니다. 남은 생크림 케이크 밀폐 요령, 냉장 기간 기준, 냉동·해동법, 베란다·차 안 보관 주의점과 버려야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-20",
+    url: "/posts/christmas-cake-storage-leftover-fresh-cream-fridge-freezer-how-long.html",
+    image: "/img/christmas-cake-storage-leftover-fresh-cream-fridge-freezer-how-long-1.jpg",
+  },
+  {
     id: "stomach-cancer-screening-age-40-every-2-years-born-1987-2027",
     title: "위암 검진 나이 만 40세, 2027년 몇 년생부터? 2년 주기 홀수년생 대상과 본인부담·수면 비용",
     summary: "국가 위암 검진 나이는 만 40세, 2년마다 위내시경입니다. 2027년 1987년생부터 홀수년생 대상, 본인부담 10%·면제 기준, 수면내시경 비용, 75세 이상 검진까지 정리했습니다.",
