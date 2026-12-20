@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "earned-income-tax-credit-age-limit-single-household-20s",
+    title: "근로장려금 나이 제한 없다? 20대 1인 가구도 받는 기준 총정리",
+    summary: "근로장려금은 2018년 개정으로 단독가구 연령요건이 폐지돼 신청자 나이 제한이 없습니다. 18세 미만 자녀·70세 이상 부모에 따른 가구 유형, 2026년 소득·재산 기준과 세제개편 변경점을 정리했습니다.",
+    category: "calc",
+    date: "2026-12-20",
+    url: "/posts/earned-income-tax-credit-age-limit-single-household-20s.html",
+    image: "/img/earned-income-tax-credit-age-limit-single-household-20s-1.jpg",
+  },
+  {
     id: "shower-with-flu-fever-safe-bathing-kids",
     title: "독감 걸렸을 때 샤워 해도 될까? 열 있을 때 씻는 법과 아이 목욕 기준",
     summary: "독감 걸렸을 때 샤워해도 되는지, 열이 있을 때 물 온도·시간·머리 말리기 요령, 아이 목욕과 미온수 마사지 기준, 샤워 중 멈춰야 할 신호까지 정리했습니다.",
