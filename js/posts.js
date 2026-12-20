@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "cervical-cancer-screening-age-20-every-2-years-odd-birth-year-2027",
+    title: "자궁경부암 검진 나이 만 20세, 2027년은 홀수년생 무료? 2년 주기·검사 전 준비 정리",
+    summary: "자궁경부암 검진 나이는 만 20세 이상 여성, 2년 주기 본인부담 없음. 2027년 홀수년생 대상 출생연도, 놓쳤을 때 확인법, 생리·성경험 등 검사 전 준비와 결과 대처를 정리했습니다.",
+    category: "calc",
+    date: "2026-12-21",
+    url: "/posts/cervical-cancer-screening-age-20-every-2-years-odd-birth-year-2027.html",
+    image: "/img/cervical-cancer-screening-age-20-every-2-years-odd-birth-year-2027-1.jpg",
+  },
+  {
     id: "christmas-cake-storage-leftover-fresh-cream-fridge-freezer-how-long",
     title: "크리스마스 케이크 보관법, 남은 생크림 케이크 냉장·냉동 기간과 버려야 할 신호",
     summary: "크리스마스 케이크 보관은 5도 이하 냉장이 기본입니다. 남은 생크림 케이크 밀폐 요령, 냉장 기간 기준, 냉동·해동법, 베란다·차 안 보관 주의점과 버려야 할 신호를 정리했습니다.",
