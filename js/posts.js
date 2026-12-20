@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "colorectal-cancer-screening-age-50-annual-fit-born-1977-2027",
+    title: "대장암 검진 나이 만 50세, 2027년 몇 년생부터? 매년 무료 기준과 채변 요령·내시경 비용",
+    summary: "국가 대장암 검진 나이 만 50세 이상 남녀, 2027년 1977년생부터 매년 분변잠혈검사 대상입니다. 본인부담 없는 범위와 수면·용종 제거 비용, 채변 요령, 2028년 대장내시경 도입 논의까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-20",
+    url: "/posts/colorectal-cancer-screening-age-50-annual-fit-born-1977-2027.html",
+    image: "/img/colorectal-cancer-screening-age-50-annual-fit-born-1977-2027-1.jpg",
+  },
+  {
     id: "quit-smoking-nicotine-withdrawal-symptoms-duration-timeline",
     title: "금연 금단증상 기간, 3일이 고비? 언제 끝나는지와 버티는 법 총정리",
     summary: "금연 금단증상 기간을 첫날·2~3일·2주·4주 흐름으로 정리했습니다. 짜증·불면·식욕 증가 등 흔한 증상과 담배 생각 넘기는 법, 보건소·건강보험 금연 지원까지 확인하세요.",
