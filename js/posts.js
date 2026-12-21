@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "orthostatic-hypotension-symptoms-winter-morning-dizziness-standing-up",
+    title: "기립성 저혈압 증상, 겨울 아침 일어날 때 핑 도는 이유와 3단계 기상법",
+    summary: "일어설 때 눈앞이 캄캄해지는 기립성 저혈압 증상과 진단 기준(3분 내 20/10mmHg), 겨울에 심해지는 이유, 3단계 기상법, 병원 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-21",
+    url: "/posts/orthostatic-hypotension-symptoms-winter-morning-dizziness-standing-up.html",
+    image: "/img/orthostatic-hypotension-symptoms-winter-morning-dizziness-standing-up-1.jpg",
+  },
+  {
     id: "national-cancer-screening-2027-age-hub-by-birth-year",
     title: "2027 국가암검진·건강검진 총정리: 나이·출생연도별 대상 한눈에",
     summary: "2027년 국가건강검진과 6대 암검진(위암·대장암·간암·유방암·자궁경부암·폐암) 대상 나이와 출생연도, 주기, 본인부담을 한 표로 정리하고 항목별 상세 글을 모았습니다.",
