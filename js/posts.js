@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "minor-phone-activation-age-under-19-parental-consent-documents-2027",
+    title: "미성년자 휴대폰 개통 나이와 준비물, 만 19세 전 부모 동의 서류 4가지 (2027 출생연도별)",
+    summary: "미성년자 휴대폰 개통은 만 19세 생일 전까지 법정대리인 동의가 필요합니다. 2027년 출생연도별 기준, 준비물 4가지, 자녀 명의 vs 부모 명의, 개통 후 설정까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-21",
+    url: "/posts/minor-phone-activation-age-under-19-parental-consent-documents-2027.html",
+    image: "/img/minor-phone-activation-age-under-19-parental-consent-documents-2027-1.jpg",
+  },
+  {
     id: "acute-pancreatitis-early-symptoms-after-drinking-epigastric-back-pain-er-signs",
     title: "급성 췌장염 초기 증상, 술 마신 다음 날 명치·등 통증이면 숙취와 이렇게 구분하세요",
     summary: "연말 음주 뒤 명치 통증이 등으로 퍼진다면? 급성 췌장염 초기 증상과 숙취 구분법, 응급실 가야 할 기준, 원인(담석·알코올)과 재발 예방 습관을 정리했습니다.",
