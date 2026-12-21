@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "liver-cancer-screening-age-40-high-risk-every-6-months-born-1987-2027",
+    title: "간암 검진 나이 만 40세, 2027년 몇 년생부터? 고위험군 기준과 6개월 주기·본인부담 정리",
+    summary: "간암 검진 나이는 만 40세 이상 고위험군입니다. 2027년 1987년생부터 해당되는 출생연도 계산, 간경변·B형·C형 간염 기준, 6개월 주기 간초음파·AFP 검사와 본인부담, 56세 C형간염 검사까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-21",
+    url: "/posts/liver-cancer-screening-age-40-high-risk-every-6-months-born-1987-2027.html",
+    image: "/img/liver-cancer-screening-age-40-high-risk-every-6-months-born-1987-2027-1.jpg",
+  },
+  {
     id: "sensitive-teeth-causes-cold-air-dentin-hypersensitivity-vs-cavity-toothpaste",
     title: "시린 이 원인, 찬바람에 찌릿한 이유와 충치 구분법·시린이 치약 쓰는 법",
     summary: "시린 이 원인은 대부분 상아질 노출입니다. 칫솔질·잇몸 내려앉음·이갈이 등 원인 5가지, 충치·금 간 치아와 구분하는 법, 시린이 치약 쓰는 요령과 치과 치료를 정리했습니다.",
