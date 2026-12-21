@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "child-swallowed-button-battery-first-aid",
+    title: "아이 단추형 건전지 삼켰을 때 응급처치, 2시간이 중요한 이유와 꿀 먹이는 기준",
+    summary: "아이가 단추형 건전지를 삼켰을 때 바로 응급실로 가야 하는 이유, 만 1세 이상 꿀 10mL 기준, 억지로 토하게 하면 안 되는 이유와 예방 보관법을 정리했습니다.",
+    category: "info",
+    date: "2026-12-21",
+    url: "/posts/child-swallowed-button-battery-first-aid.html",
+    image: "/img/child-swallowed-button-battery-first-aid-1.jpg",
+  },
+  {
     id: "minor-phone-activation-age-under-19-parental-consent-documents-2027",
     title: "미성년자 휴대폰 개통 나이와 준비물, 만 19세 전 부모 동의 서류 4가지 (2027 출생연도별)",
     summary: "미성년자 휴대폰 개통은 만 19세 생일 전까지 법정대리인 동의가 필요합니다. 2027년 출생연도별 기준, 준비물 4가지, 자녀 명의 vs 부모 명의, 개통 후 설정까지 정리했습니다.",

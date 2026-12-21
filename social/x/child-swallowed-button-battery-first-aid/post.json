@@ -1,0 +1,101 @@
+{
+  "slug": "child-swallowed-button-battery-first-aid",
+  "series": "info",
+  "title": "子どもがボタン電池を飲み込んだときの応急処置、2時間が大事な理由とはちみつを与える基準",
+  "url": "/ja/posts/child-swallowed-button-battery-first-aid.html",
+  "keyword": "ボタン電池",
+  "hooks": [
+    "今すぐできるボタン電池3つのポイント",
+    "実は逆効果かも？ボタン電池"
+  ],
+  "hookTypes": [
+    "number",
+    "myth"
+  ],
+  "hashtags": [
+    "#健康",
+    "#健康情報"
+  ],
+  "image": "social/x/child-swallowed-button-battery-first-aid/card.png",
+  "posts": {
+    "a": {
+      "body": "今すぐできるボタン電池3つのポイント\n\n✅ 電池のふたがネジで閉まる製品か確認し\n✅ 使い終わった電池は引き出しに転がらない…\n✅ 子どもの前で電池を交換しません。まねし…\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "text": "今すぐできるボタン電池3つのポイント\n\n✅ 電池のふたがネジで閉まる製品か確認し\n✅ 使い終わった電池は引き出しに転がらない…\n✅ 子どもの前で電池を交換しません。まねし…\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/child-swallowed-button-battery-first-aid.html?utm_source=x&utm_medium=social&utm_campaign=child-swallowed-button-battery-first-aid&utm_content=reply_a",
+      "hookType": "number",
+      "link": "https://healthfortune.co.kr/ja/posts/child-swallowed-button-battery-first-aid.html?utm_source=x&utm_medium=social&utm_campaign=child-swallowed-button-battery-first-aid&utm_content=reply_a",
+      "weighted": 251,
+      "charCount": 136,
+      "ok": true
+    },
+    "b": {
+      "body": "実は逆効果かも？ボタン電池\n\n✅ 電池のふたがネジで閉まる製品か確認し\n✅ 使い終わった電池は引き出しに転がらない…\n✅ 子どもの前で電池を交換しません。まねし…\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "text": "実は逆効果かも？ボタン電池\n\n✅ 電池のふたがネジで閉まる製品か確認し\n✅ 使い終わった電池は引き出しに転がらない…\n✅ 子どもの前で電池を交換しません。まねし…\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/child-swallowed-button-battery-first-aid.html?utm_source=x&utm_medium=social&utm_campaign=child-swallowed-button-battery-first-aid&utm_content=reply_b",
+      "hookType": "myth",
+      "link": "https://healthfortune.co.kr/ja/posts/child-swallowed-button-battery-first-aid.html?utm_source=x&utm_medium=social&utm_campaign=child-swallowed-button-battery-first-aid&utm_content=reply_b",
+      "weighted": 272,
+      "charCount": 147,
+      "ok": true
+    }
+  },
+  "variants": [
+    {
+      "variant": "a",
+      "hookType": "number",
+      "body": "今すぐできるボタン電池3つのポイント\n\n✅ 電池のふたがネジで閉まる製品か確認し\n✅ 使い終わった電池は引き出しに転がらない…\n✅ 子どもの前で電池を交換しません。まねし…\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/child-swallowed-button-battery-first-aid.html?utm_source=x&utm_medium=social&utm_campaign=child-swallowed-button-battery-first-aid&utm_content=reply_a",
+      "charCount": 136,
+      "image": "social/x/child-swallowed-button-battery-first-aid/card.png"
+    },
+    {
+      "variant": "b",
+      "hookType": "myth",
+      "body": "実は逆効果かも？ボタン電池\n\n✅ 電池のふたがネジで閉まる製品か確認し\n✅ 使い終わった電池は引き出しに転がらない…\n✅ 子どもの前で電池を交換しません。まねし…\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/child-swallowed-button-battery-first-aid.html?utm_source=x&utm_medium=social&utm_campaign=child-swallowed-button-battery-first-aid&utm_content=reply_b",
+      "charCount": 147,
+      "image": "social/x/child-swallowed-button-battery-first-aid/card.png"
+    }
+  ],
+  "checklist": [
+    "電池のふたがネジで閉まる製品か確認し",
+    "使い終わった電池は引き出しに転がらない…",
+    "子どもの前で電池を交換しません。まねし…"
+  ],
+  "points": [
+    "電池のふたがネジで閉まる製品か確認し",
+    "使い終わった電池は引き出しに転がらない…",
+    "子どもの前で電池を交換しません。まねし…"
+  ],
+  "card": {
+    "vertical": "card.png",
+    "og": "card_og.png",
+    "alt": "この記事のポイント：電池のふたがネジで閉まる製品か確認し、使い終わった電池は引き出しに転がらない…、子どもの前で電池を交換しません。まねし…。健康フロー。"
+  },
+  "cardResults": [
+    {
+      "file": "card.png",
+      "path": "/home/user/secondwebsite/social/x/child-swallowed-button-battery-first-aid/card.png",
+      "w": 1080,
+      "h": 1350,
+      "overflow": false,
+      "bytes": 392957,
+      "over1mb": false
+    },
+    {
+      "file": "card_og.png",
+      "path": "/home/user/secondwebsite/social/x/child-swallowed-button-battery-first-aid/card_og.png",
+      "w": 1200,
+      "h": 675,
+      "overflow": false,
+      "bytes": 241535,
+      "over1mb": false
+    }
+  ],
+  "forbidden": {
+    "a": [],
+    "b": [],
+    "hooks": []
+  },
+  "generatedAt": "2026-12-21T14:59:58.794Z"
+}
