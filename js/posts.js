@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "bone-density-test-age-women-54-60-66-born-1973-1967-1961-2027",
+    title: "골밀도 검사 나이 여성 54·60·66세 | 2027 대상 출생연도와 T-점수",
+    summary: "국가건강검진 골밀도 검사 나이는 여성 54세·60세·66세입니다. 2027년 1973·1967·1961년생 대상, 검사 방법과 무료 여부, 결과지 T-점수로 골감소증·골다공증 읽는 법까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-21",
+    url: "/posts/bone-density-test-age-women-54-60-66-born-1973-1967-1961-2027.html",
+    image: "/img/bone-density-test-age-women-54-60-66-born-1973-1967-1961-2027-1.jpg",
+  },
+  {
     id: "orthostatic-hypotension-symptoms-winter-morning-dizziness-standing-up",
     title: "기립성 저혈압 증상, 겨울 아침 일어날 때 핑 도는 이유와 3단계 기상법",
     summary: "일어설 때 눈앞이 캄캄해지는 기립성 저혈압 증상과 진단 기준(3분 내 20/10mmHg), 겨울에 심해지는 이유, 3단계 기상법, 병원 가야 할 신호를 정리했습니다.",
