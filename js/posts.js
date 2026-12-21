@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "acute-pancreatitis-early-symptoms-after-drinking-epigastric-back-pain-er-signs",
+    title: "급성 췌장염 초기 증상, 술 마신 다음 날 명치·등 통증이면 숙취와 이렇게 구분하세요",
+    summary: "연말 음주 뒤 명치 통증이 등으로 퍼진다면? 급성 췌장염 초기 증상과 숙취 구분법, 응급실 가야 할 기준, 원인(담석·알코올)과 재발 예방 습관을 정리했습니다.",
+    category: "info",
+    date: "2026-12-21",
+    url: "/posts/acute-pancreatitis-early-symptoms-after-drinking-epigastric-back-pain-er-signs.html",
+    image: "/img/acute-pancreatitis-early-symptoms-after-drinking-epigastric-back-pain-er-signs-1.jpg",
+  },
+  {
     id: "bone-density-test-age-women-54-60-66-born-1973-1967-1961-2027",
     title: "골밀도 검사 나이 여성 54·60·66세 | 2027 대상 출생연도와 T-점수",
     summary: "국가건강검진 골밀도 검사 나이는 여성 54세·60세·66세입니다. 2027년 1973·1967·1961년생 대상, 검사 방법과 무료 여부, 결과지 T-점수로 골감소증·골다공증 읽는 법까지 정리했습니다.",
