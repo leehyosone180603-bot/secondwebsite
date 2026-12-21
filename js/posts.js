@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "national-cancer-screening-2027-age-hub-by-birth-year",
+    title: "2027 국가암검진·건강검진 총정리: 나이·출생연도별 대상 한눈에",
+    summary: "2027년 국가건강검진과 6대 암검진(위암·대장암·간암·유방암·자궁경부암·폐암) 대상 나이와 출생연도, 주기, 본인부담을 한 표로 정리하고 항목별 상세 글을 모았습니다.",
+    category: "calc",
+    date: "2026-12-21",
+    url: "/posts/national-cancer-screening-2027-age-hub-by-birth-year.html",
+    image: "/img/national-cancer-screening-2027-age-hub-by-birth-year-1.jpg",
+  },
+  {
     id: "liver-cancer-screening-age-40-high-risk-every-6-months-born-1987-2027",
     title: "간암 검진 나이 만 40세, 2027년 몇 년생부터? 고위험군 기준과 6개월 주기·본인부담 정리",
     summary: "간암 검진 나이는 만 40세 이상 고위험군입니다. 2027년 1987년생부터 해당되는 출생연도 계산, 간경변·B형·C형 간염 기준, 6개월 주기 간초음파·AFP 검사와 본인부담, 56세 C형간염 검사까지 정리했습니다.",
