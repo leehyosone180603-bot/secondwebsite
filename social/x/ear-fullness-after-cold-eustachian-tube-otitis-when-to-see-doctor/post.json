@@ -1,0 +1,101 @@
+{
+  "slug": "ear-fullness-after-cold-eustachian-tube-otitis-when-to-see-doctor",
+  "series": "info",
+  "title": "風邪の後の耳のつまり、耳管の問題か中耳炎か？すぐ受診すべきサイン3つ",
+  "url": "/ja/posts/ear-fullness-after-cold-eustachian-tube-otitis-when-to-see-doctor.html",
+  "keyword": "風邪の後",
+  "hooks": [
+    "今すぐできる風邪の後3つのポイント",
+    "実は逆効果かも？風邪の後"
+  ],
+  "hookTypes": [
+    "number",
+    "myth"
+  ],
+  "hashtags": [
+    "#健康",
+    "#健康情報"
+  ],
+  "image": "social/x/ear-fullness-after-cold-eustachian-tube-otitis-when-to-see-doctor/card.png",
+  "posts": {
+    "a": {
+      "body": "今すぐできる風邪の後3つのポイント\n\n✅ 耳がいっぱいに詰まった感じ\n✅ つばを飲み込む・あくびのときに「カチッ…\n✅ 鼻をかんだり頭を下げたりするとつまり方…\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "text": "今すぐできる風邪の後3つのポイント\n\n✅ 耳がいっぱいに詰まった感じ\n✅ つばを飲み込む・あくびのときに「カチッ…\n✅ 鼻をかんだり頭を下げたりするとつまり方…\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/ear-fullness-after-cold-eustachian-tube-otitis-when-to-see-doctor.html?utm_source=x&utm_medium=social&utm_campaign=ear-fullness-after-cold-eustachian-tube-otitis-when-to-see-doctor&utm_content=reply_a",
+      "hookType": "number",
+      "link": "https://healthfortune.co.kr/ja/posts/ear-fullness-after-cold-eustachian-tube-otitis-when-to-see-doctor.html?utm_source=x&utm_medium=social&utm_campaign=ear-fullness-after-cold-eustachian-tube-otitis-when-to-see-doctor&utm_content=reply_a",
+      "weighted": 239,
+      "charCount": 130,
+      "ok": true
+    },
+    "b": {
+      "body": "実は逆効果かも？風邪の後\n\n✅ 耳がいっぱいに詰まった感じ\n✅ つばを飲み込む・あくびのときに「カチッ…\n✅ 鼻をかんだり頭を下げたりするとつまり方…\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "text": "実は逆効果かも？風邪の後\n\n✅ 耳がいっぱいに詰まった感じ\n✅ つばを飲み込む・あくびのときに「カチッ…\n✅ 鼻をかんだり頭を下げたりするとつまり方…\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/ear-fullness-after-cold-eustachian-tube-otitis-when-to-see-doctor.html?utm_source=x&utm_medium=social&utm_campaign=ear-fullness-after-cold-eustachian-tube-otitis-when-to-see-doctor&utm_content=reply_b",
+      "hookType": "myth",
+      "link": "https://healthfortune.co.kr/ja/posts/ear-fullness-after-cold-eustachian-tube-otitis-when-to-see-doctor.html?utm_source=x&utm_medium=social&utm_campaign=ear-fullness-after-cold-eustachian-tube-otitis-when-to-see-doctor&utm_content=reply_b",
+      "weighted": 260,
+      "charCount": 141,
+      "ok": true
+    }
+  },
+  "variants": [
+    {
+      "variant": "a",
+      "hookType": "number",
+      "body": "今すぐできる風邪の後3つのポイント\n\n✅ 耳がいっぱいに詰まった感じ\n✅ つばを飲み込む・あくびのときに「カチッ…\n✅ 鼻をかんだり頭を下げたりするとつまり方…\n\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/ear-fullness-after-cold-eustachian-tube-otitis-when-to-see-doctor.html?utm_source=x&utm_medium=social&utm_campaign=ear-fullness-after-cold-eustachian-tube-otitis-when-to-see-doctor&utm_content=reply_a",
+      "charCount": 130,
+      "image": "social/x/ear-fullness-after-cold-eustachian-tube-otitis-when-to-see-doctor/card.png"
+    },
+    {
+      "variant": "b",
+      "hookType": "myth",
+      "body": "実は逆効果かも？風邪の後\n\n✅ 耳がいっぱいに詰まった感じ\n✅ つばを飲み込む・あくびのときに「カチッ…\n✅ 鼻をかんだり頭を下げたりするとつまり方…\n\nあとで見返せるように保存推奨📌\n今日からできるものを一つ選んでみてください。\nあなたはどれから試しますか？\n\n#健康 #健康情報",
+      "firstReply": "詳しい原因と対処法はこちら👇\nhttps://healthfortune.co.kr/ja/posts/ear-fullness-after-cold-eustachian-tube-otitis-when-to-see-doctor.html?utm_source=x&utm_medium=social&utm_campaign=ear-fullness-after-cold-eustachian-tube-otitis-when-to-see-doctor&utm_content=reply_b",
+      "charCount": 141,
+      "image": "social/x/ear-fullness-after-cold-eustachian-tube-otitis-when-to-see-doctor/card.png"
+    }
+  ],
+  "checklist": [
+    "耳がいっぱいに詰まった感じ",
+    "つばを飲み込む・あくびのときに「カチッ…",
+    "鼻をかんだり頭を下げたりするとつまり方…"
+  ],
+  "points": [
+    "耳がいっぱいに詰まった感じ",
+    "つばを飲み込む・あくびのときに「カチッ…",
+    "鼻をかんだり頭を下げたりするとつまり方…"
+  ],
+  "card": {
+    "vertical": "card.png",
+    "og": "card_og.png",
+    "alt": "この記事のポイント：耳がいっぱいに詰まった感じ、つばを飲み込む・あくびのときに「カチッ…、鼻をかんだり頭を下げたりするとつまり方…。健康フロー。"
+  },
+  "cardResults": [
+    {
+      "file": "card.png",
+      "path": "/home/user/secondwebsite/social/x/ear-fullness-after-cold-eustachian-tube-otitis-when-to-see-doctor/card.png",
+      "w": 1080,
+      "h": 1350,
+      "overflow": false,
+      "bytes": 387363,
+      "over1mb": false
+    },
+    {
+      "file": "card_og.png",
+      "path": "/home/user/secondwebsite/social/x/ear-fullness-after-cold-eustachian-tube-otitis-when-to-see-doctor/card_og.png",
+      "w": 1200,
+      "h": 675,
+      "overflow": false,
+      "bytes": 235257,
+      "over1mb": false
+    }
+  ],
+  "forbidden": {
+    "a": [],
+    "b": [],
+    "hooks": []
+  },
+  "generatedAt": "2026-12-23T15:32:39.235Z"
+}

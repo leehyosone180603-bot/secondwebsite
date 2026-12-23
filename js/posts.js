@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "ear-fullness-after-cold-eustachian-tube-otitis-when-to-see-doctor",
+    title: "감기 후 귀 먹먹함, 이관 문제일까 중이염일까? 바로 병원 가야 할 신호 3가지",
+    summary: "감기 나은 뒤에도 귀가 먹먹하다면? 이관기능장애와 중이염 구분법, 돌발성 난청 위험 신호, 집에서 할 관리와 피해야 할 행동을 정리했습니다.",
+    category: "info",
+    date: "2026-12-24",
+    url: "/posts/ear-fullness-after-cold-eustachian-tube-otitis-when-to-see-doctor.html",
+    image: "/img/ear-fullness-after-cold-eustachian-tube-otitis-when-to-see-doctor-1.jpg",
+  },
+  {
     id: "youth-jeonse-loan-age-34-hf-39-military-extension-2027-by-birth-year",
     title: "청년 전세대출 나이 몇 살까지? 버팀목 만 34세·HF 특례보증 39세, 2027 출생연도별 정리",
     summary: "청년 전세대출 나이 기준을 상품별로 정리했습니다. 버팀목 청년전용 만 19~34세와 군 복무 연장, 2026년 10월부터 만 39세로 확대된 HF 청년 특례전세보증, 2027년 출생연도별 해당 여부까지 확인하세요.",
