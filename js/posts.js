@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "youth-jeonse-loan-age-34-hf-39-military-extension-2027-by-birth-year",
+    title: "청년 전세대출 나이 몇 살까지? 버팀목 만 34세·HF 특례보증 39세, 2027 출생연도별 정리",
+    summary: "청년 전세대출 나이 기준을 상품별로 정리했습니다. 버팀목 청년전용 만 19~34세와 군 복무 연장, 2026년 10월부터 만 39세로 확대된 HF 청년 특례전세보증, 2027년 출생연도별 해당 여부까지 확인하세요.",
+    category: "calc",
+    date: "2026-12-23",
+    url: "/posts/youth-jeonse-loan-age-34-hf-39-military-extension-2027-by-birth-year.html",
+    image: "/img/youth-jeonse-loan-age-34-hf-39-military-extension-2027-by-birth-year-1.jpg",
+  },
+  {
     id: "child-swallowed-button-battery-first-aid",
     title: "아이 단추형 건전지 삼켰을 때 응급처치, 2시간이 중요한 이유와 꿀 먹이는 기준",
     summary: "아이가 단추형 건전지를 삼켰을 때 바로 응급실로 가야 하는 이유, 만 1세 이상 꿀 10mL 기준, 억지로 토하게 하면 안 되는 이유와 예방 보관법을 정리했습니다.",
