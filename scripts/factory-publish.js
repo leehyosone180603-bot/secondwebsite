@@ -158,6 +158,39 @@ function bokCtaHtml() {
         </script>`;
 }
 
+// 본문 마크다운의 FAQ 섹션에서 질문·답변 쌍을 추출(FAQPage 구조화 데이터용)
+function faqFromBody(md) {
+  if (!md || typeof md !== "string") return [];
+  const lines = md.split("\n");
+  // '자주 묻는 질문'/FAQ 가 포함된 H2 위치 찾기
+  let start = -1;
+  for (let i = 0; i < lines.length; i++) {
+    if (/^##\s+/.test(lines[i]) && /(자주 묻는 질문|자주하는 질문|FAQ)/i.test(lines[i])) { start = i + 1; break; }
+  }
+  if (start === -1) return [];
+  // 다음 H2 전까지를 FAQ 블록으로
+  let end = lines.length;
+  for (let i = start; i < lines.length; i++) { if (/^##\s+/.test(lines[i])) { end = i; break; } }
+  const block = lines.slice(start, end);
+  const strip = (s) => s.replace(/\*\*/g, "").replace(/^[Qq]\s*[\.\:]?\s*/, "").replace(/^[Aa]\s*[\.\:]?\s*/, "").trim();
+  const qa = [];
+  let cur = null;
+  for (const raw of block) {
+    const line = raw.trim();
+    if (!line) continue;
+    const h3 = line.match(/^###\s+(.*)$/);
+    const qBold = line.match(/^\*\*\s*(?:Q\d*[\.\:]?)?\s*(.+?)\s*\*\*\s*$/); // **질문?** 또는 **Q1. 질문?**
+    if (h3) { if (cur && cur.a) qa.push(cur); cur = { q: strip(h3[1]), a: "" }; continue; }
+    if (qBold && /[?？]\s*$/.test(qBold[1])) { if (cur && cur.a) qa.push(cur); cur = { q: strip(qBold[1]), a: "" }; continue; }
+    if (cur) {
+      const ans = strip(line).replace(/\[([^\]]+)\]\([^)]*\)/g, "$1"); // 링크 텍스트만
+      cur.a = (cur.a ? cur.a + " " : "") + ans;
+    }
+  }
+  if (cur && cur.a) qa.push(cur);
+  return qa.filter(x => x.q && x.a).slice(0, 10);
+}
+
 function pageHtml(a, photos) {
   const CATNAMES = { food: "건강음식", info: "건강정보", calc: "나이·날짜 계산기", life: "생활·정책", ent: "연예·인물", fortune: "운세·심리", exercise: "건강운동", diet: "다이어트", disease: "질환·병" };
   const catName = CATNAMES[a.category] || "건강정보";
@@ -202,6 +235,15 @@ ${ogImage ? `  <meta property="og:image" content="${ogImage}">\n` : ""}
   <script type="application/ld+json">
   ${JSON.stringify(ld, null, 2).split("\n").join("\n  ")}
   </script>
+${(() => {
+    const faq = faqFromBody(a.bodyMd);
+    if (faq.length < 2) return "";
+    const faqLd = {
+      "@context": "https://schema.org", "@type": "FAQPage",
+      mainEntity: faq.map(x => ({ "@type": "Question", name: x.q, acceptedAnswer: { "@type": "Answer", text: x.a } }))
+    };
+    return `  <script type="application/ld+json">\n  ${JSON.stringify(faqLd, null, 2).split("\n").join("\n  ")}\n  </script>\n`;
+  })()}
   <!-- Google tag (gtag.js) - GA4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-JMGXSV1PJ2"></script>
   <script>
