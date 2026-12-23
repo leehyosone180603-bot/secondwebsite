@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "hepatitis-c-screening-age-56-born-1970-1971-2027-confirmatory-test-support",
+    title: "C형간염 검사 나이 56세, 1970년생 올해 놓치면? 2027 대상과 확진검사비 7만 원 지원",
+    summary: "C형간염 항체검사는 국가건강검진에서 56세에 평생 1회 받습니다. 2026년 1970년생, 2027년 1971년생 예상 대상과 양성 시 확진검사비 7만 원 지원·신청법을 정리했습니다.",
+    category: "calc",
+    date: "2026-12-24",
+    url: "/posts/hepatitis-c-screening-age-56-born-1970-1971-2027-confirmatory-test-support.html",
+    image: "/img/hepatitis-c-screening-age-56-born-1970-1971-2027-confirmatory-test-support-1.jpg",
+  },
+  {
     id: "winter-cystitis-symptoms-pyelonephritis-prevention",
     title: "겨울 방광염 증상, 화장실 자주 가고 따끔할 때 신우신염 구별법과 재발 막는 습관",
     summary: "소변이 잦고 따끔하며 잔뇨감이 있다면 겨울 방광염 증상일 수 있습니다. 겨울에 잦아지는 이유, 고열·옆구리 통증으로 신우신염 구별하는 법, 항생제 복용과 재발 막는 습관을 정리했습니다.",
