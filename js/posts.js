@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "housing-subscription-homeless-period-age-30-marriage-date-2027-by-birth-year",
+    title: "청약 무주택기간 만 30세 기준, 결혼하면 언제부터? 출생연도별 2027 점수표",
+    summary: "청약 가점 무주택기간은 만 30세 생일부터, 30세 전 결혼은 혼인신고일부터 셉니다. 1993~1997년생 2027년 점수표와 주택 처분 이력·부모님 집 예외까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-24",
+    url: "/posts/housing-subscription-homeless-period-age-30-marriage-date-2027-by-birth-year.html",
+    image: "/img/housing-subscription-homeless-period-age-30-marriage-date-2027-by-birth-year-1.jpg",
+  },
+  {
     id: "ear-fullness-after-cold-eustachian-tube-otitis-when-to-see-doctor",
     title: "감기 후 귀 먹먹함, 이관 문제일까 중이염일까? 바로 병원 가야 할 신호 3가지",
     summary: "감기 나은 뒤에도 귀가 먹먹하다면? 이관기능장애와 중이염 구분법, 돌발성 난청 위험 신호, 집에서 할 관리와 피해야 할 행동을 정리했습니다.",
