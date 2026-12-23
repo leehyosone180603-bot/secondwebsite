@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "winter-cystitis-symptoms-pyelonephritis-prevention",
+    title: "겨울 방광염 증상, 화장실 자주 가고 따끔할 때 신우신염 구별법과 재발 막는 습관",
+    summary: "소변이 잦고 따끔하며 잔뇨감이 있다면 겨울 방광염 증상일 수 있습니다. 겨울에 잦아지는 이유, 고열·옆구리 통증으로 신우신염 구별하는 법, 항생제 복용과 재발 막는 습관을 정리했습니다.",
+    category: "info",
+    date: "2026-12-24",
+    url: "/posts/winter-cystitis-symptoms-pyelonephritis-prevention.html",
+    image: "/img/winter-cystitis-symptoms-pyelonephritis-prevention-1.jpg",
+  },
+  {
     id: "housing-subscription-homeless-period-age-30-marriage-date-2027-by-birth-year",
     title: "청약 무주택기간 만 30세 기준, 결혼하면 언제부터? 출생연도별 2027 점수표",
     summary: "청약 가점 무주택기간은 만 30세 생일부터, 30세 전 결혼은 혼인신고일부터 셉니다. 1993~1997년생 2027년 점수표와 주택 처분 이력·부모님 집 예외까지 정리했습니다.",
