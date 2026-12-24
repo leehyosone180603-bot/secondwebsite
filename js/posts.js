@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "retirement-pension-irp-withdrawal-age-55-born-1972-2027-tax-limit-by-birth-year",
+    title: "퇴직연금 수령 나이 2027 | 1972년생 만 55세부터, IRP 세금·첫해 한도 계산",
+    summary: "퇴직연금 수령 나이는 만 55세로 2027년에는 1972년생이 생일부터 가능합니다. IRP 가입 5년 조건, 55세 전 퇴직 시 처리, 퇴직소득세 30~50% 감면, 나이별 세율과 첫해 수령한도 계산을 정리했습니다.",
+    category: "calc",
+    date: "2026-12-24",
+    url: "/posts/retirement-pension-irp-withdrawal-age-55-born-1972-2027-tax-limit-by-birth-year.html",
+    image: "/img/retirement-pension-irp-withdrawal-age-55-born-1972-2027-tax-limit-by-birth-year-1.jpg",
+  },
+  {
     id: "car-tax-annual-prepayment-2027-january-discount-by-engine-size",
     title: "2027 자동차세 연납 신청 기간과 할인율, 1월 16일부터 배기량별 얼마 아낄까",
     summary: "2027 자동차세 연납 신청 기간은 1월 16일부터 2월 1일까지입니다. 실제 할인율 4.58%의 이유, 경차·준중형·중형·전기차별 절약액, 위택스·이택스 신청법과 차를 팔았을 때 환급까지 정리했습니다.",
