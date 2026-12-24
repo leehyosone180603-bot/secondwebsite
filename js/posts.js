@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "car-tax-annual-prepayment-2027-january-discount-by-engine-size",
+    title: "2027 자동차세 연납 신청 기간과 할인율, 1월 16일부터 배기량별 얼마 아낄까",
+    summary: "2027 자동차세 연납 신청 기간은 1월 16일부터 2월 1일까지입니다. 실제 할인율 4.58%의 이유, 경차·준중형·중형·전기차별 절약액, 위택스·이택스 신청법과 차를 팔았을 때 환급까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-24",
+    url: "/posts/car-tax-annual-prepayment-2027-january-discount-by-engine-size.html",
+    image: "/img/car-tax-annual-prepayment-2027-january-discount-by-engine-size-1.jpg",
+  },
+  {
     id: "national-pension-early-claim-age-59-born-1968-2027-reduction-by-birth-year",
     title: "국민연금 조기수령 나이 2027 | 1968년생 만 59세부터, 출생연도별 감액률 계산",
     summary: "국민연금 조기수령 나이는 1965~1968년생 만 59세, 1969년생부터 만 60세입니다. 2027년 신청 가능한 출생연도, 1년 6%·5년 30% 감액 계산, 소득 기준과 손익분기 나이를 정리했습니다.",
