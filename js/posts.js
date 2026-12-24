@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "croup-cough-symptoms-child-night-barking-cough-er-signs",
+    title: "크룹 기침 증상, 밤에 컹컹 개 짖는 기침? 응급실 가야 할 신호와 집에서 할 일",
+    summary: "아이가 밤에 개 짖는 듯한 컹컹 기침과 쉰 목소리를 보인다면 크룹일 수 있습니다. 감기와 다른 점, 응급실 가야 할 신호, 수증기 요법의 오해, 병원 치료와 회복 기간을 정리했습니다.",
+    category: "info",
+    date: "2026-12-24",
+    url: "/posts/croup-cough-symptoms-child-night-barking-cough-er-signs.html",
+    image: "/img/croup-cough-symptoms-child-night-barking-cough-er-signs-1.jpg",
+  },
+  {
     id: "hepatitis-c-screening-age-56-born-1970-1971-2027-confirmatory-test-support",
     title: "C형간염 검사 나이 56세, 1970년생 올해 놓치면? 2027 대상과 확진검사비 7만 원 지원",
     summary: "C형간염 항체검사는 국가건강검진에서 56세에 평생 1회 받습니다. 2026년 1970년생, 2027년 1971년생 예상 대상과 양성 시 확진검사비 7만 원 지원·신청법을 정리했습니다.",
