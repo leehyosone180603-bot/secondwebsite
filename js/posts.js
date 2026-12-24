@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "christmas-open-pharmacy-holiday-duty-pharmacy-late-night-convenience-store-medicine",
+    title: "크리스마스 문 여는 약국 찾는 법, 휴일지킴이약국·공공심야약국·편의점 상비약 정리",
+    summary: "2026 성탄절·새해 연휴에 문 여는 약국 찾는 법. 휴일지킴이약국·E-Gen 조회, 밤 10시~새벽 1시 공공심야약국, 편의점 안전상비의약품 구매 주의점과 연휴 전 상비약 점검까지 정리했습니다.",
+    category: "life",
+    date: "2026-12-24",
+    url: "/posts/christmas-open-pharmacy-holiday-duty-pharmacy-late-night-convenience-store-medicine.html",
+    image: "/img/christmas-open-pharmacy-holiday-duty-pharmacy-late-night-convenience-store-medicine-1.jpg",
+  },
+  {
     id: "senior-eye-surgery-support-age-60-cataract-low-income-2027-by-birth-year",
     title: "노인 개안수술 지원 나이 만 60세, 2027 출생연도별 대상과 백내장 수술비 신청법",
     summary: "노인 개안수술 지원 나이는 만 60세 이상입니다. 2027년 1966·1967년생 해당 여부, 수급자·차상위 소득 조건, 백내장·녹내장 등 지원 질환과 본인부담금 범위, 보건소 신청 서류와 수술 전 신청 주의사항을 정리했습니다.",
