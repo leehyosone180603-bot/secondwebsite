@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "senior-eye-surgery-support-age-60-cataract-low-income-2027-by-birth-year",
+    title: "노인 개안수술 지원 나이 만 60세, 2027 출생연도별 대상과 백내장 수술비 신청법",
+    summary: "노인 개안수술 지원 나이는 만 60세 이상입니다. 2027년 1966·1967년생 해당 여부, 수급자·차상위 소득 조건, 백내장·녹내장 등 지원 질환과 본인부담금 범위, 보건소 신청 서류와 수술 전 신청 주의사항을 정리했습니다.",
+    category: "calc",
+    date: "2026-12-24",
+    url: "/posts/senior-eye-surgery-support-age-60-cataract-low-income-2027-by-birth-year.html",
+    image: "/img/senior-eye-surgery-support-age-60-cataract-low-income-2027-by-birth-year-1.jpg",
+  },
+  {
     id: "croup-cough-symptoms-child-night-barking-cough-er-signs",
     title: "크룹 기침 증상, 밤에 컹컹 개 짖는 기침? 응급실 가야 할 신호와 집에서 할 일",
     summary: "아이가 밤에 개 짖는 듯한 컹컹 기침과 쉰 목소리를 보인다면 크룹일 수 있습니다. 감기와 다른 점, 응급실 가야 할 신호, 수증기 요법의 오해, 병원 치료와 회복 기간을 정리했습니다.",
