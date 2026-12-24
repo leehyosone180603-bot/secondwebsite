@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "working-holiday-age-limit-30-34-35-by-country-birth-year-2027",
+    title: "워킹홀리데이 나이 제한 2027 | 호주·영국·캐나다 만 35세, 몇 년생까지 가능할까",
+    summary: "워킹홀리데이 나이 제한을 국가별로 정리했습니다. 호주·영국·캐나다 만 35세, 독일·덴마크 34세, 일본 30세 기준과 2027년 출생연도별 신청 가능 여부, 비용과 준비 순서를 확인하세요.",
+    category: "calc",
+    date: "2026-12-24",
+    url: "/posts/working-holiday-age-limit-30-34-35-by-country-birth-year-2027.html",
+    image: "/img/working-holiday-age-limit-30-34-35-by-country-birth-year-2027-1.jpg",
+  },
+  {
     id: "tteokguk-calories-rice-cake-soup-sodium-blood-sugar",
     title: "떡국 칼로리 한 그릇 얼마? 밥 두 공기와 비교, 떡만둣국 차이와 혈당·나트륨 줄이는 법",
     summary: "떡국 칼로리는 800g 한 그릇에 약 711kcal, 탄수화물은 밥 두 공기 남짓입니다. 떡 무게별 열량, 떡만둣국 비교, 혈당과 나트륨을 줄여 끓이는 법을 정리했습니다.",
