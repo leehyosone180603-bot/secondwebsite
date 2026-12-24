@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "choking-on-rice-cake-first-aid-back-blows-heimlich-infant-pregnant-elderly",
+    title: "떡 목에 걸렸을 때 응급처치 순서 | 등 두드리기 5회·하임리히법, 아기·임신부 차이",
+    summary: "떡 목에 걸렸을 때 기침 확인부터 119 신고, 등 두드리기 5회와 복부 밀어내기 5회 순서를 정리했습니다. 1세 미만 아기·임신부 방법, 하면 안 되는 행동, 어르신 떡국 예방법까지 확인하세요.",
+    category: "info",
+    date: "2026-12-24",
+    url: "/posts/choking-on-rice-cake-first-aid-back-blows-heimlich-infant-pregnant-elderly.html",
+    image: "/img/choking-on-rice-cake-first-aid-back-blows-heimlich-infant-pregnant-elderly-1.jpg",
+  },
+  {
     id: "youth-tomorrow-savings-account-age-15-39-by-birth-year-2027-income-50-percent",
     title: "청년내일저축계좌 나이 기준 2027 | 만 15~39세, 몇 년생까지 가입 가능?",
     summary: "청년내일저축계좌 나이 기준은 신청일 기준 만 15~39세입니다. 2027년 1988년생·1987년생·2012년생 가입 여부, 중위소득 50% 소득 조건, 월 10만 원 저축 시 3년 1,440만 원 계산까지 정리했습니다.",
