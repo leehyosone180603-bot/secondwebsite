@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "national-pension-early-claim-age-59-born-1968-2027-reduction-by-birth-year",
+    title: "국민연금 조기수령 나이 2027 | 1968년생 만 59세부터, 출생연도별 감액률 계산",
+    summary: "국민연금 조기수령 나이는 1965~1968년생 만 59세, 1969년생부터 만 60세입니다. 2027년 신청 가능한 출생연도, 1년 6%·5년 30% 감액 계산, 소득 기준과 손익분기 나이를 정리했습니다.",
+    category: "calc",
+    date: "2026-12-24",
+    url: "/posts/national-pension-early-claim-age-59-born-1968-2027-reduction-by-birth-year.html",
+    image: "/img/national-pension-early-claim-age-59-born-1968-2027-reduction-by-birth-year-1.jpg",
+  },
+  {
     id: "choking-on-rice-cake-first-aid-back-blows-heimlich-infant-pregnant-elderly",
     title: "떡 목에 걸렸을 때 응급처치 순서 | 등 두드리기 5회·하임리히법, 아기·임신부 차이",
     summary: "떡 목에 걸렸을 때 기침 확인부터 119 신고, 등 두드리기 5회와 복부 밀어내기 5회 순서를 정리했습니다. 1세 미만 아기·임신부 방법, 하면 안 되는 행동, 어르신 떡국 예방법까지 확인하세요.",
