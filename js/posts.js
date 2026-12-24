@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "tteokguk-calories-rice-cake-soup-sodium-blood-sugar",
+    title: "떡국 칼로리 한 그릇 얼마? 밥 두 공기와 비교, 떡만둣국 차이와 혈당·나트륨 줄이는 법",
+    summary: "떡국 칼로리는 800g 한 그릇에 약 711kcal, 탄수화물은 밥 두 공기 남짓입니다. 떡 무게별 열량, 떡만둣국 비교, 혈당과 나트륨을 줄여 끓이는 법을 정리했습니다.",
+    category: "food",
+    date: "2026-12-24",
+    url: "/posts/tteokguk-calories-rice-cake-soup-sodium-blood-sugar.html",
+    image: "/img/tteokguk-calories-rice-cake-soup-sodium-blood-sugar-1.jpg",
+  },
+  {
     id: "retirement-pension-irp-withdrawal-age-55-born-1972-2027-tax-limit-by-birth-year",
     title: "퇴직연금 수령 나이 2027 | 1972년생 만 55세부터, IRP 세금·첫해 한도 계산",
     summary: "퇴직연금 수령 나이는 만 55세로 2027년에는 1972년생이 생일부터 가능합니다. IRP 가입 5년 조건, 55세 전 퇴직 시 처리, 퇴직소득세 30~50% 감면, 나이별 세율과 첫해 수령한도 계산을 정리했습니다.",
