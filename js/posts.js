@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "youth-tomorrow-savings-account-age-15-39-by-birth-year-2027-income-50-percent",
+    title: "청년내일저축계좌 나이 기준 2027 | 만 15~39세, 몇 년생까지 가입 가능?",
+    summary: "청년내일저축계좌 나이 기준은 신청일 기준 만 15~39세입니다. 2027년 1988년생·1987년생·2012년생 가입 여부, 중위소득 50% 소득 조건, 월 10만 원 저축 시 3년 1,440만 원 계산까지 정리했습니다.",
+    category: "calc",
+    date: "2026-12-24",
+    url: "/posts/youth-tomorrow-savings-account-age-15-39-by-birth-year-2027-income-50-percent.html",
+    image: "/img/youth-tomorrow-savings-account-age-15-39-by-birth-year-2027-income-50-percent-1.jpg",
+  },
+  {
     id: "christmas-open-pharmacy-holiday-duty-pharmacy-late-night-convenience-store-medicine",
     title: "크리스마스 문 여는 약국 찾는 법, 휴일지킴이약국·공공심야약국·편의점 상비약 정리",
     summary: "2026 성탄절·새해 연휴에 문 여는 약국 찾는 법. 휴일지킴이약국·E-Gen 조회, 밤 10시~새벽 1시 공공심야약국, 편의점 안전상비의약품 구매 주의점과 연휴 전 상비약 점검까지 정리했습니다.",
