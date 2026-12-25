@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "juvenile-offender-age-10-13-by-birth-year-2027-lowering-to-13",
+    title: "촉법소년 나이 2027 | 몇 년생까지? 13세 하향 시행 여부·보호처분 정리",
+    summary: "촉법소년 나이는 만 10세 이상 14세 미만입니다. 2027년 해당 출생연도, 13세 미만 하향 추진 현황, 보호처분 1호~10호, 부모 배상 책임을 확인하세요.",
+    category: "calc",
+    date: "2026-12-25",
+    url: "/posts/juvenile-offender-age-10-13-by-birth-year-2027-lowering-to-13.html",
+    image: "/img/juvenile-offender-age-10-13-by-birth-year-2027-lowering-to-13-1.jpg",
+  },
+  {
     id: "cold-sore-fast-healing-acyclovir-cream-contagious-period-when-to-see-doctor",
     title: "입술 물집 빨리 낫는 법 | 따끔할 때 바르는 연고, 전염 기간과 병원 가야 할 신호",
     summary: "입술 물집 빨리 낫는 법은 따끔할 때 시작하는 것이 핵심입니다. 아시클로버 크림과 처방약 차이, 전염 기간, 구내염 구별법, 병원에 가야 할 신호를 정리했습니다.",
