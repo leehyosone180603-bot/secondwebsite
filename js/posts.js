@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "cold-sore-fast-healing-acyclovir-cream-contagious-period-when-to-see-doctor",
+    title: "입술 물집 빨리 낫는 법 | 따끔할 때 바르는 연고, 전염 기간과 병원 가야 할 신호",
+    summary: "입술 물집 빨리 낫는 법은 따끔할 때 시작하는 것이 핵심입니다. 아시클로버 크림과 처방약 차이, 전염 기간, 구내염 구별법, 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-25",
+    url: "/posts/cold-sore-fast-healing-acyclovir-cream-contagious-period-when-to-see-doctor.html",
+    image: "/img/cold-sore-fast-healing-acyclovir-cream-contagious-period-when-to-see-doctor-1.jpg",
+  },
+  {
     id: "sanitary-pad-voucher-age-9-24-by-birth-year-2027-amount-application",
     title: "생리용품 바우처 나이 2027 | 9~24세, 몇 년생까지? 금액·신청·사용 기한",
     summary: "생리용품 바우처 나이는 9~24세입니다. 2027년 예상 출생연도, 가구 자격, 2026년 지원 금액, 12월 31일 사용 기한, 재신청 여부와 신청 방법을 확인하세요.",
