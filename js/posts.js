@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "sanitary-pad-voucher-age-9-24-by-birth-year-2027-amount-application",
+    title: "생리용품 바우처 나이 2027 | 9~24세, 몇 년생까지? 금액·신청·사용 기한",
+    summary: "생리용품 바우처 나이는 9~24세입니다. 2027년 예상 출생연도, 가구 자격, 2026년 지원 금액, 12월 31일 사용 기한, 재신청 여부와 신청 방법을 확인하세요.",
+    category: "calc",
+    date: "2026-12-25",
+    url: "/posts/sanitary-pad-voucher-age-9-24-by-birth-year-2027-amount-application.html",
+    image: "/img/sanitary-pad-voucher-age-9-24-by-birth-year-2027-amount-application-1.jpg",
+  },
+  {
     id: "how-to-relieve-stuffy-nose-at-night-lying-down-decongestant-spray-days",
     title: "코막힘 뚫는 법 | 누우면 더 막히는 이유와 자기 전 5단계, 코 스프레이 며칠까지?",
     summary: "누우면 코막힘이 심해지는 이유와 집에서 해볼 코막힘 뚫는 법 5단계, 비충혈제거제 스프레이 사용 기간과 아이 나이 기준, 코감기약 주의 대상, 병원에 가야 할 신호를 정리했습니다.",
