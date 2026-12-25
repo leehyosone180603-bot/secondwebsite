@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "ski-resort-injury-first-aid-wrist-fracture-vs-sprain-knee-pop-acl",
+    title: "스키장 부상 응급처치 | 손목 삐끗과 골절 구별, 무릎 '뚝' 소리 났을 때",
+    summary: "스키장 부상 후 손목이 아프거나 무릎에서 뚝 소리가 났을 때 확인할 골절·인대 손상 신호와 슬로프 응급처치, 냉찜질 방법, 헬멧·손목 보호대 등 예방 준비를 정리했습니다.",
+    category: "info",
+    date: "2026-12-25",
+    url: "/posts/ski-resort-injury-first-aid-wrist-fracture-vs-sprain-knee-pop-acl.html",
+    image: "/img/ski-resort-injury-first-aid-wrist-fracture-vs-sprain-knee-pop-acl-1.jpg",
+  },
+  {
     id: "national-employment-support-age-15-69-youth-34-military-37-by-birth-year-2027",
     title: "국민취업지원제도 나이 2027 | 청년 만 34세·병역 37세, 몇 년생까지 가능할까",
     summary: "국민취업지원제도 나이 기준을 2027년 출생연도별로 정리했습니다. 청년 만 34세와 병역 가산 37세, 1유형·2유형 소득·재산 조건, 구직촉진수당 월 65만 원 인상 소식까지 확인하세요.",

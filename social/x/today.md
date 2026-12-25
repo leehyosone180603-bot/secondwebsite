@@ -1,19 +1,18 @@
-# X 게시 예정 — 2026-12-24
+# X 게시 예정 — 2026-12-25
 
-_대기 308건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初回リプ)** 을 직접 달아 링크를 넣으세요._
+_대기 310건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初回リプ)** 을 직접 달아 링크를 넣으세요._
 
-## 07:30 JST · winter-static-electricity-prevention-tips (B)
+## 07:30 JST · flu-daycare-school-return-criteria-24-hours-fever-free (A)
 
 **본문:**
 
 ```
-冬、知っておきたい3つのポイント
+今すぐできるインフルエンザ6つのポイント
 
-✅ 空気の乾燥:暖房を長くつけた部屋
-✅ 肌の乾燥:手の甲が荒れ
-✅ 衣類の摩擦:ウール・アクリル
+✅ インフルエンザの登園の目安
+✅ 熱が下がった日を基準に
+✅ 保育園・学校へ出す書類は施設ごとに違う
 
-あとで見返せるように保存推奨📌
 今日からできるものを一つ選んでみてください。
 あなたはどれから試しますか？
 
@@ -24,52 +23,23 @@ _대기 308건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初�
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/winter-static-electricity-prevention-tips.html?utm_source=x&utm_medium=social&utm_campaign=winter-static-electricity-prevention-tips&utm_content=reply_b
+https://healthfortune.co.kr/ja/posts/flu-daycare-school-return-criteria-24-hours-fever-free.html?utm_source=x&utm_medium=social&utm_campaign=flu-daycare-school-return-criteria-24-hours-fever-free&utm_content=reply_a
 ```
 
-이미지: `social/x/winter-static-electricity-prevention-tips/card.png` · 대체텍스트: この記事のポイント：空気の乾燥:暖房を長くつけた部屋、肌の乾燥:手の甲が荒れ、衣類の摩擦:ウール・アクリル。健康フロー。
+이미지: `social/x/flu-daycare-school-return-criteria-24-hours-fever-free/card.png` · 대체텍스트: この記事のポイント：インフルエンザの登園の目安、熱が下がった日を基準に、保育園・学校へ出す書類は施設ごとに違う、小中高生は出席として認められるのか、休んでいるあいだ、家で気をつけること、日本にお住まいの方への注意。健康フロー。
 
 ---
 
-## 12:10 JST · fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids (B)
+## 12:10 JST · korea-health-checkup (A)
 
 **본문:**
 
 ```
-実は逆効果かも？解熱剤
+今すぐできる韓国5つのチェック
 
-✅ アセトアミノフェン:1回10〜15mg
-✅ イブプロフェン:1回5〜10mg
-✅ デキシブプロフェン:1回5〜7mg
-
-あとで見返せるように保存推奨📌
-今日からできるものを一つ選んでみてください。
-あなたはどれから試しますか？
-
-#健康 #健康情報
-```
-
-⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
-
-```
-詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids.html?utm_source=x&utm_medium=social&utm_campaign=fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids&utm_content=reply_b
-```
-
-이미지: `social/x/fever-reducer-alternating-interval-acetaminophen-ibuprofen-kids/card.png` · 대체텍스트: この記事のポイント：アセトアミノフェン:1回10〜15mg、イブプロフェン:1回5〜10mg、デキシブプロフェン:1回5〜7mg。健康フロー。
-
----
-
-## 15:30 JST · korea-seaweed-soup (A)
-
-**본문:**
-
-```
-今すぐできるわかめスープ5つのチェック
-
-✅ 辛くない、やさしい味の汁物を一品加えたい
-✅ 乾燥わかめが家に余っていて、使い切りたい
-✅ 子どもや高齢の家族と同じ汁物を食べたい
+✅ 韓国に住んでいて、国民健康保険の健診の案内を受け…
+✅ 韓国にいる家族(親など)の健診の予約や付き添いを…
+✅ 日本と韓国を行き来していて
 
 気になるサインが続くときは、無理せず医師にご相談ください。
 あなたはいくつ当てはまりましたか？
@@ -81,51 +51,51 @@ https://healthfortune.co.kr/ja/posts/fever-reducer-alternating-interval-acetamin
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/korea-seaweed-soup.html?utm_source=x&utm_medium=social&utm_campaign=korea-seaweed-soup&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/korea-health-checkup.html?utm_source=x&utm_medium=social&utm_campaign=korea-health-checkup&utm_content=reply_a
 ```
 
-이미지: `social/x/korea-seaweed-soup/card.png` · 대체텍스트: セルフチェック：辛くない、やさしい味の汁物を一品加えたい、乾燥わかめが家に余っていて、使い切りたい、子どもや高齢の家族と同じ汁物を食べたい、だしのうまみをきかせた、韓国の家庭料理を手軽に試してみたい。当てはまる数を確認。健康フロー。
+이미지: `social/x/korea-health-checkup/card.png` · 대체텍스트: セルフチェック：韓国に住んでいて、国民健康保険の健診の…、韓国にいる家族(親など)の健診の予約や…、日本と韓国を行き来していて、健診とがん検診が「別々なのか一緒なのか…、制度の違いそのものに関心がある。当てはまる数を確認。健康フロー。
 
 ---
 
-## 18:30 JST · korea-kimchi-daily (A)
+## 15:30 JST · travel-korea-sick (A)
 
 **본문:**
 
 ```
-キムチは1日何グラムが目安？塩分と腸活のバランス
+今すぐできる韓国旅行4つのチェック
 
-✅ ごはんのたびに、たっぷりのキムチを添え…
-✅ キムチチゲやキムチチャーハンなど
-✅ ほかのおかずにも
+✅ 強い胸の痛み、息が苦しい、意識がもうろうとする
+✅ 高い熱が続く、ぐったりして水分もとれない
+✅ 激しい腹痛や嘔吐・下痢が止まらない
 
 気になるサインが続くときは、無理せず医師にご相談ください。
 あなたはいくつ当てはまりましたか？
 
-#韓国 #健康習慣
+#韓国旅行 #健康
 ```
 
 ⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/korea-kimchi-daily.html?utm_source=x&utm_medium=social&utm_campaign=korea-kimchi-daily&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/travel-korea-sick.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-sick&utm_content=reply_a
 ```
 
-이미지: `social/x/korea-kimchi-daily/card.png` · 대체텍스트: セルフチェック：ごはんのたびに、たっぷりのキムチを添え…、キムチチゲやキムチチャーハンなど、ほかのおかずにも、しょうゆやみそなど塩…、健康診断で塩分のとりすぎを指摘されたこ…、むくみやすい、のどが渇きやすいと感じる…。当てはまる数を確認。健康フロー。
+이미지: `social/x/travel-korea-sick/card.png` · 대체텍스트: セルフチェック：強い胸の痛み、息が苦しい、高い熱が続く、ぐったりして水分もとれない、激しい腹痛や嘔吐・下痢が止まらない、けがで出血が止まらない、頭を強く打った。当てはまる数を確認。健康フロー。
 
 ---
 
-## 21:00 JST · lingering-cough-after-flu-causes-when-to-see-doctor (A)
+## 18:30 JST · frostbite-early-symptoms-first-aid-stages (A)
 
 **본문:**
 
 ```
-今すぐできるインフルエンザ後4つのポイント
+今すぐできる凍傷3つのポイント
 
-✅ 室内の湿度を40〜60%に保つ
-✅ ぬるい水や温かいお茶をこまめに飲み
-✅ 外出のときはマスクで冷たい空気を直接吸…
+✅ 温めても感覚が戻らない
+✅ 水ぶくれができた。特に血の混じった水ぶ…
+✅ 皮膚が灰色・黒っぽく変わった
 
 今日からできるものを一つ選んでみてください。
 あなたはどれから試しますか？
@@ -137,10 +107,38 @@ https://healthfortune.co.kr/ja/posts/korea-kimchi-daily.html?utm_source=x&utm_me
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/lingering-cough-after-flu-causes-when-to-see-doctor.html?utm_source=x&utm_medium=social&utm_campaign=lingering-cough-after-flu-causes-when-to-see-doctor&utm_content=reply_a
+https://healthfortune.co.kr/ja/posts/frostbite-early-symptoms-first-aid-stages.html?utm_source=x&utm_medium=social&utm_campaign=frostbite-early-symptoms-first-aid-stages&utm_content=reply_a
 ```
 
-이미지: `social/x/lingering-cough-after-flu-causes-when-to-see-doctor/card.png` · 대체텍스트: この記事のポイント：室内の湿度を40〜60%に保つ、ぬるい水や温かいお茶をこまめに飲み、外出のときはマスクで冷たい空気を直接吸…、喫煙・受動喫煙を避ける。健康フロー。
+이미지: `social/x/frostbite-early-symptoms-first-aid-stages/card.png` · 대체텍스트: この記事のポイント：温めても感覚が戻らない、水ぶくれができた。特に血の混じった水ぶ…、皮膚が灰色・黒っぽく変わった。健康フロー。
+
+---
+
+## 21:00 JST · health-checkup-result-normal-b-borderline-meaning (A)
+
+**본문:**
+
+```
+今すぐできる健康診断4つのポイント
+
+✅ 韓国の総合判定5区分の中で
+✅ 項目別の正常B区分を数字で確認
+✅ 正常Bが出たときの3か月の管理方法
+
+今日からできるものを一つ選んでみてください。
+あなたはどれから試しますか？
+
+#健康 #健康情報
+```
+
+⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
+
+```
+詳しい原因と対処法はこちら👇
+https://healthfortune.co.kr/ja/posts/health-checkup-result-normal-b-borderline-meaning.html?utm_source=x&utm_medium=social&utm_campaign=health-checkup-result-normal-b-borderline-meaning&utm_content=reply_a
+```
+
+이미지: `social/x/health-checkup-result-normal-b-borderline-meaning/card.png` · 대체텍스트: この記事のポイント：韓国の総合判定5区分の中で、項目別の正常B区分を数字で確認、正常Bが出たときの3か月の管理方法、「疾患の疑い」が出たら。健康フロー。
 
 ---
 
