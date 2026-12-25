@@ -368,8 +368,14 @@ const TST = {
   rel: "border:1px solid #d7ecd9;border-left:5px solid #22a06b;background:#f3fbf5;border-radius:12px;padding:14px 20px;margin:24px 0",
   relH: "margin:0 0 8px;font-weight:800;font-size:1.05em;color:#1a7a4f",
   relUl: "margin:0;padding-left:20px;line-height:2.05;color:#2b3344",
-  tags: "margin:22px 0 4px;color:#8a94a6;font-size:.95em;line-height:1.9"
+  tags: "margin:22px 0 4px;color:#8a94a6;font-size:.95em;line-height:1.9",
+  ph: "margin:18px 0;padding:16px;border:2px dashed #f59e0b;border-radius:12px;background:#fffbeb;text-align:center;color:#b45309;font-weight:800;font-size:1.02em"
 };
+/* 티스토리 편집창에서 사진을 붙여넣을 자리 표시(붙인 뒤 이 줄 삭제) */
+const CIRC = ["①", "②", "③", "④", "⑤", "⑥"];
+function photoMarker(label) {
+  return `<p style="${TST.ph}">📷 ${label} 사진을 여기에 붙여넣기 &nbsp;·&nbsp; <span style="font-weight:600;color:#92722b">붙인 뒤 이 안내 줄은 삭제하세요</span></p>`;
+}
 /* 본문 inline(<strong>/<a>)에 색상 입히기 */
 function styInline(html) {
   return String(html)
@@ -434,10 +440,26 @@ function buildTistoryHtml(a, url) {
   if (!leadSrc) { const fp = blocks.find(b => b.t === "p"); leadSrc = fp ? fp.text : (a.description || ""); }
   const lead = leadSrc.split(/\n{2,}|\n/).filter(s => s.trim())
     .map(p => `<p style="${TST.lead}">${tstAbs(styInline(inlineMd(p.trim())))}</p>`).join("\n");
+  // 사진 붙여넣기 자리 표시: 대표 1장은 맨 위, 나머지는 섹션 사이에 분산
+  const photoCount = (a.photos || []).filter(p => p && p.file).length;
+  const heroMark = photoCount >= 1 ? photoMarker(CIRC[0] + " 대표(히어로)") + "\n" : "";
   // 섹션 미리보기(앞 4개, 첫 문장) — 글을 길게 + 궁금증 유도
-  const teasers = sections.slice(0, 4).filter(s => s.p).map(s =>
+  const teaserArr = sections.slice(0, 4).filter(s => s.p).map(s =>
     tstAbs(`<p style="${TST.secH}">${inlineMd(s.h)}</p>\n<p style="${TST.lead};margin-top:2px">${styInline(inlineMd(firstSentence(s.p)))} <span style="color:#6b7280">…(이어서)</span></p>`)
-  ).join("\n");
+  );
+  // 대표 외 나머지 사진 마커(②,③…)를 티저 섹션 사이에 균등 배치
+  const extraMarks = Math.max(0, photoCount - 1);
+  const T = teaserArr.length;
+  const step = extraMarks > 0 ? Math.max(1, Math.round(T / (extraMarks + 1))) : 0;
+  const withMarks = []; let placed = 0;
+  teaserArr.forEach((t, i) => {
+    withMarks.push(t);
+    if (placed < extraMarks && step && (i + 1) % step === 0 && i < T - 1) {
+      withMarks.push(photoMarker(CIRC[placed + 1] || "추가")); placed++;
+    }
+  });
+  while (placed < extraMarks) { withMarks.push(photoMarker(CIRC[placed + 1] || "추가")); placed++; }
+  const teasers = withMarks.join("\n");
   // 관련 홈페이지 글(유입 거미줄) + 태그
   const related = relatedForTistory(a);
   const relHtml = related.length ? `
@@ -452,7 +474,7 @@ ${related.map(r => `    <li><a href="${BASE}${r.href}" target="_blank" rel="noop
   const tagHtml = tags.length ? `\n<p style="${TST.tags}">${esc(tags.join(" "))}</p>` : "";
   const anchor = inlineMd(a.title);
   return `<!-- 건강흐름 요약 · 티스토리 HTML 모드로 붙여넣기 -->
-${lead}
+${heroMark}${lead}
 
 <div style="${TST.toc}">
   <p style="${TST.tocH}">📑 이 글에서 다루는 내용</p>
