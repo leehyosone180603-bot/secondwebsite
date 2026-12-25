@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "national-employment-support-age-15-69-youth-34-military-37-by-birth-year-2027",
+    title: "국민취업지원제도 나이 2027 | 청년 만 34세·병역 37세, 몇 년생까지 가능할까",
+    summary: "국민취업지원제도 나이 기준을 2027년 출생연도별로 정리했습니다. 청년 만 34세와 병역 가산 37세, 1유형·2유형 소득·재산 조건, 구직촉진수당 월 65만 원 인상 소식까지 확인하세요.",
+    category: "calc",
+    date: "2026-12-25",
+    url: "/posts/national-employment-support-age-15-69-youth-34-military-37-by-birth-year-2027.html",
+    image: "/img/national-employment-support-age-15-69-youth-34-military-37-by-birth-year-2027-1.jpg",
+  },
+  {
     id: "new-year-sunrise-outfit-checklist-2027-sunrise-time-by-region",
     title: "새해 해돋이 옷차림과 준비물, 2027년 1월 1일 지역별 일출 시각까지",
     summary: "새해 해돋이 옷차림은 기다리는 30분이 기준입니다. 겹쳐 입는 순서, 2027년 1월 1일 지역별 일출 시각, 바닷가·산 준비물과 저체온증 대처법을 정리했습니다.",
