@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "how-to-relieve-stuffy-nose-at-night-lying-down-decongestant-spray-days",
+    title: "코막힘 뚫는 법 | 누우면 더 막히는 이유와 자기 전 5단계, 코 스프레이 며칠까지?",
+    summary: "누우면 코막힘이 심해지는 이유와 집에서 해볼 코막힘 뚫는 법 5단계, 비충혈제거제 스프레이 사용 기간과 아이 나이 기준, 코감기약 주의 대상, 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-25",
+    url: "/posts/how-to-relieve-stuffy-nose-at-night-lying-down-decongestant-spray-days.html",
+    image: "/img/how-to-relieve-stuffy-nose-at-night-lying-down-decongestant-spray-days-1.jpg",
+  },
+  {
     id: "youth-id-card-age-9-18-by-birth-year-2027-documents-issue-period",
     title: "청소년증 발급 나이 2027 | 만 9~18세, 몇 년생까지? 준비물·기간 정리",
     summary: "청소년증 발급 나이는 만 9세부터 18세까지입니다. 2027년 출생연도별 가능 여부, 부모 대리 신청 서류, 수령 기간, 발급신청확인서와 교통카드 등록까지 확인하세요.",
