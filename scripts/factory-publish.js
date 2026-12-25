@@ -364,7 +364,11 @@ const TST = {
   btn: "display:inline-block;background:#2f6df6;color:#ffffff !important;font-weight:800;font-size:1.06em;text-decoration:none;padding:15px 30px;border-radius:12px;box-shadow:0 3px 10px rgba(47,109,246,.35)",
   btn2: "display:inline-block;background:#fff;color:#1a4fd0 !important;font-weight:800;font-size:1.02em;text-decoration:none;padding:13px 26px;border-radius:12px;border:2px solid #2f6df6",
   strong: "color:#1a4fd0;font-weight:700",
-  alink: "color:#1a4fd0;font-weight:700;text-decoration:underline"
+  alink: "color:#1a4fd0;font-weight:700;text-decoration:underline",
+  rel: "border:1px solid #d7ecd9;border-left:5px solid #22a06b;background:#f3fbf5;border-radius:12px;padding:14px 20px;margin:24px 0",
+  relH: "margin:0 0 8px;font-weight:800;font-size:1.05em;color:#1a7a4f",
+  relUl: "margin:0;padding-left:20px;line-height:2.05;color:#2b3344",
+  tags: "margin:22px 0 4px;color:#8a94a6;font-size:.95em;line-height:1.9"
 };
 /* 본문 inline(<strong>/<a>)에 색상 입히기 */
 function styInline(html) {
@@ -376,6 +380,45 @@ function firstSentence(t) {
   const s = String(t || "").trim();
   const m = s.match(/^[\s\S]*?(?:다\.|요\.|\.|!|\?|。)/);
   return (m ? m[0] : s.slice(0, 110)).trim();
+}
+/* 티스토리용: 상대경로 내부링크(/..) → 절대경로 + 새 탭 (티스토리에선 상대경로가 깨짐) */
+function tstAbs(html) {
+  return String(html).replace(/href="\/([^"]*)"/g, `href="${BASE}/$1" target="_blank" rel="noopener"`);
+}
+/* 본문 마크다운에서 홈페이지 내부링크(맥락형) 추출 */
+function extractInternalLinks(md, selfSlug) {
+  const out = []; const seen = new Set();
+  const re = /\[([^\]]+)\]\((\/(?:posts|tools)\/[^\s)]+|\/[a-z0-9-]+\.html[^\s)]*)\)/g;
+  let m;
+  while ((m = re.exec(String(md || "")))) {
+    const text = m[1].trim(), href = m[2].trim();
+    if (selfSlug && href.includes(selfSlug)) continue;
+    if (seen.has(href)) continue;
+    seen.add(href); out.push({ text, href });
+  }
+  return out;
+}
+/* posts.js 로드(같은 카테고리 보충용) */
+function loadPostsSafe() {
+  try { const window = {}; eval(fs.readFileSync(path.join(ROOT, "js/posts.js"), "utf8")); return window.POSTS || []; }
+  catch (e) { return []; }
+}
+/* 관련 홈페이지 글 2~3개: 본문 맥락 링크 우선 + 같은 카테고리 최신글로 보충 */
+function relatedForTistory(a) {
+  const self = a.slug;
+  const links = extractInternalLinks(a.bodyMd, self).slice(0, 3);
+  if (links.length < 3) {
+    const posts = loadPostsSafe()
+      .filter(p => p.id !== self && p.category === (a.category || "info"))
+      .sort((x, y) => String(y.date).localeCompare(String(x.date)));
+    const have = new Set(links.map(l => l.href));
+    for (const p of posts) {
+      if (links.length >= 3) break;
+      if (have.has(p.url) || (p.url || "").includes(self)) continue;
+      links.push({ text: p.title, href: p.url }); have.add(p.url);
+    }
+  }
+  return links.slice(0, 3);
 }
 function buildTistoryHtml(a, url) {
   const blocks = parseBlocks(a.bodyMd);
@@ -390,11 +433,23 @@ function buildTistoryHtml(a, url) {
   let leadSrc = String(a.tistorySummary || "").trim();
   if (!leadSrc) { const fp = blocks.find(b => b.t === "p"); leadSrc = fp ? fp.text : (a.description || ""); }
   const lead = leadSrc.split(/\n{2,}|\n/).filter(s => s.trim())
-    .map(p => `<p style="${TST.lead}">${styInline(inlineMd(p.trim()))}</p>`).join("\n");
+    .map(p => `<p style="${TST.lead}">${tstAbs(styInline(inlineMd(p.trim())))}</p>`).join("\n");
   // 섹션 미리보기(앞 4개, 첫 문장) — 글을 길게 + 궁금증 유도
   const teasers = sections.slice(0, 4).filter(s => s.p).map(s =>
-    `<p style="${TST.secH}">${inlineMd(s.h)}</p>\n<p style="${TST.lead};margin-top:2px">${styInline(inlineMd(firstSentence(s.p)))} <span style="color:#6b7280">…(이어서)</span></p>`
+    tstAbs(`<p style="${TST.secH}">${inlineMd(s.h)}</p>\n<p style="${TST.lead};margin-top:2px">${styInline(inlineMd(firstSentence(s.p)))} <span style="color:#6b7280">…(이어서)</span></p>`)
   ).join("\n");
+  // 관련 홈페이지 글(유입 거미줄) + 태그
+  const related = relatedForTistory(a);
+  const relHtml = related.length ? `
+<div style="${TST.rel}">
+  <p style="${TST.relH}">🔗 함께 보면 좋은 글</p>
+  <ul style="${TST.relUl}">
+${related.map(r => `    <li><a href="${BASE}${r.href}" target="_blank" rel="noopener" style="${TST.alink}">${esc(r.text)}</a></li>`).join("\n")}
+  </ul>
+</div>` : "";
+  const tags = (a.keywords || []).filter(Boolean).slice(0, 10)
+    .map(t => "#" + String(t).trim().replace(/\s+/g, ""));
+  const tagHtml = tags.length ? `\n<p style="${TST.tags}">${esc(tags.join(" "))}</p>` : "";
   const anchor = inlineMd(a.title);
   return `<!-- 건강흐름 요약 · 티스토리 HTML 모드로 붙여넣기 -->
 ${lead}
@@ -416,6 +471,8 @@ ${teasers}
 <div style="${TST.btnWrap}">
   <a href="${url}" target="_blank" rel="noopener" style="${TST.btn2}">👉 건강흐름에서 원문 확인하기</a>
 </div>
+${relHtml}
+${tagHtml}
 `;
 }
 
