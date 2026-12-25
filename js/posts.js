@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "new-year-sunrise-outfit-checklist-2027-sunrise-time-by-region",
+    title: "새해 해돋이 옷차림과 준비물, 2027년 1월 1일 지역별 일출 시각까지",
+    summary: "새해 해돋이 옷차림은 기다리는 30분이 기준입니다. 겹쳐 입는 순서, 2027년 1월 1일 지역별 일출 시각, 바닷가·산 준비물과 저체온증 대처법을 정리했습니다.",
+    category: "life",
+    date: "2026-12-25",
+    url: "/posts/new-year-sunrise-outfit-checklist-2027-sunrise-time-by-region.html",
+    image: "/img/new-year-sunrise-outfit-checklist-2027-sunrise-time-by-region-1.jpg",
+  },
+  {
     id: "working-holiday-age-limit-30-34-35-by-country-birth-year-2027",
     title: "워킹홀리데이 나이 제한 2027 | 호주·영국·캐나다 만 35세, 몇 년생까지 가능할까",
     summary: "워킹홀리데이 나이 제한을 국가별로 정리했습니다. 호주·영국·캐나다 만 35세, 독일·덴마크 34세, 일본 30세 기준과 2027년 출생연도별 신청 가능 여부, 비용과 준비 순서를 확인하세요.",
