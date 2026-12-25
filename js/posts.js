@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "youth-id-card-age-9-18-by-birth-year-2027-documents-issue-period",
+    title: "청소년증 발급 나이 2027 | 만 9~18세, 몇 년생까지? 준비물·기간 정리",
+    summary: "청소년증 발급 나이는 만 9세부터 18세까지입니다. 2027년 출생연도별 가능 여부, 부모 대리 신청 서류, 수령 기간, 발급신청확인서와 교통카드 등록까지 확인하세요.",
+    category: "calc",
+    date: "2026-12-25",
+    url: "/posts/youth-id-card-age-9-18-by-birth-year-2027-documents-issue-period.html",
+    image: "/img/youth-id-card-age-9-18-by-birth-year-2027-documents-issue-period-1.jpg",
+  },
+  {
     id: "ski-resort-injury-first-aid-wrist-fracture-vs-sprain-knee-pop-acl",
     title: "스키장 부상 응급처치 | 손목 삐끗과 골절 구별, 무릎 '뚝' 소리 났을 때",
     summary: "스키장 부상 후 손목이 아프거나 무릎에서 뚝 소리가 났을 때 확인할 골절·인대 손상 신호와 슬로프 응급처치, 냉찜질 방법, 헬멧·손목 보호대 등 예방 준비를 정리했습니다.",
