@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "boiler-no-hot-water-frozen-pipe-thaw-steps-winter",
+    title: "보일러 온수 안 나올 때, 난방은 되는데 왜? 언 배관 녹이는 순서와 재발 막는 법",
+    summary: "한파에 난방은 되는데 보일러 온수만 안 나올 때 언 곳을 구분하는 법, 50~60℃ 물수건으로 배관을 녹이는 순서, 재동결 예방과 세입자 수리비 기준까지 정리했습니다.",
+    category: "info",
+    date: "2026-12-26",
+    url: "/posts/boiler-no-hot-water-frozen-pipe-thaw-steps-winter.html",
+    image: "/img/boiler-no-hot-water-frozen-pipe-thaw-steps-winter-1.jpg",
+  },
+  {
     id: "survivor-pension-age-spouse-3-year-suspension-parents-61-65-by-birth-year-2027",
     title: "유족연금 나이 기준 | 배우자는 왜 3년 뒤 멈출까? 부모·자녀 출생연도별 정리(2027)",
     summary: "국민연금 유족연금 나이를 가족 관계와 출생연도별로 정리했습니다. 배우자 3년 뒤 지급정지와 재개 나이, 부모 61~65세 기준, 내 노령연금과 겹칠 때 선택법까지 확인하세요.",
