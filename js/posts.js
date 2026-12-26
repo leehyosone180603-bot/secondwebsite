@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "survivor-pension-age-spouse-3-year-suspension-parents-61-65-by-birth-year-2027",
+    title: "유족연금 나이 기준 | 배우자는 왜 3년 뒤 멈출까? 부모·자녀 출생연도별 정리(2027)",
+    summary: "국민연금 유족연금 나이를 가족 관계와 출생연도별로 정리했습니다. 배우자 3년 뒤 지급정지와 재개 나이, 부모 61~65세 기준, 내 노령연금과 겹칠 때 선택법까지 확인하세요.",
+    category: "calc",
+    date: "2026-12-26",
+    url: "/posts/survivor-pension-age-spouse-3-year-suspension-parents-61-65-by-birth-year-2027.html",
+    image: "/img/survivor-pension-age-spouse-3-year-suspension-parents-61-65-by-birth-year-2027-1.jpg",
+  },
+  {
     id: "boiling-water-burn-first-aid-cool-water-20-minutes-blister-when-to-see-doctor",
     title: "끓는 물 화상 응급처치 | 찬물 20분, 물집과 병원 가야 하는 기준",
     summary: "끓는 물 화상 응급처치를 순서대로 정리했습니다. 흐르는 찬물로 20분 식히는 법, 얼음·치약을 피해야 하는 이유, 물집 관리와 병원에 가야 하는 기준까지 확인하세요.",
