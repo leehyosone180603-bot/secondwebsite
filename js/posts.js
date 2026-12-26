@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "diarrhea-day-after-drinking-alcohol-causes-vs-enteritis-when-to-see-doctor",
+    title: "술 마신 다음날 설사, 며칠 갈까? 장염 구분법과 지사제 주의점, 병원 갈 신호",
+    summary: "술 마신 다음날 설사는 왜 생기고 며칠 갈까요? 숙취 설사와 장염 구분법, 당일 수분 보충과 식사, 지사제 주의점, 병원에 가야 할 신호를 정리했습니다.",
+    category: "info",
+    date: "2026-12-26",
+    url: "/posts/diarrhea-day-after-drinking-alcohol-causes-vs-enteritis-when-to-see-doctor.html",
+    image: "/img/diarrhea-day-after-drinking-alcohol-causes-vs-enteritis-when-to-see-doctor-1.jpg",
+  },
+  {
     id: "juvenile-offender-age-10-13-by-birth-year-2027-lowering-to-13",
     title: "촉법소년 나이 2027 | 몇 년생까지? 13세 하향 시행 여부·보호처분 정리",
     summary: "촉법소년 나이는 만 10세 이상 14세 미만입니다. 2027년 해당 출생연도, 13세 미만 하향 추진 현황, 보호처분 1호~10호, 부모 배상 책임을 확인하세요.",
