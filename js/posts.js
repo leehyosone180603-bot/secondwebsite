@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "boiling-water-burn-first-aid-cool-water-20-minutes-blister-when-to-see-doctor",
+    title: "끓는 물 화상 응급처치 | 찬물 20분, 물집과 병원 가야 하는 기준",
+    summary: "끓는 물 화상 응급처치를 순서대로 정리했습니다. 흐르는 찬물로 20분 식히는 법, 얼음·치약을 피해야 하는 이유, 물집 관리와 병원에 가야 하는 기준까지 확인하세요.",
+    category: "info",
+    date: "2026-12-26",
+    url: "/posts/boiling-water-burn-first-aid-cool-water-20-minutes-blister-when-to-see-doctor.html",
+    image: "/img/boiling-water-burn-first-aid-cool-water-20-minutes-blister-when-to-see-doctor-1.jpg",
+  },
+  {
     id: "child-tax-deduction-age-9-year-end-tax-2026-born-2017-excluded",
     title: "자녀세액공제 나이 2026년 귀속 | 9세 이상인데 2017년생은 왜 빠질까? 출생연도별 정리",
     summary: "2027년 초 연말정산에 적용되는 자녀세액공제 나이를 출생연도별로 정리했습니다. 9세 이상 기준, 2017년생이 빠지는 이유, 자녀 수별 금액과 맞벌이 공제 요령까지 확인하세요.",
