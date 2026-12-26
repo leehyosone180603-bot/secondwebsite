@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "child-tax-deduction-age-9-year-end-tax-2026-born-2017-excluded",
+    title: "자녀세액공제 나이 2026년 귀속 | 9세 이상인데 2017년생은 왜 빠질까? 출생연도별 정리",
+    summary: "2027년 초 연말정산에 적용되는 자녀세액공제 나이를 출생연도별로 정리했습니다. 9세 이상 기준, 2017년생이 빠지는 이유, 자녀 수별 금액과 맞벌이 공제 요령까지 확인하세요.",
+    category: "calc",
+    date: "2026-12-26",
+    url: "/posts/child-tax-deduction-age-9-year-end-tax-2026-born-2017-excluded.html",
+    image: "/img/child-tax-deduction-age-9-year-end-tax-2026-born-2017-excluded-1.jpg",
+  },
+  {
     id: "civil-defense-age-2027-by-birth-year-eligibility-exemption",
     title: "2027 민방위 나이 | 몇 년생까지? 편성 기준·교육·과태료 총정리",
     summary: "2027년 민방위 대상은 1987~2007년생 남성입니다. 민방위 나이 기준(만 20~40세), 예비군 이후 시작 시점, 교육과 과태료 10만 원, 면제 대상을 정리했습니다.",
