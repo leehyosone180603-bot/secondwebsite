@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "civil-defense-age-2027-by-birth-year-eligibility-exemption",
+    title: "2027 민방위 나이 | 몇 년생까지? 편성 기준·교육·과태료 총정리",
+    summary: "2027년 민방위 대상은 1987~2007년생 남성입니다. 민방위 나이 기준(만 20~40세), 예비군 이후 시작 시점, 교육과 과태료 10만 원, 면제 대상을 정리했습니다.",
+    category: "calc",
+    date: "2026-12-26",
+    url: "/posts/civil-defense-age-2027-by-birth-year-eligibility-exemption.html",
+    image: "",
+  },
+  {
     id: "diarrhea-day-after-drinking-alcohol-causes-vs-enteritis-when-to-see-doctor",
     title: "술 마신 다음날 설사, 며칠 갈까? 장염 구분법과 지사제 주의점, 병원 갈 신호",
     summary: "술 마신 다음날 설사는 왜 생기고 며칠 갈까요? 숙취 설사와 장염 구분법, 당일 수분 보충과 식사, 지사제 주의점, 병원에 가야 할 신호를 정리했습니다.",
