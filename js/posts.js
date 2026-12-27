@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "police-exam-age-limit-18-40-military-extension-by-birth-year-2027",
+    title: "경찰 시험 나이 제한 | 2027년엔 몇 년생까지? 순경 공채 군 복무 연장 계산",
+    summary: "2027년 경찰 시험 나이 제한을 출생연도별로 정리했습니다. 순경 공채 18~40세 기준, 군 복무 1~3세 연장 계산, 경위 공채와의 차이, 1차 시험 일정까지 확인하세요.",
+    category: "calc",
+    date: "2026-12-27",
+    url: "/posts/police-exam-age-limit-18-40-military-extension-by-birth-year-2027.html",
+    image: "/img/police-exam-age-limit-18-40-military-extension-by-birth-year-2027-1.jpg",
+  },
+  {
     id: "boiler-no-hot-water-frozen-pipe-thaw-steps-winter",
     title: "보일러 온수 안 나올 때, 난방은 되는데 왜? 언 배관 녹이는 순서와 재발 막는 법",
     summary: "한파에 난방은 되는데 보일러 온수만 안 나올 때 언 곳을 구분하는 법, 50~60℃ 물수건으로 배관을 녹이는 순서, 재동결 예방과 세입자 수리비 기준까지 정리했습니다.",
