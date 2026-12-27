@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "gym-membership-refund-rules-cancellation-fee-10-percent-pt-calculation",
+    title: "헬스장 환불 규정 | 1년권·PT 중도해지 환불금 계산과 거부당했을 때 대처 순서",
+    summary: "헬스장 환불 규정을 실제 금액으로 정리했습니다. 1년권과 PT 중도해지 환불금 계산, 할인가 환불 불가 대응, 해지 문자 예시, 폐업 시 할부항변권까지 확인하세요.",
+    category: "info",
+    date: "2026-12-27",
+    url: "/posts/gym-membership-refund-rules-cancellation-fee-10-percent-pt-calculation.html",
+    image: "/img/gym-membership-refund-rules-cancellation-fee-10-percent-pt-calculation-1.jpg",
+  },
+  {
     id: "minor-gift-tax-exemption-limit-age-19-by-birth-year-2027-new-year-money",
     title: "미성년자 증여 한도 | 만 19세 전 2,000만원, 2027년 출생연도별 기준과 세뱃돈 신고",
     summary: "미성년자 증여 한도를 2027년 출생연도별로 정리했습니다. 10년 2,000만원 합산 기준, 성년 후 남은 공제 계산, 세뱃돈 비과세, 세금 예시와 신고 기한까지 확인하세요.",
