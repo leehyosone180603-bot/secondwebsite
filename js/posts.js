@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "age-criteria-hub-2027-by-birth-year-government-benefits-screening-qualifications",
+    title: "나이 기준 총정리 2027 | 출생연도별 정부지원·검진·자격 나이 한눈에",
+    summary: "2027년 정부지원금·건강검진·자격 시험의 나이 기준을 출생연도별로 한곳에 모았습니다. 청년 지원금, 연금·노후, 검진·백신, 세금, 입학, 면허 나이를 내 생년으로 바로 확인하세요.",
+    category: "calc",
+    date: "2026-12-27",
+    url: "/posts/age-criteria-hub-2027-by-birth-year-government-benefits-screening-qualifications.html",
+    image: "",
+  },
+  {
     id: "police-exam-age-limit-18-40-military-extension-by-birth-year-2027",
     title: "경찰 시험 나이 제한 | 2027년엔 몇 년생까지? 순경 공채 군 복무 연장 계산",
     summary: "2027년 경찰 시험 나이 제한을 출생연도별로 정리했습니다. 순경 공채 18~40세 기준, 군 복무 1~3세 연장 계산, 경위 공채와의 차이, 1차 시험 일정까지 확인하세요.",
