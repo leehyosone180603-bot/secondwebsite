@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "minor-gift-tax-exemption-limit-age-19-by-birth-year-2027-new-year-money",
+    title: "미성년자 증여 한도 | 만 19세 전 2,000만원, 2027년 출생연도별 기준과 세뱃돈 신고",
+    summary: "미성년자 증여 한도를 2027년 출생연도별로 정리했습니다. 10년 2,000만원 합산 기준, 성년 후 남은 공제 계산, 세뱃돈 비과세, 세금 예시와 신고 기한까지 확인하세요.",
+    category: "calc",
+    date: "2026-12-27",
+    url: "/posts/minor-gift-tax-exemption-limit-age-19-by-birth-year-2027-new-year-money.html",
+    image: "/img/minor-gift-tax-exemption-limit-age-19-by-birth-year-2027-new-year-money-1.jpg",
+  },
+  {
     id: "tteokguk-rice-cake-storage-fridge-freezer-thaw-mold",
     title: "떡국떡 보관법 | 냉장 며칠, 냉동 몇 달? 갈라짐 없이 해동하고 곰팡이 구별하는 법",
     summary: "떡국떡 보관법을 냉장과 냉동으로 나눠 정리했습니다. 붙지 않게 얼리는 순서, 갈라짐 없는 해동, 불리는 시간, 곰팡이 핀 떡을 버려야 하는 이유까지 확인하세요.",
