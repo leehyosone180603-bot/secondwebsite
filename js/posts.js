@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "national-pension-contribution-age-60-voluntary-65-by-birth-year-2027",
+    title: "국민연금 납부 나이 | 몇 살까지 낼까? 출생연도별 종료·수령 시점과 2027년 보험료",
+    summary: "국민연금 납부 나이를 출생연도별로 정리했습니다. 만 60세 납부 종료와 수령 시작 연도, 2027년 보험료율 10% 월 부담, 10년 미달 시 임의계속가입까지 확인하세요.",
+    category: "calc",
+    date: "2026-12-27",
+    url: "/posts/national-pension-contribution-age-60-voluntary-65-by-birth-year-2027.html",
+    image: "/img/national-pension-contribution-age-60-voluntary-65-by-birth-year-2027-1.jpg",
+  },
+  {
     id: "gym-membership-refund-rules-cancellation-fee-10-percent-pt-calculation",
     title: "헬스장 환불 규정 | 1년권·PT 중도해지 환불금 계산과 거부당했을 때 대처 순서",
     summary: "헬스장 환불 규정을 실제 금액으로 정리했습니다. 1년권과 PT 중도해지 환불금 계산, 할인가 환불 불가 대응, 해지 문자 예시, 폐업 시 할부항변권까지 확인하세요.",
