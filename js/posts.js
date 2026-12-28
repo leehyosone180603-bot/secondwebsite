@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "intermittent-fasting-16-8-schedule-black-coffee-who-should-avoid",
+    title: "간헐적 단식 16:8 시간표 | 직장인·아침형 식사 시간과 공복 커피, 피해야 할 사람",
+    summary: "간헐적 단식 16:8 시간표를 점심·저녁형과 아침·점심형으로 정리했습니다. 공복에 마셔도 되는 음료, 임상시험으로 본 체중 변화, 식단 예시와 피해야 할 사람까지 확인하세요.",
+    category: "info",
+    date: "2026-12-28",
+    url: "/posts/intermittent-fasting-16-8-schedule-black-coffee-who-should-avoid.html",
+    image: "/img/intermittent-fasting-16-8-schedule-black-coffee-who-should-avoid-1.jpg",
+  },
+  {
     id: "culture-nuri-card-age-6-extra-13-18-60-64-by-birth-year-2027-auto-recharge",
     title: "문화누리카드 나이 기준 | 16만 원 받는 출생연도와 2027년 자동재충전 5만 원 조건",
     summary: "문화누리카드 나이 기준은 만 6세 이상 수급자·차상위계층입니다. 1만 원 더 받는 출생연도, 2027년에 달라지는 구간, 자동재충전 5만 원 사용 조건과 잔액 소멸일을 확인하세요.",
