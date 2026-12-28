@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "flu-iv-peramivir-vs-tamiflu-difference-cost-insurance",
+    title: "독감 수액 타미플루 차이 | 가격·효과·실비 비교, 어떤 때 수액이 나을까?",
+    summary: "독감 수액(페라미플루)과 타미플루의 차이를 투여 방법, 열 내리는 시간, 가격, 실비 청구 기준으로 비교했습니다. 수액이 나은 경우와 맞은 뒤 이틀간 주의할 점도 확인하세요.",
+    category: "info",
+    date: "2026-12-28",
+    url: "/posts/flu-iv-peramivir-vs-tamiflu-difference-cost-insurance.html",
+    image: "/img/flu-iv-peramivir-vs-tamiflu-difference-cost-insurance-1.jpg",
+  },
+  {
     id: "national-pension-contribution-age-60-voluntary-65-by-birth-year-2027",
     title: "국민연금 납부 나이 | 몇 살까지 낼까? 출생연도별 종료·수령 시점과 2027년 보험료",
     summary: "국민연금 납부 나이를 출생연도별로 정리했습니다. 만 60세 납부 종료와 수령 시작 연도, 2027년 보험료율 10% 월 부담, 10년 미달 시 임의계속가입까지 확인하세요.",
