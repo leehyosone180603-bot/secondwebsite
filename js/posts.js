@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "culture-nuri-card-age-6-extra-13-18-60-64-by-birth-year-2027-auto-recharge",
+    title: "문화누리카드 나이 기준 | 16만 원 받는 출생연도와 2027년 자동재충전 5만 원 조건",
+    summary: "문화누리카드 나이 기준은 만 6세 이상 수급자·차상위계층입니다. 1만 원 더 받는 출생연도, 2027년에 달라지는 구간, 자동재충전 5만 원 사용 조건과 잔액 소멸일을 확인하세요.",
+    category: "calc",
+    date: "2026-12-28",
+    url: "/posts/culture-nuri-card-age-6-extra-13-18-60-64-by-birth-year-2027-auto-recharge.html",
+    image: "/img/culture-nuri-card-age-6-extra-13-18-60-64-by-birth-year-2027-auto-recharge-1.jpg",
+  },
+  {
     id: "car-battery-dead-winter-jump-start-order-emergency-service",
     title: "자동차 배터리 방전 대처법 | 점프선 연결 순서와 긴급출동 전 확인할 것",
     summary: "겨울 아침 시동이 안 걸릴 때 자동차 배터리 방전인지 구분하는 법, 점프선 연결 순서, 보험 긴급출동 전 확인할 점, 하이브리드차 주의사항과 재방전 예방법을 정리했습니다.",
