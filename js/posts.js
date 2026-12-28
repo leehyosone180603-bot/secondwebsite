@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "senior-phone-bill-discount-age-65-basic-pension-born-1962-2027",
+    title: "65세 이상 통신비 할인 | 기초연금 받으면 월 최대 1만 2,100원, 출생연도별 신청 시기와 계산",
+    summary: "65세 이상 통신비 할인은 기초연금 수급자가 신청해야 월 최대 1만 2,100원(부가세 포함) 감면됩니다. 1962년생 신청 시기, 요금별 계산, 선택약정 중복과 알뜰폰 제외까지 확인하세요.",
+    category: "calc",
+    date: "2026-12-28",
+    url: "/posts/senior-phone-bill-discount-age-65-basic-pension-born-1962-2027.html",
+    image: "/img/senior-phone-bill-discount-age-65-basic-pension-born-1962-2027-1.jpg",
+  },
+  {
     id: "flu-iv-peramivir-vs-tamiflu-difference-cost-insurance",
     title: "독감 수액 타미플루 차이 | 가격·효과·실비 비교, 어떤 때 수액이 나을까?",
     summary: "독감 수액(페라미플루)과 타미플루의 차이를 투여 방법, 열 내리는 시간, 가격, 실비 청구 기준으로 비교했습니다. 수액이 나은 경우와 맞은 뒤 이틀간 주의할 점도 확인하세요.",
