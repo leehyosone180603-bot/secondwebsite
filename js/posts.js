@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "car-battery-dead-winter-jump-start-order-emergency-service",
+    title: "자동차 배터리 방전 대처법 | 점프선 연결 순서와 긴급출동 전 확인할 것",
+    summary: "겨울 아침 시동이 안 걸릴 때 자동차 배터리 방전인지 구분하는 법, 점프선 연결 순서, 보험 긴급출동 전 확인할 점, 하이브리드차 주의사항과 재방전 예방법을 정리했습니다.",
+    category: "info",
+    date: "2026-12-28",
+    url: "/posts/car-battery-dead-winter-jump-start-order-emergency-service.html",
+    image: "/img/car-battery-dead-winter-jump-start-order-emergency-service-1.jpg",
+  },
+  {
     id: "senior-phone-bill-discount-age-65-basic-pension-born-1962-2027",
     title: "65세 이상 통신비 할인 | 기초연금 받으면 월 최대 1만 2,100원, 출생연도별 신청 시기와 계산",
     summary: "65세 이상 통신비 할인은 기초연금 수급자가 신청해야 월 최대 1만 2,100원(부가세 포함) 감면됩니다. 1962년생 신청 시기, 요금별 계산, 선택약정 중복과 알뜰폰 제외까지 확인하세요.",
