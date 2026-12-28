@@ -212,6 +212,16 @@ function pageHtml(a, photos) {
     publisher: { "@type": "Organization", name: "건강흐름", url: BASE + "/" },
     mainEntityOfPage: `${BASE}/posts/${a.slug}.html`
   };
+  // BreadcrumbList 구조화 데이터(홈 > 카테고리 > 글) — 검색 빵부스러기 리치결과
+  const catSlug = a.category || "info";
+  const breadcrumbLd = {
+    "@context": "https://schema.org", "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "건강흐름", item: BASE + "/" },
+      { "@type": "ListItem", position: 2, name: catName, item: `${BASE}/category.html?cat=${catSlug}` },
+      { "@type": "ListItem", position: 3, name: a.title, item: `${BASE}/posts/${a.slug}.html` }
+    ]
+  };
   return `<!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -234,6 +244,9 @@ ${ogImage ? `  <meta property="og:image" content="${ogImage}">\n` : ""}
 
   <script type="application/ld+json">
   ${JSON.stringify(ld, null, 2).split("\n").join("\n  ")}
+  </script>
+  <script type="application/ld+json">
+  ${JSON.stringify(breadcrumbLd, null, 2).split("\n").join("\n  ")}
   </script>
 ${(() => {
     const faq = faqFromBody(a.bodyMd);
