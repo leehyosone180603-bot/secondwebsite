@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "single-parent-family-support-age-18-high-school-december-by-birth-year-2027",
+    title: "한부모가족 지원 나이 기준 | 2027년 자녀 몇 년생까지? 고3 12월 종료와 부모 나이별 양육비",
+    summary: "한부모가족 지원 나이는 자녀 만 18세 미만이 기본이며 고등학생은 고3 12월까지 이어집니다. 2027년 출생연도별 대상, 부모 나이별 양육비, 소득 기준과 신청 방법을 확인하세요.",
+    category: "calc",
+    date: "2026-12-29",
+    url: "/posts/single-parent-family-support-age-18-high-school-december-by-birth-year-2027.html",
+    image: "/img/single-parent-family-support-age-18-high-school-december-by-birth-year-2027-1.jpg",
+  },
+  {
     id: "frozen-washing-machine-thaw-error-code-ie-oe-4e-5e-drain-backflow",
     title: "세탁기 얼었을 때 녹이는 법 | IE·OE·4E·5E 에러별 해동 순서와 아래층 역류 주의점",
     summary: "세탁기 얼었을 때 IE·OE·4E·5E 에러로 언 부위를 찾고 50℃ 안팎의 물로 급수·배수 호스를 녹이는 순서, 하수구 역류 주의점과 재결빙 예방법을 정리했습니다.",
