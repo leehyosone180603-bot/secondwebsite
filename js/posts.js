@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "rhabdomyolysis-early-symptoms-vs-muscle-soreness-dark-urine-when-to-see-doctor",
+    title: "횡문근융해증 초기증상 | 근육통과 다른 점, 콜라색 소변과 병원 가야 할 때",
+    summary: "횡문근융해증 초기증상인 심한 근육통, 힘 빠짐, 콜라색 소변을 일반 근육통과 비교하고 당일 진료가 필요한 신호, CK 검사, 새해 운동 예방법을 정리했습니다.",
+    category: "info",
+    date: "2026-12-29",
+    url: "/posts/rhabdomyolysis-early-symptoms-vs-muscle-soreness-dark-urine-when-to-see-doctor.html",
+    image: "/img/rhabdomyolysis-early-symptoms-vs-muscle-soreness-dark-urine-when-to-see-doctor-1.jpg",
+  },
+  {
     id: "single-parent-family-support-age-18-high-school-december-by-birth-year-2027",
     title: "한부모가족 지원 나이 기준 | 2027년 자녀 몇 년생까지? 고3 12월 종료와 부모 나이별 양육비",
     summary: "한부모가족 지원 나이는 자녀 만 18세 미만이 기본이며 고등학생은 고3 12월까지 이어집니다. 2027년 출생연도별 대상, 부모 나이별 양육비, 소득 기준과 신청 방법을 확인하세요.",
