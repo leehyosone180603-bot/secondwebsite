@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "food-voucher-age-2027-born-after-1993-amount-by-household-application",
+    title: "농식품 바우처 나이 기준 | 2027년 몇 년생까지? 1인 월 5만 원, 가구원 수별 금액과 신청 방법",
+    summary: "2027년 농식품 바우처 나이 기준은 생계급여 가구 중 1993년 이후 출생 아동·청년 또는 임산부입니다. 가구원 수별 지원금, 신청 기간, 구매 품목, 20% 이월 조건을 확인하세요.",
+    category: "calc",
+    date: "2026-12-29",
+    url: "/posts/food-voucher-age-2027-born-after-1993-amount-by-household-application.html",
+    image: "/img/food-voucher-age-2027-born-after-1993-amount-by-household-application-1.jpg",
+  },
+  {
     id: "intermittent-fasting-16-8-schedule-black-coffee-who-should-avoid",
     title: "간헐적 단식 16:8 시간표 | 직장인·아침형 식사 시간과 공복 커피, 피해야 할 사람",
     summary: "간헐적 단식 16:8 시간표를 점심·저녁형과 아침·점심형으로 정리했습니다. 공복에 마셔도 되는 음료, 임상시험으로 본 체중 변화, 식단 예시와 피해야 할 사람까지 확인하세요.",
