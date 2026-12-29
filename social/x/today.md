@@ -1,75 +1,46 @@
-# X 게시 예정 — 2026-12-28
+# X 게시 예정 — 2026-12-29
 
-_대기 330건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初回リプ)** 을 직접 달아 링크를 넣으세요._
+_대기 332건 · 본문엔 링크가 없습니다. 게시 후 **첫 답글(初回リプ)** 을 직접 달아 링크를 넣으세요._
 
-## 07:30 JST · flu-daycare-school-return-criteria-24-hours-fever-free (B)
+## 07:30 JST · dongji-red-bean-porridge-calories-2026 (B)
 
 **본문:**
 
 ```
-実は逆効果かも？インフルエンザ
+今すぐできるあずき粥5つのポイント
 
-✅ インフルエンザの登園の目安
-✅ 熱が下がった日を基準に
-✅ 保育園・学校へ出す書類は施設ごとに違う
+✅ 2026年の冬至の日付と
+✅ あずき粥のカロリーは一杯でどのくらいか
+✅ あずき粥のカロリーを抑える調理
 
 あとで見返せるように保存推奨📌
 今日からできるものを一つ選んでみてください。
 あなたはどれから試しますか？
 
-#健康 #健康情報
+#健康 #食事
 ```
 
 ⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/flu-daycare-school-return-criteria-24-hours-fever-free.html?utm_source=x&utm_medium=social&utm_campaign=flu-daycare-school-return-criteria-24-hours-fever-free&utm_content=reply_b
+https://healthfortune.co.kr/ja/posts/dongji-red-bean-porridge-calories-2026.html?utm_source=x&utm_medium=social&utm_campaign=dongji-red-bean-porridge-calories-2026&utm_content=reply_b
 ```
 
-이미지: `social/x/flu-daycare-school-return-criteria-24-hours-fever-free/card.png` · 대체텍스트: この記事のポイント：インフルエンザの登園の目安、熱が下がった日を基準に、保育園・学校へ出す書類は施設ごとに違う、小中高生は出席として認められるのか、休んでいるあいだ、家で気をつけること、日本にお住まいの方への注意。健康フロー。
+이미지: `social/x/dongji-red-bean-porridge-calories-2026/card.png` · 대체텍스트: この記事のポイント：2026年の冬至の日付と、あずき粥のカロリーは一杯でどのくらいか、あずき粥のカロリーを抑える調理、血糖・腎臓の管理をしているなら、残ったあずき粥の保存と温め方。健康フロー。
 
 ---
 
-## 12:10 JST · korea-health-checkup (B)
+## 12:10 JST · travel-korea-pharmacy (B)
 
 **본문:**
 
 ```
 実は逆効果かも？韓国
 
-✅ 韓国に住んでいて、国民健康保険の健診の案…
-✅ 韓国にいる家族(親など)の健診の予約や付…
-✅ 日本と韓国を行き来して…
-
-あとで見返せるように保存推奨📌
-気になるサインが続くときは、無理せず医師にご相談ください。
-あなたはいくつ当てはまりましたか？
-
-#韓国 #健康習慣
-```
-
-⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
-
-```
-詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/korea-health-checkup.html?utm_source=x&utm_medium=social&utm_campaign=korea-health-checkup&utm_content=reply_b
-```
-
-이미지: `social/x/korea-health-checkup/card.png` · 대체텍스트: セルフチェック：韓国に住んでいて、国民健康保険の健診の…、韓国にいる家族(親など)の健診の予約や…、日本と韓国を行き来していて、健診とがん検診が「別々なのか一緒なのか…、制度の違いそのものに関心がある。当てはまる数を確認。健康フロー。
-
----
-
-## 15:30 JST · travel-korea-sick (B)
-
-**본문:**
-
-```
-実は逆効果かも？韓国旅行
-
-✅ 強い胸の痛み、息が苦しい
-✅ 高い熱が続く、ぐったりして水分もと…
-✅ 激しい腹痛や嘔吐
+✅ 軽い頭痛・生理痛・筋肉痛
+✅ 鼻水・のどの軽い痛みなどの風邪の初期症状
+✅ 食べすぎ・胃もたれ・軽い下痢
 
 あとで見返せるように保存推奨📌
 気になるサインが続くときは、無理せず医師にご相談ください。
@@ -82,23 +53,52 @@ https://healthfortune.co.kr/ja/posts/korea-health-checkup.html?utm_source=x&utm_
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/travel-korea-sick.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-sick&utm_content=reply_b
+https://healthfortune.co.kr/ja/posts/travel-korea-pharmacy.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-pharmacy&utm_content=reply_b
 ```
 
-이미지: `social/x/travel-korea-sick/card.png` · 대체텍스트: セルフチェック：強い胸の痛み、息が苦しい、高い熱が続く、ぐったりして水分もとれない、激しい腹痛や嘔吐・下痢が止まらない、けがで出血が止まらない、頭を強く打った。当てはまる数を確認。健康フロー。
+이미지: `social/x/travel-korea-pharmacy/card.png` · 대체텍스트: セルフチェック：軽い頭痛・生理痛・筋肉痛、鼻水・のどの軽い痛みなどの風邪の初期症状、食べすぎ・胃もたれ・軽い下痢、肩こりや打ち身に貼る湿布がほしい。当てはまる数を確認。健康フロー。
 
 ---
 
-## 18:30 JST · frostbite-early-symptoms-first-aid-stages (B)
+## 15:30 JST · travel-korea-convenience-medicine (B)
 
 **본문:**
 
 ```
-実は逆効果かも？凍傷
+実は逆効果かも？韓国
 
-✅ 温めても感覚が戻らない
-✅ 水ぶくれができた。特に血の混じった水ぶ…
-✅ 皮膚が灰色・黒っぽく変わった
+✅ 軽い頭痛・生理痛・筋肉痛
+✅ 発熱はあるが、水分がとれて動ける
+✅ 食べすぎ・胃もたれ
+
+あとで見返せるように保存推奨📌
+気になるサインが続くときは、無理せず医師にご相談ください。
+あなたはいくつ当てはまりましたか？
+
+#韓国旅行 #健康
+```
+
+⏰ **게시 3분 후 아래를 첫 답글(初回リプ)로 직접 게시:**
+
+```
+詳しい原因と対処法はこちら👇
+https://healthfortune.co.kr/ja/posts/travel-korea-convenience-medicine.html?utm_source=x&utm_medium=social&utm_campaign=travel-korea-convenience-medicine&utm_content=reply_b
+```
+
+이미지: `social/x/travel-korea-convenience-medicine/card.png` · 대체텍스트: セルフチェック：軽い頭痛・生理痛・筋肉痛、発熱はあるが、水分がとれて動ける、食べすぎ・胃もたれ、肩こりや打ち身に貼る湿布がほしい。当てはまる数を確認。健康フロー。
+
+---
+
+## 18:30 JST · winter-bath-heat-shock-prevention-blood-pressure (B)
+
+**본문:**
+
+```
+今すぐできるヒートショック4つのポイント
+
+✅ 65歳以上の高齢者
+✅ 高血圧・糖尿病・不整脈など心臓や血管の…
+✅ 肥満の方や睡眠時無呼吸症候群のある方
 
 あとで見返せるように保存推奨📌
 今日からできるものを一つ選んでみてください。
@@ -111,23 +111,23 @@ https://healthfortune.co.kr/ja/posts/travel-korea-sick.html?utm_source=x&utm_med
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/frostbite-early-symptoms-first-aid-stages.html?utm_source=x&utm_medium=social&utm_campaign=frostbite-early-symptoms-first-aid-stages&utm_content=reply_b
+https://healthfortune.co.kr/ja/posts/winter-bath-heat-shock-prevention-blood-pressure.html?utm_source=x&utm_medium=social&utm_campaign=winter-bath-heat-shock-prevention-blood-pressure&utm_content=reply_b
 ```
 
-이미지: `social/x/frostbite-early-symptoms-first-aid-stages/card.png` · 대체텍스트: この記事のポイント：温めても感覚が戻らない、水ぶくれができた。特に血の混じった水ぶ…、皮膚が灰色・黒っぽく変わった。健康フロー。
+이미지: `social/x/winter-bath-heat-shock-prevention-blood-pressure/card.png` · 대체텍스트: この記事のポイント：65歳以上の高齢者、高血圧・糖尿病・不整脈など心臓や血管の…、肥満の方や睡眠時無呼吸症候群のある方、血圧の薬などを飲んでいて。健康フロー。
 
 ---
 
-## 21:00 JST · health-checkup-result-normal-b-borderline-meaning (B)
+## 21:00 JST · tamiflu-side-effects-vomiting-abnormal-behavior-2-day-watch (B)
 
 **본문:**
 
 ```
-実は逆効果かも？健康診断
+実は逆効果かも？タミフル
 
-✅ 韓国の総合判定5区分の中で
-✅ 項目別の正常B区分を数字で確認
-✅ 正常Bが出たときの3か月の管理方法
+✅ 最初の2日間は子どもと同じ部屋で寝る
+✅ 高層階なら窓・ベランダのドアの施錠を確認
+✅ 玄関のドアは内側から簡単に開かないよう…
 
 あとで見返せるように保存推奨📌
 今日からできるものを一つ選んでみてください。
@@ -140,10 +140,10 @@ https://healthfortune.co.kr/ja/posts/frostbite-early-symptoms-first-aid-stages.h
 
 ```
 詳しい原因と対処法はこちら👇
-https://healthfortune.co.kr/ja/posts/health-checkup-result-normal-b-borderline-meaning.html?utm_source=x&utm_medium=social&utm_campaign=health-checkup-result-normal-b-borderline-meaning&utm_content=reply_b
+https://healthfortune.co.kr/ja/posts/tamiflu-side-effects-vomiting-abnormal-behavior-2-day-watch.html?utm_source=x&utm_medium=social&utm_campaign=tamiflu-side-effects-vomiting-abnormal-behavior-2-day-watch&utm_content=reply_b
 ```
 
-이미지: `social/x/health-checkup-result-normal-b-borderline-meaning/card.png` · 대체텍스트: この記事のポイント：韓国の総合判定5区分の中で、項目別の正常B区分を数字で確認、正常Bが出たときの3か月の管理方法、「疾患の疑い」が出たら。健康フロー。
+이미지: `social/x/tamiflu-side-effects-vomiting-abnormal-behavior-2-day-watch/card.png` · 대체텍스트: この記事のポイント：最初の2日間は子どもと同じ部屋で寝る、高層階なら窓・ベランダのドアの施錠を確認、玄関のドアは内側から簡単に開かないよう…。健康フロー。
 
 ---
 
