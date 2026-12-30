@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "didimdol-loan-age-30-single-household-by-birth-year-2027-limit",
+    title: "디딤돌대출 나이 기준 | 미혼은 만 30세부터, 2027년 몇 년생까지 될까? 예외와 집값별 한도",
+    summary: "디딤돌대출 나이 기준을 2027년 출생연도별로 정리했습니다. 미혼 단독세대주 만 30세 요건과 6개월 부양 예외, 집값별 한도, 금리와 순자산 기준까지 확인하세요.",
+    category: "calc",
+    date: "2026-12-30",
+    url: "/posts/didimdol-loan-age-30-single-household-by-birth-year-2027-limit.html",
+    image: "/img/didimdol-loan-age-30-single-household-by-birth-year-2027-limit-1.jpg",
+  },
+  {
     id: "rhabdomyolysis-early-symptoms-vs-muscle-soreness-dark-urine-when-to-see-doctor",
     title: "횡문근융해증 초기증상 | 근육통과 다른 점, 콜라색 소변과 병원 가야 할 때",
     summary: "횡문근융해증 초기증상인 심한 근육통, 힘 빠짐, 콜라색 소변을 일반 근육통과 비교하고 당일 진료가 필요한 신호, CK 검사, 새해 운동 예방법을 정리했습니다.",
