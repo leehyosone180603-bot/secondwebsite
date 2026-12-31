@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "public-official-salary-2027-grade-9-step-1-raise-take-home",
+    title: "2027 공무원 봉급 인상률 3.9% | 9급 1호봉 월급·실수령액 총정리",
+    summary: "2027 공무원 봉급 인상률은 공통 3.9%, 7~9급 1호봉은 5.9%입니다. 9급 1호봉 기본급 약 225만 원 계산과 실수령액·수당·명절휴가비, 봉급표 확인법을 정리했습니다.",
+    category: "calc",
+    date: "2026-12-31",
+    url: "/posts/public-official-salary-2027-grade-9-step-1-raise-take-home.html",
+    image: "/img/public-official-salary-2027-grade-9-step-1-raise-take-home-1.jpg",
+  },
+  {
     id: "didimdol-loan-age-30-single-household-by-birth-year-2027-limit",
     title: "디딤돌대출 나이 기준 | 미혼은 만 30세부터, 2027년 몇 년생까지 될까? 예외와 집값별 한도",
     summary: "디딤돌대출 나이 기준을 2027년 출생연도별로 정리했습니다. 미혼 단독세대주 만 30세 요건과 6개월 부양 예외, 집값별 한도, 금리와 순자산 기준까지 확인하세요.",
