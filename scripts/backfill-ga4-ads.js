@@ -6,12 +6,12 @@ const ROOT = path.resolve(__dirname, "..");
 const DRY = process.argv.includes("--dry");
 
 const GTAG = `  <!-- Google tag (gtag.js) - GA4 -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JMGXSV1PJ2"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FCP6FZJKBQ"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-JMGXSV1PJ2');
+    gtag('config', 'G-FCP6FZJKBQ');
   </script>
 `;
 const AD_MID = "1082258087";
@@ -29,7 +29,7 @@ function processFile(fp, isKo) {
   let s = fs.readFileSync(fp, "utf8");
   let changed = false;
   // 1) GA4 gtag — 없으면 </head> 앞에 삽입
-  if (!/googletagmanager\.com\/gtag\/js\?id=G-JMGXSV1PJ2/.test(s)) {
+  if (!/googletagmanager\.com\/gtag\/js\?id=G-FCP6FZJKBQ/.test(s)) {
     if (s.includes("</head>")) { s = s.replace("</head>", GTAG + "</head>"); gaAdded++; changed = true; }
   } else skippedGa++;
   // 2) KO: data-ad-slot 없으면 nav 앞에 광고 1개 + </body> 앞 push 1개

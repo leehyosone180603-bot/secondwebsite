@@ -78,6 +78,14 @@ function render(tool, spec) {
   <link rel="canonical" href="${url}">${appLd(tool, desc, spec.appCategory)}${faqLd(spec.faqs)}
 
   <!-- Google AdSense 게시자 ID: ca-pub-7143828779500885 -->
+  <!-- Google tag (gtag.js) - GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FCP6FZJKBQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-FCP6FZJKBQ');
+  </script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7143828779500885"
      crossorigin="anonymous"></script>
 
