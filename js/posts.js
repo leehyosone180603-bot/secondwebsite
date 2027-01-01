@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "local-government-birth-housing-support-2026-nationwide-hub",
+    title: "전국 지자체 출산·주거 지원금 2026 총정리 | 시·군별 금액 비교",
+    summary: "서울·경기·인천·부산·대구·대전·울산·세종·광주 등 전국 시·군의 2026 출산지원금과 신혼·청년 주거비 지원을 지역별로 모았습니다. 내가 사는 지역 금액과 신청 조건을 한눈에 비교하세요.",
+    category: "life",
+    date: "2027-01-01",
+    url: "/posts/local-government-birth-housing-support-2026-nationwide-hub.html",
+    image: "",
+  },
+  {
     id: "new-year-2027-whats-changing-korea-policy-guide",
     title: "2027 새해 달라지는 것 총정리 | 최저임금·복지·검진·제도 한눈에",
     summary: "2027년 새해 달라지는 제도를 분야별로 정리했습니다. 최저임금 10,700원, 공무원 봉급 3.9% 인상, 기초연금·교통비 지원, 2027 건강검진 대상 출생연도, 2008년생 술담배까지 한눈에 확인하세요.",
