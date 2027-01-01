@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "new-year-2027-whats-changing-korea-policy-guide",
+    title: "2027 새해 달라지는 것 총정리 | 최저임금·복지·검진·제도 한눈에",
+    summary: "2027년 새해 달라지는 제도를 분야별로 정리했습니다. 최저임금 10,700원, 공무원 봉급 3.9% 인상, 기초연금·교통비 지원, 2027 건강검진 대상 출생연도, 2008년생 술담배까지 한눈에 확인하세요.",
+    category: "life",
+    date: "2027-01-01",
+    url: "/posts/new-year-2027-whats-changing-korea-policy-guide.html",
+    image: "",
+  },
+  {
     id: "public-official-salary-2027-grade-9-step-1-raise-take-home",
     title: "2027 공무원 봉급 인상률 3.9% | 9급 1호봉 월급·실수령액 총정리",
     summary: "2027 공무원 봉급 인상률은 공통 3.9%, 7~9급 1호봉은 5.9%입니다. 9급 1호봉 기본급 약 225만 원 계산과 실수령액·수당·명절휴가비, 봉급표 확인법을 정리했습니다.",
