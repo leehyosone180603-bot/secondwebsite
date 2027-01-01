@@ -43,6 +43,15 @@ const NAV_ORDER = ["food", "info", "calc", "life", "ent", "fortune", "exercise",
  */
 const POSTS = [
   {
+    id: "healthy-foods-symptoms-living-health-guide-hub",
+    title: "생활 건강·음식 정보 총정리 | 증상별 좋은 음식·질환 관리 한눈에",
+    summary: "부종·혈관·장염·전립선·통풍에 좋은 음식부터 고혈압·건망증·냉방병·손저림 등 자주 겪는 증상 관리법까지 생활 건강 정보를 주제별로 모았습니다.",
+    category: "life",
+    date: "2027-01-01",
+    url: "/posts/healthy-foods-symptoms-living-health-guide-hub.html",
+    image: "",
+  },
+  {
     id: "local-government-birth-housing-support-2026-nationwide-hub",
     title: "전국 지자체 출산·주거 지원금 2026 총정리 | 시·군별 금액 비교",
     summary: "서울·경기·인천·부산·대구·대전·울산·세종·광주 등 전국 시·군의 2026 출산지원금과 신혼·청년 주거비 지원을 지역별로 모았습니다. 내가 사는 지역 금액과 신청 조건을 한눈에 비교하세요.",

@@ -6,7 +6,15 @@
   <atom:link href="https://healthfortune.co.kr/rss.xml" rel="self" type="application/rss+xml"/>
   <description>건강음식·건강정보와 나이·날짜 계산기 — 건강흐름</description>
   <language>ko</language>
-  <lastBuildDate>Fri, 01 Jan 2027 07:20:48 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 12:55:35 +0000</lastBuildDate>
+  <item>
+    <title>생활 건강·음식 정보 총정리 | 증상별 좋은 음식·질환 관리 한눈에</title>
+    <link>https://healthfortune.co.kr/posts/healthy-foods-symptoms-living-health-guide-hub.html</link>
+    <guid isPermaLink="true">https://healthfortune.co.kr/posts/healthy-foods-symptoms-living-health-guide-hub.html</guid>
+    <description>부종·혈관·장염·전립선·통풍에 좋은 음식부터 고혈압·건망증·냉방병·손저림 등 자주 겪는 증상 관리법까지 생활 건강 정보를 주제별로 모았습니다.</description>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    <category>생활·정책</category>
+  </item>
   <item>
     <title>전국 지자체 출산·주거 지원금 2026 총정리 | 시·군별 금액 비교</title>
     <link>https://healthfortune.co.kr/posts/local-government-birth-housing-support-2026-nationwide-hub.html</link>
