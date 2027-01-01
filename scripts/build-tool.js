@@ -98,7 +98,7 @@ function render(tool, spec) {
   </div>
 
   <div class="ad-container" aria-label="광고">
-    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7143828779500885" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7143828779500885" data-ad-slot="3265568294" data-ad-format="auto" data-full-width-responsive="true"></ins>
   </div>
 
   <main class="container">
@@ -154,6 +154,7 @@ ${method}${learn}${faq}${sources}
   <script src="/data/rates.js"></script>
   <script src="/js/tool-kit.js"></script>
 ${(spec.extraScripts || []).map(function (s) { return '  <script src="' + s + '"></script>'; }).join("\n")}${(spec.extraScripts || []).length ? "\n" : ""}  <script src="/${slug}/${slug}.js?v=1"></script>
+  <script>try{(adsbygoogle=window.adsbygoogle||[]).push({});}catch(e){}</script>
 </body>
 </html>
 `;
